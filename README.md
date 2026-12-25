@@ -28,6 +28,37 @@
 - [Android](https://ngli.github.io/安装方法/Android.html)
 - [iOS](https://ngli.github.io/安装方法/iOS.html)
 
+### 安裝上海分韻版（個人方案）
+
+從本倉庫的 `fen` 分支下載下列三個檔案，放到同一個 Rime 用戶目錄。只安裝頁首的上游配方不會取得分韻版。分韻版可與上海中派並用，無需覆蓋中派或松江的檔案。
+
+| 檔案 | 用途 |
+|---|---|
+| [wugniu_zaonhe_fen.schema.yaml](wugniu_zaonhe_fen.schema.yaml) | 「吳語（上海·分韻）」方案、拼寫規則及反查設定 |
+| [wugniu_zaonhe_fen.dict.yaml](wugniu_zaonhe_fen.dict.yaml) | 單字主表，預設載入下列詞組表 |
+| [wugniu_zaonhe_fen_words.dict.yaml](wugniu_zaonhe_fen_words.dict.yaml) | 含明確注音及按單字自動注音的詞組 |
+
+反查需安裝朙月拼音（`luna_pinyin`）和五筆畫（`stroke`）。在用戶目錄的 `default.custom.yaml` 中追加方案。已有 `patch` 時合併到原節點，已有方案清單時只追加最後一行。
+
+```yaml
+patch:
+  "schema_list/+":
+    - schema: wugniu_zaonhe_fen
+```
+
+重新部署後選擇「吳語（上海·分韻）」，用 `paeq` 試打「八」、`paq` 試打「百」。中派方案的個人設定不會自動套用，分韻版另用 `wugniu_zaonhe_fen.custom.yaml`。
+
+**選用詞組表**　如需停用隨附詞組，在用戶目錄的 `wugniu_zaonhe_fen.dict.yaml` 中將以下兩行一併註釋，再重新部署。恢復時取消註釋並放回詞組表。
+
+```yaml
+# import_tables:
+#   - wugniu_zaonhe_fen_words
+```
+
+停用詞組表後，Rime 仍可按單字載入預設詞彙。如需一併停用，將同一檔案中的 `use_preset_vocabulary` 改爲 `false`。更新前請備份這些改動。
+
+安裝無需執行腳本。[FEN.md](FEN.md) 詳述分韻取捨及維護方法。[readings.tsv](tools/readings.tsv) 記錄逐字改碼，[build_zaonhe.py](tools/build_zaonhe.py) 生成方案和詞庫，[check_zaonhe.py](tools/check_zaonhe.py) 核對編譯結果。
+
 ## [使用](https://ngli.github.io/使用/使用.html)
 
 - [模糊音](https://ngli.github.io/使用/模糊音.html)
