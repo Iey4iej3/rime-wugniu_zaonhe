@@ -28,6 +28,45 @@
 - [Android](https://ngli.github.io/安装方法/Android.html)
 - [iOS](https://ngli.github.io/安装方法/iOS.html)
 
+### 安裝上海老派及《上海方言詞典》補表
+
+從本倉庫的 `zytie` 分支取得下列檔案。已安裝老派方案的用戶請先備份自行修改的檔案，更新主詞庫並加入補表。只複製補表，舊主詞庫不會載入它們。
+
+| 檔案 | 用途 |
+|---|---|
+| [wugniu_zaonhe_laupha.schema.yaml](wugniu_zaonhe_laupha.schema.yaml) | 原有「吳語（上海老派）」方案 |
+| [wugniu_zaonhe_laupha.dict.yaml](wugniu_zaonhe_laupha.dict.yaml) | 原有單字表及補表載入清單 `import_tables` |
+| `wugniu_zaonhe_laupha_words_*.dict.yaml` | 三份多字詞表 |
+| `wugniu_zaonhe_laupha_chars_*.dict.yaml` | 三份單字補表 |
+
+預設安裝共八個 YAML 檔案，均放在同一個 Rime 用戶目錄。下方[上海（老派）參考資料](#上海老派)列出六表的下載連結和分類依據。方框詞檔案無需安裝。
+
+反查需安裝朙月拼音（`luna_pinyin`）和五筆畫（`stroke`）。尚未啓用老派方案時，在用戶目錄的 `default.custom.yaml` 中追加方案。已有 `patch` 時合併到原節點，已有方案清單時只追加最後一行。
+
+```yaml
+patch:
+  "schema_list/+":
+    - schema: wugniu_zaonhe_laupha
+```
+
+#### 選用補表
+
+在用戶目錄的 `wugniu_zaonhe_laupha.dict.yaml` 中編輯原有的 `import_tables`。每行對應一份補表，名稱省略 `.dict.yaml`。只需複製啓用的補表。
+
+- 全部收錄時保留原來六行。
+- 只加多字詞時保留三行 `_words_`，在三行 `_chars_` 前加 `#`。
+- 只收「原注可信」的詞和字時，將清單改成下例。若只要可信的多字詞，再刪去最後一行。
+
+```yaml
+import_tables:
+  - wugniu_zaonhe_laupha_words_supported
+  - wugniu_zaonhe_laupha_chars_supported
+```
+
+`_suspect` 爲「原注疑誤」，`_unresolved` 爲「尚難判定」，均可逐表加回。停用所有補表時，將 `import_tables:` 及其下六個表名一併註釋，保留原有單字及預設詞彙。更新主詞庫後請重新核對清單。
+
+安裝或更改清單後重新部署，選擇「吳語（上海老派）」。啓用可信多字詞表後可用 `saeq khoeq` 試打「殺渴」。停用補表不會清除已學習的詞，預設詞彙也可能產生同形候選。
+
 ## [使用](https://ngli.github.io/使用/使用.html)
 
 - [模糊音](https://ngli.github.io/使用/模糊音.html)
@@ -45,7 +84,7 @@
 
 陶寰、高昕：《上海老派方言同音字汇》，上海教育出版社《吴语研究——第九届国际吴方言学术研讨会论文集》，2018
 
-許寶華、陶寰《上海方言詞典》的多字詞和單字分表收錄，各分三類。[老派主詞庫](wugniu_zaonhe_laupha.dict.yaml)預設載入以下六表，安裝時請一併複製。
+許寶華、陶寰《上海方言詞典》的多字詞和單字分表收錄，各分三類。[老派主詞庫](wugniu_zaonhe_laupha.dict.yaml)預設載入以下六表，可按需要選用。
 
 | 分類 | 多字詞 | 單字補表 | 收錄原則 |
 |---|---|---|---|
@@ -55,7 +94,7 @@
 
 [《上海方言詞典》方框詞檔案](docs/zaonhe-laupha-boxes.tsv)僅供查考，無需安裝。凡詞形含「□」均不收進詞庫。同一寫法可能代表不同詞義或讀音，故按出處逐條保存。主表記詞頭，附表記另讀、引詞等，釋文補記只列未另注全音的說法。方框字位從 1 起算，多框按字序排列。調值中的 `>` 表示由本調變爲連讀調。原印方框與轉錄時暫代未定字形或疑脫字的方框分列。
 
-只合併多字詞時，保留主詞庫 `import_tables` 中的三行 `_words_`，註釋三行 `_chars_`，即可省去單字補表。也可按類別單獨選用。原有單字表不變，「勿」原有的 ueq 仍可用。停用「筷」的補字後，預設詞表不再自動生成「碗筷」等詞，明列的「筷子」等詞仍可輸入。
+原有單字表不變，「勿」原有的 ueq 仍可用。停用「筷」的補字後，預設詞表不再自動生成「碗筷」等詞，明列的「筷子」等詞仍可輸入。
 
 尚難判定的詞只啓用原書注音。有擬改碼時，緊接下一行用 `#` 註釋，如「西面」啓用 `si mi`，註釋 `si mie`。此表不另啓用按單字自動生成的舊碼。
 
