@@ -1,0 +1,6133 @@
+# Rime dictionary
+# encoding: utf-8
+# 《上海方言詞典》原注可信，按原音收錄。
+---
+name: wugniu_zaonhe_laupha_words_supported
+version: "18"
+sort: by_weight
+...
+
+# 第 15、253 頁，英語 piano 的音譯。
+披耶挪	phi ia no
+
+# 第 33、50、192 頁。《上海土白集字》第 72 頁衲 neh，第 60 頁納文讀 neh。
+補補衲衲	pu pu neq neq
+酥納納	su neq neq
+厚滋納答	gheu tsy neq teq
+
+# 第 97 頁筷 kʰuɛ。另見《上海土白集字》第 58 頁 k‘wan°，此處只比韻母。
+筷子	khuae tsy
+筷箸籠	khuae zy lon
+筷竹筒	khuae tsoq don
+筷筒	khuae don
+# 第 36、72、92、122、230、304 頁。
+火筷子	fu khuae tsy
+牙筷	nga khuae
+珊瑚筷	sae vu khuae
+天竺筷	thie tsoq khuae
+象牙筷	zian nga khuae
+用筷	yon khuae
+用筷子	yon khuae tsy
+
+# 第 314 頁。《上海土白集字》第 44 頁渴 k‘oeh。
+殺渴	saeq khoeq
+
+# 第 170 頁。引論第 9–10 頁注⑤明說「勿要」合音 uiɔ 55 記作 βiɔ。
+# 學堂老派「覅」viau3 亦註組合特殊。此處保留原書左右結構的字形。
+𧟰講	viau kaon
+𧟰緊	viau cin
+𧟰客氣	viau khaq chi
+𧟰得	viau teq
+
+# 第 4、69、123、201、319、326 頁等均讀 sy。《集字》第 21 頁尿 sz，同思、水（口語），另列文讀 nyau°。
+尿布	sy pu
+尿脬	sy phau
+尿出狗	sy tsheq keu
+惹尿	za sy
+惹尿出	za sy tsheq
+墊尿	die sy
+把尿	po sy
+鴨尿臭	aeq sy tsheu
+拆尿	tshaq sy
+拆尿出	tshaq sy tsheq
+
+# 第 30 頁兩詞均印 ɦoʔ。《集字》第 26 頁惑 ‘ok，Edkins 第 180 頁疑疑惑惑亦無 v。
+疑心疑惑	gni sin gni ghoq
+疑惑疑注	gni ghoq gni tsyu
+
+# 第 34、113 頁同詞兩見 pʰu。已有莘莊、周浦 phu 旁證。《集字》第 8 頁 p‘eu 是另一讀。
+剖肚皮	phu du bi
+
+# 第 301、352 頁窟下圈。《集字》第 57 頁 k‘weh，與闊同韻。松江、川沙、惠南也有 khueq。
+窟熟	khueq zoq
+
+# 第 2 頁絳可省。《集字》第 60 頁文讀 kyang° 與姜 kyang 同聲韻，支持 cian。紫紅原庫已有。
+紫絳紅	tsy cian ghon
+
+# 第 317 頁狹、窄同韻。《集字》狹 ‘ah、第 57 頁窄 tsah。Edkins 第 39 頁狹窄亦同韻。
+狹窄	ghaeq tsaeq
+
+# 第 295 頁取印 tsʰy。《集字》第 10 頁 °ts‘ui，與娶、趨同聲韻，支持尖音 tshiu。
+龍取水	lon tshiu sy
+
+# 下列爲原方案自動生成的兼容碼，非《詞典》詞注。
+尿布	gniau pu
+尿脬	gniau phau
+把尿	po gniau
+狹窄	ghaeq tsaq
+
+# 第 148 頁「牡丹」首讀，保留原預設碼。
+牡丹	mau tae
+
+# BEGIN AUTO — 《上海方言詞典》普通多字詞
+# 詞形與音節逐字對應，單字原碼均見於老派庫。按主表、附表首次出現順序排列。
+知親	tsy tshin
+脂油奶奶	tsy yeu na na
+脂麻醬	tsy mo tsian
+脂麻餅	tsy mo pin
+脂麻釘	tsy mo tin
+滋水	tsy sy
+滋水泡	tsy sy phau
+豬玀棚	tsy lu ban
+豬塮	tsy zia
+豬賺頭	tsy zae deu
+豬狗臭	tsy keu tsheu
+豬郎	tsy laon
+豬腳爪	tsy ciaq tsau
+錐鑽	tsy tsoe
+錐倒	tsy tau
+子蟹	tsy ha
+子貝	tsy pe
+子蝦	tsy hoe
+子孫釘	tsy sen tin
+姊妹兩家頭	tsy me lian ka deu
+紙筋	tsy cin
+紙筋石灰	tsy cin zaq fe
+紙出	tsy tsheq
+紫角葉	tsy kaoq yiq
+嘴五舌六	tsy ng zeq loq
+嘴唇	tsy zen
+嘴唇膏	tsy zen kau
+粢飯	tshy vae
+粢飯團	tshy vae doe
+雌雞啼	tshy ci di
+癡頭怪腦	tshy deu kua nau
+次間	tshy kae
+刺毛蟲	tshy mau zon
+私弊夾賬	sy bi kaeq tsan
+私街小巷	sy ka siau ghaon
+私囡	sy noe
+私房鈿	sy vaon die
+師姑堂	sy ku daon
+梳頭家生	sy deu ka san
+梳頭娘姨	sy deu gnian yi
+斯文一脈	sy ven iq maq
+絲草	sy tshau
+絲綹	sy lieu
+絲車	sy tsho
+絲瓜筋	sy ko cin
+絲竹家生	sy tsoq ka san
+篩穀	sy koq
+水潽蛋	sy phu dae
+水胡蘆草	sy vu lu tshau
+水羅羅	sy lu lu
+水牯牛	sy ku gnieu
+水果羹	sy ku kan
+水鼓脹	sy ku tsan
+水菜	sy tshe
+水麵筋	sy mie cin
+水蜒蚰	sy ye yeu
+水煙筒	sy ie don
+水泡眼	sy phau ngae
+水老蟲	sy lau zon
+水籌	sy zeu
+水淋帶渧	sy lin ta ti
+水英英	sy in in
+水龍會	sy lon ve
+水紅菱	sy ghon lin
+水赤痘	sy tshaq deu
+水鱉蟲	sy piq zon
+水雪	sy siq
+水落管子	sy laoq kue tsy
+水作	sy tsaoq
+水木作	sy moq tsaoq
+史帶脫	sy ta theq
+史不靈鎖	sy peq lin su
+世的克	sy tiq kheq
+四季衣衫	sy ci i sae
+四眼狗	sy ngae keu
+四鰓鱸	sy se lu
+四角籃	sy kaoq lae
+四角方方	sy kaoq faon faon
+勢必要	sy piq iau
+士林藍	zy lin lae
+示字旁	zy zy baon
+市口	zy kheu
+市房	zy vaon
+市輪渡	zy len du
+市秤	zy tshen
+似乎一經	zy vu iq cin
+自來火廠	zy le fu tshan
+自族門中	zy zoq men tson
+是必過	zy piq ku
+柱頭肉	zy deu gnioq
+時件	zy jie
+時髦郎中	zy mau laon tson
+時辰八字	zy zen paeq zy
+遲筍	zy sen
+朱紅燦綠	tsyu ghon tshae loq
+珠羅紗	tsyu lu so
+珠粉	tsyu fen
+諸精百怪	tsyu tsin paq kua
+疰夏	tsyu ghau
+書霧騰騰	syu vu den den
+書柬圖章	syu cie du tsaon
+書包翻身	syu pau fae sen
+書籌	syu zeu
+書畫箱	syu gho sian
+書踱頭	syu daoq deu
+住家戶	zyu ka vu
+除脫	zyu theq
+豎面孔	zyu mie khon
+豎心邊旁	zyu sin pie baon
+樹梢頭	zyu sau deu
+樹秧	zyu ian
+樹浪開花	zyu laon khe ho
+耳東陳	er ton zen
+篦箕	pi ci
+比仔	pi tsy
+閉汗	pi ghoe
+臂撐子	pi tshan tsy
+批卷子	phi cioe tsy
+批分數	phi fen su
+披水	phi sy
+圮嘴	phi tsy
+屁股爿	phi ku bae
+屁股槽槽	phi ku zau zau
+屁股後頭	phi ku gheu deu
+屁精	phi tsin
+譬如勿如	phi zyu ueq zyu
+皮細	bi si
+皮大王	bi da vaon
+皮蛋青	bi dae tshin
+皮襔	bi me
+皮老虎	bi lau fu
+皮焦骨熱	bi tsiau kueq gniq
+皮統子	bi thon tsy
+皮拆天	bi tshaq thie
+被櫃	bi jiu
+被橫頭	bi van deu
+被風洞	bi fon don
+被夾裏	bi kaeq li
+疲塔塔	bi thaeq thaeq
+疲脫	bi theq
+鐾刀布	bi tau pu
+鐾墨	bi meq
+未老先白頭	mi lau sie baq deu
+米飯籮	mi vae lu
+米淘籮	mi dau lu
+米燒粥	mi sau tsoq
+米花茶	mi ho zo
+米囤	mi den
+米韌湯	mi gnin thaon
+尾尻骨	mi chieu kueq
+彌陀芥菜	mi du ka tshe
+沸滾百燙	fi kuen paq thaon
+飛螞蟻	fi mo gni
+飛象	fi zian
+肺頭	fi deu
+費神思	fi zen sy
+肥頭胖耳朵	vi deu phaon gni tu
+底間	ti kae
+蒂陀	ti du
+剃頭師父	thi deu sy vu
+地基石	di ci zaq
+地園	di yoe
+地竈	di tsau
+地下頭	di ghau deu
+地頭腳根	di deu ciaq ken
+地藏王生日	di zaon vaon san gniq
+地陌生疏	di maq san su
+地鱉蟲	di piq zon
+地栗	di liq
+地擱	di kaoq
+弟新婦	di sin vu
+弟兄淘裏	di shion dau li
+弟兄兩家頭	di shion lian ka deu
+提火	di fu
+提盂	di yu
+提盤	di be
+提莊	di tsaon
+提綽號	di tshaq ghau
+提腳馬	di ciaq mo
+里把路	li po lu
+利市布	li zy pu
+利鈿	li die
+利濕	li saq
+裏牀	li zaon
+裏個	li geq
+裏壁	li piq
+禮人	li gnin
+蠣殼	li khaoq
+擠嘴	tsi tsy
+擠里齋賴	tsi li tsa la
+姊妹淘裏	tsi me dau li
+祭菜	tsi tshe
+棲魚	tshi ng
+西曬日頭	si so gniq deu
+西瓜盤	si ko be
+西瓜蟲	si ko zon
+西裝馬裌	si tsaon mo kaeq
+死賴活纏	si la veq ze
+死蟹一隻	si ha iq tsaq
+死爭	si tsan
+死腔	si chian
+死人牀	si gnin zaon
+死人勿關	si gnin ueq kuae
+死囫圇吞	si veq len then
+細磨快打	si mu khua tan
+細豆	si deu
+細石子	si zaq tsy
+徐天老爺	zi thie lau ya
+齊哇百叫	zi va paq ciau
+齊夜快	zi ya khua
+齊嘲	zi zau
+鱭魚	zi ng
+雞幫	ci paon
+雞登	ci ten
+雞肫乾	ci tsen koe
+雞腳爪	ci ciaq tsau
+雞腳黃	ci ciaq vaon
+雞腳冰	ci ciaq pin
+雞節頭	ci tsiq deu
+雞宿眼	ci soq ngae
+寄爹	ci tia
+寄娘	ci gnian
+起皮盡瘦	chi bi zin seu
+起底貨	chi ti fu
+起臺子	chi de tsy
+起報頭	chi pau deu
+起早落夜	chi tsau laoq ya
+起潮	chi zau
+起頭起腦	chi deu chi nau
+起九	chi cieu
+起油鑊	chi yeu vaoq
+起卦	chi ko
+起花	chi ho
+去風	chi fon
+去濕	chi saq
+汽車夫	chi tsho fu
+契口板	chi kheu pae
+氣水	chi sy
+氣潽潽	chi phu phu
+氣蓋	chi ke
+二奶奶	gni na na
+二紐	gni gnieu
+耳朵環	gni tu guae
+耳朵堆	gni tu te
+耳朵套	gni tu thau
+耳朵洞	gni tu don
+耳馬	gni mo
+耳聆子	gni lin tsy
+伲兩家頭	gni lian ka deu
+呢啥	gni sa
+泥土氣	gni thu chi
+泥墁頂	gni me tin
+泥漿水	gni tsian sy
+泥墩	gni ten
+泥埲塵	gni bon zen
+泥桶	gni don
+泥坺頭	gni beq deu
+儀牆門間	gni zian men kae
+膩心	gni sin
+稀里糊塗	shi li vu du
+稀里光郎	shi li kuaon laon
+稀毛瘌痢	shi mau laeq li
+喜蛛	shi tsyu
+喜封	shi fon
+異是一樣	yi zy iq yan
+異奇各式	yi ji kaoq seq
+衣字旁	i zy baon
+衣頭	i deu
+衣橫頭	i van deu
+衣莊	i tsaon
+衣裳料作	i zaon liau tsaoq
+醫毛病	i mau bin
+意勿過	i ueq ku
+布機	pu ci
+布毛臭	pu mau tsheu
+布草衣裳	pu tshau i zaon
+鋪蓋索	phu ke saoq
+破支落宿	phu tsy laoq soq
+鋪場	phu zan
+婆新婦兩家頭	bu sin vu lian ka deu
+蒲面子	bu mie tsy
+蒲包爿	bu pau bae
+簿面	bu mie
+磨夜作	mu ya tsaoq
+磨黃昏	mu vaon fen
+磨柄	mu pin
+磨心	mu sin
+磨洞	mu don
+夫妻兩家頭	fu tshi lian ka deu
+夫夫	fu fu
+呼呼燙	fu fu thaon
+呼湯喝水	fu thaon heq sy
+火雞麵	fu ci mie
+火氣大	fu chi du
+火老鴉	fu lau au
+火燒火辣	fu sau fu laeq
+火燒木頭	fu sau moq deu
+火油爐子	fu yeu lu tsy
+火通	fu thon
+火赤練	fu tshaq lie
+虎狸斑	fu li pae
+虎撐	fu tshan
+貨色車	fu seq tsho
+戶此	vu tshy
+禾旁程	vu baon zen
+芙月	vu gnioeq
+和尚廟	vu zaon miau
+和束睏	vu soq khuen
+河膠冰凍	vu kau pin ton
+河井水	vu tsin sy
+武氣	vu chi
+胡桃塊	vu dau khue
+胡吆	vu iau
+荷花大少爺	vu ho du sau ya
+無天野地	vu thie ya di
+無受無受	vu zeu vu zeu
+禍中頭	vu tson deu
+舞獅子	vu sy tsy
+糊塗麵	vu du mie
+糊三糊四	vu sae vu sy
+護杈	vu tsho
+多多頭	tu tu deu
+多心思	tu sin sy
+多說多話	tu soeq tu gho
+哆羅呢	tu lu gni
+都城盤	tu zen be
+賭牌	tu ba
+賭神罰咒	tu zen vaeq tseu
+賭銅鈿	tu don die
+拖耳朵	thu gni tu
+拖鞋皮	thu gha bi
+拖袖	thu zieu
+拖賬	thu tsan
+拖糞	thu fen
+拖身體	thu sen thi
+拖腳沒手	thu ciaq meq seu
+土地菩薩	thu di bu saeq
+土白	thu baq
+兔子棉鞋	thu tsy mie gha
+兔子燈	thu tsy ten
+大水大漿	du sy du tsian
+大櫥	du zyu
+大細	du si
+大排骨	du ba kueq
+大家大當	du ka du taon
+大假腔	du ka chian
+大骱	du ga
+大寫字	du sia zy
+大眼麥覷	du ngae maq chi
+大半日	du pe gniq
+大前日	du zie gniq
+大件頭	du jie deu
+大毛病	du mau bin
+大潮汛	du zau sin
+大好佬	du hau lau
+大頭頸	du deu cin
+大後日	du gheu gniq
+大張曉諭	du tsan shiau yu
+大生日	du san gniq
+大牆門	du zian men
+大髈	du phaon
+大講張	du kaon tsan
+大門外頭	du men nga deu
+大餛飩	du ven den
+大勤共	du jin gon
+大衆牲	du tson san
+大阿福	du aeq foq
+大腳娘姨	du ciaq gnian yi
+大腳風	du ciaq fon
+大節頭	du tsiq deu
+大一眼	du iq ngae
+大一半	du iq pe
+大肏𩔈	du tshaoq phoq
+大學生意	du ghaoq san i
+大哭小喊	du khoq siau hae
+大月生	du gnioeq san
+杜布	du pu
+杜做主張	du tsu tsyu tsan
+杜做貨	du tsu fu
+肚皮餓	du bi ngu
+肚裏痛	du li thon
+肚膨氣脹	du ban chi tsan
+肚腸勞曹	du zan lau zau
+肚當	du taon
+塗脫	du theq
+馱馱背	du du pe
+圖死	du si
+駝子瞎眼	du tsy haeq ngae
+攎順毛	lu zen mau
+攎平	lu bin
+鹵搭搭	lu taeq taeq
+路個南面	lu geq ne mie
+路個邊浪	lu geq pie laon
+路個東面	lu geq ton mie
+路個北面	lu geq poq mie
+螺絲批	lu sy phi
+蘆箬	lu gniaq
+蘆席棚	lu ziq ban
+羅圈腳	lu chioe ciaq
+羅宋	lu son
+羅宋毯	lu son thae
+羅宋帽	lu son mau
+櫓捻頭	lu gnie deu
+露梯	lu thi
+露天通事	lu thie thon zy
+玀玀	lu lu
+鑼鼓家生	lu ku ka san
+做市面	tsu zy mie
+做時節	tsu zy tsiq
+做媚眼	tsu mi ngae
+做衣裳	tsu i zaon
+做姑娘	tsu ku gnian
+做債	tsu tsa
+做鞋面	tsu gha mie
+做夜作	tsu ya tsaoq
+做三朝	tsu sae tsau
+做媒人	tsu me gnin
+做岸	tsu ngoe
+做小生意個	tsu siau san i geq
+做小人家	tsu siau gnin ka
+做酒	tsu tsieu
+做舍姆	tsu so m
+做廠	tsu tshan
+做生意個	tsu san i geq
+做場面	tsu zan mie
+做秧田	tsu ian die
+做零碎	tsu lin se
+做新婦	tsu sin vu
+做人做鬼	tsu gnin tsu ciu
+做客人	tsu khaq gnin
+做佛事	tsu veq zy
+做脫	tsu theq
+初裏	tshu li
+初十頭	tshu zeq deu
+銼邊	tshu pie
+蘇灘	su thae
+蘇空頭	su khon deu
+蘇北人	su poq gnin
+蔬菜地	su tshe di
+坐窠	zu khu
+坐家囡	zu ka noe
+坐討債	zu thau tsa
+坐牢監	zu lau kae
+坐莊客人	zu tsaon khaq gnin
+坐凳	zu ten
+坐臀	zu den
+座臺	zu de
+姑面	ku mie
+姑母阿姊	ku m aeq tsi
+古董櫥	ku ton zyu
+果子桶	ku tsy don
+果合盤	ku gheq be
+鼓凳	ku ten
+裹髈	ku phaon
+故勒	ku leq
+過世勒	ku sy leq
+過衣裳	ku i zaon
+過意勿去	ku i ueq chi
+過路郎中	ku lu laon tson
+過橋麵	ku jiau mie
+過房爺	ku vaon ya
+過房娘	ku vaon gnian
+過一潽	ku iq phu
+骷顱頭	khu lu deu
+苦惱子	khu nau tsy
+苦搭搭	khu taeq taeq
+褲片	khu phie
+褲檔	khu taon
+我個	ngu geq
+餓殺鬼	ngu saeq ciu
+鵝得頭	ngu teq deu
+烏里烏糟	u li u tsau
+烏棲	u tshi
+烏泥搭水	u gni taeq sy
+烏蘇天	u su thie
+烏夜摸	u ya moq
+烏炭	u thae
+烏油滴水	u yeu tiq sy
+烏痧脹	u so tsan
+烏盆	u ben
+烏侖塊	u len khue
+烏青塊	u tshin khue
+烏賊魚	u zeq ng
+捂心	u sin
+焐被頭	u bi deu
+焐酥豆	u su deu
+焐窠	u khu
+焐奶頭	u na deu
+焐牀	u zaon
+唩吵	u tshau
+屙藤蒼蠅	u den tshaon yin
+鬼眉	ciu mi
+鬼眉鬼眼	ciu mi ciu ngae
+鬼討好	ciu thau hau
+鬼打棚	ciu tan ban
+鬼搭搭	ciu taeq taeq
+舉壁架子	ciu piq ka tsy
+女個	gniu geq
+盂鉢	yu peq
+雨迷迷	yu mi mi
+雨稠稠	yu zeu zeu
+雨麻花	yu mo ho
+雨落	yu laoq
+椅子背	iu tsy pe
+椅子浪	iu tsy laon
+擺渡口	pa du kheu
+擺丹老	pa tae lau
+擺攤頭	pa thae deu
+擺攤頭個	pa thae deu geq
+擺散	pa sae
+擺肩胛	pa cie ka
+擺奎	pa khue
+擺套嵌	pa thau khae
+擺殺辣海	pa saeq laeq he
+擺活兒勢	pa veq er sy
+擺一歇	pa iq shiq
+擺噱頭	pa shioeq deu
+拜單	pa tae
+拜帖匣	pa thiq ghaeq
+派派	pha pha
+派頭一落	pha deu iq laoq
+排三和土	ba sae vu thu
+排頭排腳	ba deu ba ciaq
+罷勒	ba leq
+罷勿來	ba ueq le
+埋馬桶	ma mo don
+買篩油	ma sa yeu
+賣拳頭	ma jioe deu
+賣票員	ma phiau yoe
+賣頭貨	ma deu fu
+賣茶葉蛋個	ma zo yiq dae geq
+賣花姑娘	ma ho ku gnian
+賣長錠個	ma zan din geq
+賣樣	ma yan
+歪里石角	fa li zaq kaoq
+歪堵裏	fa tu li
+歪扯	fa tsha
+帶纜	ta lae
+帶草字	ta tshau zy
+太監臉	tha kae lie
+太陽帶枷	tha yan ta ka
+太陽眼	tha yan ngae
+大鐾搞	da bi gau
+大菜臺	da tshe de
+大蒜頭	da soe deu
+大包子饅頭	da pau tsy me deu
+大樓房子	da leu vaon tsy
+大餅攤	da pin thae
+大興貨	da shin fu
+汏浴	da yoq
+汏浴間	da yoq kae
+汏浴盆	da yoq ben
+汏浴凳	da yoq ten
+玳瑁貓	da me mau
+奶䫲	na he
+奶塊	na khue
+奶癆	na lau
+奶臭	na tsheu
+奶黃	na vaon
+奶末頭	na meq deu
+奶癤	na tsiq
+奶𩔈肉	na phoq gnioq
+㑚兩家頭	na lian ka deu
+哪能介	na nen ka
+哪能樣子	na nen yan tsy
+垃三	la sae
+賴帶鬍子	la ta vu tsy
+賴柴耙	la za bo
+賴極皮	la jiq bi
+賴學精	la ghaoq tsin
+癩疥瘡	la ka tshaon
+癩蛤巴	la keq po
+癩蛤巴車	la keq po tsho
+抓手抓腳	tsa seu tsa ciaq
+齋尊	tsa tsen
+齋月宮	tsa gnioeq kon
+差邀	tsha iau
+扯士	tsha zy
+扯鑽	tsha tsoe
+扯篷船	tsha bon ze
+灑花	sa ho
+灑藥水	sa yaq sy
+啥叫啥	sa ciau sa
+啥講究	sa kaon cieu
+啥辰光	sa zen kuaon
+柴戶	za vu
+柴柴	za za
+柴爿	za bae
+柴蟬	za ze
+惹屙出	za u tsheq
+惹怪且	za kua tshi
+惹金	za cin
+惹癤	za tsiq
+介許多	ka shiu tu
+家頭	ka deu
+家蛇	ka zo
+家常衣裳	ka zan i zaon
+階沿	ka ye
+街面房子	ka mie vaon tsy
+假癡假呆	ka tshy ka nge
+假雅頭	ka ia deu
+假肩胛	ka cie ka
+假老卵	ka lau loe
+假袖	ka zieu
+解厭氣	ka ie chi
+解溲	ka seu
+架型	ka yin
+嫁男人	ka ne gnin
+嫁囡	ka noe
+價鈿	ka die
+揩布	kha pu
+揩竈布	kha tsau pu
+揩身	kha sen
+揩腳布	kha ciaq pu
+快活銅鈿	kha veq don die
+懈門	ga men
+懈搭搭	ga taeq taeq
+牙屙	nga u
+牙刷杯	nga seq pe
+外底頭	nga ti deu
+外頭人	nga deu gnin
+外甥囡	nga san noe
+外牀	nga zaon
+外八字	nga paeq zy
+外國饅頭	nga koq me deu
+砑草根	nga tshau ken
+蟹肚臍	ha du zi
+蟹陀陀	ha du du
+蟹手蟹腳	ha seu ha ciaq
+蟹爬	ha bo
+蟹腳	ha ciaq
+何裏一個	gha li iq geq
+鞋楦頭	gha shioe deu
+鞋頭腳面	gha deu ciaq mie
+鞋箱	gha sian
+鞋舌頭	gha zeq deu
+阿姨婆婆	a yi bu bu
+挨一從頭	a iq zon deu
+矮頭頸	a deu cin
+矮闥門	a daeq men
+嗲溜溜	tia lieu lieu
+姐姐頭	tsia tsia deu
+借過夜	tsia ku ya
+借房子	tsia vaon tsy
+借因頭	tsia in deu
+笡對過	tshia te ku
+笡頭	tshia deu
+寫文書	sia ven syu
+寫白字	sia baq zy
+斜對過	zia te ku
+斜溝	zia keu
+斜王旁	zia vaon baon
+斜塘藕	zia daon ngeu
+斜白眼	zia baq ngae
+謝媒人	zia me gnin
+解放帽	cia faon mau
+罅齋	shia tsa
+夜市面	ya zy mie
+夜壺臉	ya vu lie
+夜壺頭	ya vu deu
+夜壺箱	ya vu sian
+夜開花	ya khe ho
+夜報	ya pau
+夜頭	ya deu
+夜華	ya gho
+夜出世	ya tsheq sy
+野蠻小囡	ya mae siau noe
+野小鬼	ya siau ciu
+野頭野腦	ya deu ya nau
+野豁豁	ya faeq faeq
+野日頭喫家日頭	ya gniq deu chieq ka gniq deu
+野月喫家月	ya gnioeq chieq ka gnioeq
+爺兩家頭	ya lian ka deu
+霞月	ia gnioeq
+雅梨	ia li
+怪形怪狀	kua yin kua zaon
+怪勿得	kua ueq teq
+快手快腳	khua seu khua ciaq
+快口	khua kheu
+扳坦眼	pae thae ngae
+扳老酒	pae lau tsieu
+扳頭	pae deu
+扳皵絲	pae tshiaq sy
+扳節頭骨	pae tsiq deu kueq
+扳駁	pae poq
+板面孔	pae mie khon
+板煙筒	pae ie don
+板箱	pae sian
+板門	pae men
+板定	pae din
+板扎	pae tsaeq
+板殺數	pae saeq su
+扮烏龜	pae u ciu
+𨂝𨂞勿動	bae thae ueq don
+辦家家	bae ka ka
+辦酒	bae tsieu
+晚爺	mae ya
+晚筍	mae sen
+慢慢叫	mae mae ciau
+番水	fae sy
+翻疤	fae po
+翻行頭	fae ghan deu
+反穿衣	fae tshe i
+反抄耳光	fae tshau gni kuaon
+反綁手	fae paon seu
+反裝門引子	fae tsaon men yin tsy
+凡立丁	vae liq tin
+飯師父	vae sy vu
+飯餈乾	vae zy koe
+飯米	vae mi
+飯籮頭	vae lu deu
+飯窠	vae khu
+飯單	vae tae
+飯單襟	vae tae cin
+飯泡粥	vae phau tsoq
+飯抄	vae tshau
+飯瓜	vae ko
+飯糧	vae lian
+飯湯盅	vae thaon tson
+飯榔頭	vae laon deu
+萬寶全書	vae pau zie syu
+還暖	vae noe
+還報門	vae pau men
+還潮	vae zau
+還潮天	vae zau thie
+還韌	vae gnin
+丹老	tae lau
+單耳朵	tae gni tu
+單衫	tae sae
+單隑人	tae ge gnin
+單照	tae tsau
+單望	tae maon
+單望勿得	tae maon ueq teq
+單零	tae lin
+單角子	tae kaoq tsy
+擔肩胛	tae cie ka
+膽膽大大	tae tae du du
+擔桶	tae don
+攤麵餅	thae mie pin
+攤牀	thae zaon
+坦眼	thae ngae
+坦肩胛	thae cie ka
+炭火盆	thae fu ben
+炭腳	thae ciaq
+嘆苦經	thae khu cin
+但必過	dae piq ku
+淡灰	dae fe
+淡來呱水	dae le kuaq sy
+痰齁	dae heu
+彈子鎖	dae tsy su
+彈眼綠睛	dae ngae loq tsin
+彈老三	dae lau sae
+彈硬	dae ngan
+彈節掐	dae tsiq khaeq
+談山海經	dae sae he cin
+檀香橄欖	dae shian kae lae
+難下去	nae ghau chi
+難杭	nae ghaon
+難末	nae meq
+藍印紙	lae in tsy
+濫污貨	lae u fu
+濫污三鮮湯	lae u sae sie thaon
+濫污人	lae u gnin
+濫了坯	lae liau phe
+濫弄一泡	lae lon iq phau
+懶惰坯	lae du phe
+蘭花豆	lae ho deu
+蘭花節頭	lae ho tsiq deu
+爛泥坯	lae gni phe
+爛泥堆	lae gni te
+爛泥塊	lae gni khue
+爛糊麵	lae vu mie
+爛大塊頭	lae du khue deu
+爛雪	lae siq
+攬紅攬白	lae ghon lae baq
+劗地	tsae di
+劗肉	tsae gnioq
+斬條	tsae diau
+產起	tshae chi
+產緊	tshae cin
+鏟刀	tshae tau
+鏟刀頭	tshae tau deu
+三事件	sae zy jie
+三尾子	sae mi tsy
+三和土	sae vu thu
+三埭頭	sae da deu
+三翻四覆	sae fae sy foq
+三連櫥	sae lie zyu
+三鮮湯	sae sie thaon
+三病六痛	sae bin loq thon
+三巡會	sae zin ve
+三百十	sae paq zeq
+三嚇頭	sae haq deu
+三不時	sae peq zy
+三日兩頭	sae gniq lian deu
+三角檔	sae kaoq taon
+三角身坯	sae kaoq sen phe
+三角粽	sae kaoq tson
+山芋湯	sae yu thaon
+山笆	sae po
+山青水綠	sae tshin sy loq
+散子	sae tsy
+散做	sae tsu
+散鬆	sae son
+站頭	zae deu
+棧條	zae diau
+饞唾星	zae thu sin
+饞癆蟲	zae lau zon
+監瘟	kae uen
+尷里勿尷尬	kae li ueq kae ka
+尷尬頭	kae ka deu
+揀菜	kae tshe
+揀周堂	kae tseu daon
+減菜	kae tshe
+鹼水粽	kae sy tson
+間日會	kae gniq ve
+鉛鉛	khae khae
+鉛桶	khae don
+鉛筆匣子	khae piq ghaeq tsy
+眼閉瞌𥅻	ngae pi kheq tshon
+眼淚出	ngae li tsheq
+眼火	ngae fu
+眼烏珠	ngae u tsyu
+眼眼調	ngae ngae diau
+眼潭	ngae de
+眼仙人	ngae sie gnin
+眼泡皮	ngae phau bi
+眼泡鼻腫	ngae phau biq tson
+眼花碌花	ngae ho loq ho
+眼癢	ngae yan
+眼瞎邋搭	ngae haeq laeq taeq
+眼目清涼	ngae moq tshin lian
+銜牌算命	ghae ba soe min
+餡頭	ghae deu
+鹹貨店	ghae fu tie
+鹹菜色	ghae tshe seq
+鹹酸飯	ghae soe vae
+鹹小菜	ghae siau tshe
+鹹齁	ghae heu
+鹹塔塔	ghae thaeq thaeq
+鹹辣辣	ghae laeq laeq
+鹹白菜	ghae baq tshe
+鹹肉莊	ghae gnioq tsaon
+晏開天	ae khe thie
+晏歇會	ae shiq ve
+廿幾裏	gniae ci li
+廿草頭	gniae tshau deu
+廿七八	gniae tshiq paeq
+罱泥	gniae gni
+關夜學	kuae ya ghaoq
+關飯學	kuae vae ghaoq
+摜派頭	guae pha deu
+摜家摜生	guae ka guae san
+摜炮	guae phau
+摜榔頭	guae laon deu
+摜傷	guae saon
+環龍橋	guae lon jiau
+彎臂巴	uae pi po
+彎椽	uae ze
+彎舌頭	uae zeq deu
+挽水	uae sy
+挽腳	uae ciaq
+挽對	uae te
+揹縴	pe chie
+搬嘴弄舌	pe tsy lon zeq
+搬場星	pe zan sin
+半夜子時	pe ya tsy zy
+半夜飯	pe ya vae
+半夜天	pe ya thie
+半爿俏	pe bae tshiau
+半山勿尷尬	pe sae ueq kae ka
+半邊風	pe pie fon
+半圓臺	pe yoe de
+半當中	pe taon tson
+半勿涼僵	pe ueq lian cian
+半節頭觀音	pe tsiq deu kue in
+半桌	pe tsaoq
+背帶褲	pe ta khu
+背背馱	pe pe du
+背墊	pe die
+背娘舅	pe gnian jieu
+拚得	phe teq
+配胃口	phe ve kheu
+伴房	be vaon
+拌麵	be mie
+背暗	be e
+備弄	be lon
+盤嘴舌	be tsy zeq
+盤淘氣	be dau chi
+盤腸油	be zan yeu
+盤香餅	be shian pin
+賠勿是	be ueq zy
+蟠野貓	be ya mau
+蟠房小姐	be vaon siau tsia
+每日夜裏	me gniq ya li
+煤棧	me zae
+煤抄	me tshau
+煤球店	me jieu tie
+煤行	me ghaon
+滿子魚	me tsy ng
+鞔襠褲	me taon khu
+美人肩	me gnin cie
+灰背	fe pe
+灰袋	fe de
+灰耙	fe bo
+灰湯粽	fe thaon tson
+灰塵白埲	fe zen baq bon
+灰蒙蒙	fe mon mon
+灰節掐	fe tsiq khaeq
+灰禿禿	fe thoq thoq
+晦氣星	fe chi sin
+喚嬌娘	fe ciau gnian
+回嘴回舌	ve tsy ve zeq
+回教堂	ve ciau daon
+回湯	ve thaon
+回籠水	ve lon sy
+胃氣痛	ve chi thon
+換牙齒	ve nga tshy
+換碗	ve ue
+換糖	ve daon
+換糖個	ve daon geq
+爲來爲去	ve le ve chi
+爲只爲	ve tseq ve
+會官司	ve kue sy
+會說會話	ve soeq ve gho
+衛生衫	ve sen sae
+對牢	te lau
+對勿起	te ueq chi
+對勿攏頭	te ueq lon deu
+貪財烏龜	the ze u ciu
+推扳	the pae
+推扳勿起	the pae ueq chi
+推扳一眼眼	the pae iq ngae ngae
+推車撞壁	the tsho zaon piq
+退灰	the fe
+退賬	the tsan
+退縮走	the soq tseu
+苔菜	de tshe
+袋粽	de tson
+臺球拍	de jieu phaq
+臺鐘	de tson
+臺格	de kaq
+內八字	ne paeq zy
+男人家	ne gnin ka
+男個	ne geq
+南貨店	ne fu tie
+南喊	ne hae
+南棗	ne tsau
+南翔饅頭	ne zian me deu
+來西	le si
+來喜媽媽	le shi ma ma
+來三	le sae
+雷響	le shian
+雷神公公	le zen kon kon
+癗癗頭	le le deu
+磚灰店	tse fe tie
+轉念頭	tse gniae deu
+轉頭眩	tse deu yoe
+轉方	tse faon
+穿衣裳	tshe i zaon
+採棉花	tshe mie ho
+採毛道	tshe mau dau
+睬儂白眼	tshe non baq ngae
+串頭繩	tshe deu zen
+菜蒲頭	tshe bu deu
+菜飯店	tshe vae tie
+菜劍	tshe cie
+菜花蛇	tshe ho zo
+菜花甲魚	tshe ho ciaq ng
+菜餅	tshe pin
+菜綠	tshe loq
+扇蚶	se he
+碎瓦爿	se ngau bae
+搧小扇子	se siau se tsy
+材罩	ze tsau
+財香	ze shian
+財神日	ze zen gniq
+船塢公司	ze u kon sy
+船洋	ze yan
+船浪人	ze laon gnin
+裁縫尺	ze von tshaq
+纏頭勢	ze deu sy
+纏頭經	ze deu cin
+纏腳凳	ze ciaq ten
+鱔糊	ze vu
+蠶屙	ze u
+蠶䈆	ze da
+泔腳	ke ciaq
+泔腳缸	ke ciaq kaon
+該落	ke laoq
+該落養新婦	ke laoq yan sin vu
+改幾日	ke ci gniq
+改前日	ke zie gniq
+改卷子	ke cioe tsy
+蓋頭布	ke deu pu
+開書	khe syu
+開普帽	khe phu mau
+開荷蘭水	khe vu lae sy
+開無軌電車	khe vu kue die tsho
+開肚皮	khe du bi
+開牙	khe nga
+開眼烏龜	khe ngae u ciu
+開條斧	khe diau fu
+開紐洞	khe gnieu don
+開車子個	khe tsho tsy geq
+開花賬	khe ho tsan
+開場書	khe zan syu
+開場戲	khe zan shi
+開場鑼鼓	khe zan lu ku
+開相	khe sian
+開烊	khe yan
+開方子	khe faon tsy
+開門炮仗	khe men phau zan
+開皴	khe tshen
+開坼	khe tshaq
+開勺子	khe zaoq tsy
+隑斯林	ge sy lin
+隑身	ge sen
+隑壁驢子	ge piq li tsy
+艾繩	nge zen
+海夫絨	he fu gnion
+海狗腎	he keu zen
+海棠糕	he daon kau
+哀面	e mie
+哀點點	e tie tie
+哀求苦惱	e jieu khu nau
+哀搭	e taeq
+哀個	e geq
+暗底裏	e ti li
+暗霜	e saon
+扁尖	pie tsie
+扁毛衆牲	pie mau tson san
+扁馬桶	pie mo don
+面架子	mie ka tsy
+面顴骨	mie jioe kueq
+面長面短	mie zan mie toe
+面升火	mie sen fu
+面孔別轉去	mie khon beq tse chi
+面孔肉	mie khon gnioq
+面白䩍俏	mie baq liau tshiau
+面結骨	mie ciq kueq
+麵衣餅	mie i pin
+麵店	mie tie
+麵館	mie kue
+麵條子	mie diau tsy
+麵杖魚	mie zan ng
+麵湯水	mie thaon sy
+麵粉	mie fen
+麵筋	mie cin
+麵疙瘩	mie keq taeq
+免青	mie tshin
+典主	tie tsyu
+點朱	tie tsyu
+點介	tie ka
+點點戳戳	tie tie tshoq tshoq
+點香燭	tie shian tsoq
+點心店	tie sin tie
+點工	tie kon
+店規	tie kue
+天火燒	thie fu sau
+天然几	thie ze ci
+天好	thie hau
+天下世界	thie ghau sy ka
+天狗喫月亮	thie keu chieq gnioeq lian
+天打	thie tan
+天亮快	thie lian khua
+天亮曉	thie lian shiau
+天落水	thie laoq sy
+添拖	thie tha
+添油加醬	thie yeu ka tsian
+舔嘴捋舌	thie tsy leq zeq
+田刀	die tau
+田槍岸	die tshian ngoe
+佃戶主	die vu tsyu
+甜味味	die mi mi
+甜蘆粟	die lu soq
+甜醋	die tshu
+甜麵醬	die mie tsian
+甜花笑面	die ho siau mie
+奠耳鄭	die er zen
+電線木頭	die sie moq deu
+電車路	die tsho lu
+電燈廠	die ten tshan
+墊寫板	die sia pae
+墊房	die vaon
+墊襪腳	die maeq ciaq
+連仔	lie zy
+連皮搭骨	lie bi taeq kueq
+連底凍	lie ti ton
+連步三叮囑	lie bu sae tin tsoq
+連衫褲	lie sae khu
+連衫裙	lie sae jiun
+連刀塊	lie tau khue
+連草字	lie tshau zy
+連頭搭腦	lie deu taeq nau
+連辣浪	lie laeq laon
+蓮子羹碗	lie tsy kan ue
+尖嘴弄舌	tsie tsy lon zeq
+尖屁股	tsie phi ku
+尖捻頭	tsie gnie deu
+尖頭辣椒	tsie deu laeq tsiau
+剪節掐	tsie tsiq khaeq
+剪勺	tsie zaoq
+薦屋	tsie aoq
+千把個	tshie po geq
+千人百眼	tshie gnin paq ngae
+千日瘡	tshie gniq tshaon
+槧腳	tshie ciaq
+簽卷	tshie cioe
+簽花字	tshie ho zy
+簽筒	tshie don
+仙老爺	sie lau ya
+先出世	sie tsheq sy
+先勿先	sie ueq sie
+先謁岳	sie iq ngaoq
+鮮健	sie jie
+鮮卜活跳	sie poq veq thiau
+鮮橘水	sie cioeq sy
+選菜	sie tshe
+線襪	sie maeq
+線結	sie ciq
+鏾雞	sie ci
+前世冤家	zie sy ioe ka
+前世一劫	zie sy iq ciq
+前三後四	zie sae gheu sy
+前遭兒子	zie tsau gni tsy
+前劉海	zie lieu he
+前兩日	zie lian gniq
+前個月	zie geq gnioeq
+旋轉碌轉	zie tse loq tse
+旋鑿	zie zoq
+搛菜	cie tshe
+見氣	cie chi
+見數	cie su
+見面鈿	cie mie die
+見瘦	cie seu
+見情	cie zin
+牽磨	chie mu
+牽扳	chie pae
+牽線木人頭	chie sie moq gnin deu
+牽頭皮	chie deu bi
+牽走之	chie tseu tsy
+牽牛鼻頭	chie gnieu biq deu
+牽勻	chie yun
+研焦盆	gnie tsiau ben
+捻捻舞	gnie gnie vu
+捻鑿	gnie zoq
+年紀月生	gnie ci gnioeq san
+年夜快	gnie ya khua
+年夜頭	gnie ya deu
+年朝	gnie tsau
+年糕糰	gnie kau doe
+年頭浪	gnie deu laon
+年凍	gnie ton
+驗貨手	gnie fu seu
+妗夾夾	shie kaeq kaeq
+險介乎	shie cia vu
+險險叫	shie shie ciau
+顯本事	shie pen zy
+沿仔	ye zy
+沿河灘	ye vu thae
+沿街房子	ye ka vaon tsy
+沿鞋條	ye gha diau
+現開銷	ye khe siau
+嫌比	ye pi
+鹽鹵	ye lu
+鹽浸豆	ye tsin deu
+鹽封鹹菜	ye fon ghae tshe
+鹽鋒束束	ye fon soq soq
+鹽肉	ye gnioq
+煙之	ie tsy
+煙紙店	ie tsy tie
+煙絲	ie sy
+咽勿落	ie ueq laoq
+厭酸	ie soe
+燕子窠	ie tsy khu
+燕筍	ie sen
+官塘大路	kue daon du lu
+官白	kue baq
+棺材車	kue ze tsho
+觀音娘娘	kue in gnian gnian
+管頭管腳	kue deu kue ciaq
+桂花甲魚	kue ho ciaq ng
+寬湯	khue thaon
+寬緊帶	khue cin ta
+寬胸	khue shion
+寬拓	khue thaoq
+塊頭肉	khue deu gnioq
+萎萎戚戚	ue ue tshiq tshiq
+碗肚底	ue du ti
+碗頭	ue deu
+碗頭碗腳	ue deu ue ciaq
+碗格	ue kaq
+端午粽	toe ng tson
+鍛磨子	toe mu tsy
+段頭木	doe deu moq
+團圓夜飯	doe yoe ya vae
+斷命	doe min
+暖壽酒	noe zeu tsieu
+暖悠悠	noe ieu ieu
+暖熱	noe gniq
+卵毛	loe mau
+亂夢顛倒	loe maon tie tau
+鑽路子	tsoe lu tsy
+鑽佬	tsoe lau
+猜枚枚子	tshoe me me tsy
+脆花小姐	tshoe ho siau tsia
+歲朝春	soe tsau tshen
+睡茫茫	zoe maon maon
+隨多隨少	zoe tu zoe sau
+隨攏攏	zoe lon lon
+肝胃氣痛	koe ve chi thon
+肝陽	koe yan
+乾西西	koe si si
+乾爛泥	koe lae gni
+乾麵	koe mie
+乾點心	koe tie sin
+乾挑	koe thiau
+乾頭貨	koe deu fu
+乾淨天	koe zin thie
+乾雪	koe siq
+乾血癆	koe shioeq lau
+趕騷雄雞	koe sau yon ci
+芊𦬗	khoe khu
+看財童子	khoe ze don tsy
+看西洋景	khoe si yan cin
+看野眼	khoe ya ngae
+看山水	khoe sae sy
+看面孔	khoe mie khon
+看毛病	khoe mau bin
+看牛郎	khoe gnieu laon
+看冷鋪	khoe lan phu
+看香頭	khoe shian deu
+看光景	khoe kuaon cin
+看勿起	khoe ueq chi
+漢郎頭	hoe laon deu
+汗褲	ghoe khu
+汗背心	ghoe pe sin
+汗酸臭	ghoe soe tsheu
+寒絲絲	ghoe sy sy
+寒毛孔	ghoe mau khon
+寒豆	ghoe deu
+寒場裏	ghoe zan li
+案臺	oe de
+捐鈿	cioe die
+卷氣	cioe chi
+捲子麵	cioe tsy mie
+捲髈	cioe phaon
+捲筆套	cioe piq thau
+絹篩	cioe sy
+絹頭	cioe deu
+圈的文	chioe tiq ven
+勸相打	chioe sian tan
+倦迷迷	jioe mi mi
+蜷頭縮頸	jioe deu soq cin
+權頭	jioe deu
+元寶茶	gnioe pau zo
+元寶魚	gnioe pau ng
+原底	gnioe ti
+原泡茶	gnioe phau zo
+軟冬冬	gnioe ton ton
+圓爐	yoe lu
+圓臺面	yoe de mie
+圓囤	yoe den
+圓釘	yoe tin
+圓麥	yoe maq
+圓藥	yoe yaq
+遠來頭	yoe le deu
+遠轉彎	yoe tse uae
+遠腳灑灑	yoe ciaq sa sa
+懸里懸空	yoe li yoe khon
+冤單	ioe tae
+冤愆	ioe chie
+包飯作	pau vae tsaoq
+包瞞	pau me
+包退還洋	pau the vae yan
+包頭布	pau deu pu
+包打官司	pau tan kue sy
+包腳布	pau ciaq pu
+胞漿水	pau tsian sy
+保大洋	pau da yan
+寶匣	pau ghaeq
+報日	pau gniq
+爆炒米花	pau tshau mi ho
+爆魚	pau ng
+泡立水	phau liq sy
+泡開水	phau khe sy
+刨推	bau the
+暴熱	bau gniq
+毛體太拖	mau thi tha thu
+毛厘	mau li
+毛棲棲	mau tshi tshi
+毛估估	mau ku ku
+毛柴柴	mau za za
+毛毛叫	mau mau ciau
+毛毛頭	mau mau deu
+毛豆子	mau deu tsy
+毛頭姑娘	mau deu ku gnian
+毛腳新婦	mau ciaq sin vu
+牡丹甲魚	mau tae ciaq ng
+冒牢	mau lau
+冒工水	mau kon sy
+帽子頭	mau tsy deu
+帽耳朵	mau gni tu
+帽瑱	mau tsen
+帽舌頭	mau zeq deu
+貓嘆氣	mau thae chi
+貓狗衆牲	mau keu tson san
+貓昏陀	mau fen du
+倒扳賬	tau pae tsan
+倒毛	tau mau
+倒九折	tau cieu tseq
+倒馬桶	tau mo don
+倒掛眉毛	tau ko mi mau
+倒黃梅	tau vaon me
+討替	thau thi
+討虛頭	thau shiu deu
+討惹厭	thau za ie
+討扳賬	thau pae tsan
+討手腳	thau seu ciaq
+討口彩	thau kheu tshe
+討口風	thau kheu fon
+討罵	thau mo
+討話	thau gho
+桃子頭	dau tsy deu
+淘裏	dau li
+淘伴	dau be
+淘湯飯	dau thaon vae
+道士廟	dau zy miau
+盜隔山	dau kaq sae
+稻杈	dau tsho
+稻色頭	dau seq deu
+稻蝨	dau seq
+鬧猛	nau man
+撈橫堂	lau van daon
+老鼠奶	lau tshyu na
+老鼠求簽	lau tshyu jieu tshie
+老鼠形	lau tshyu yin
+老皮膿貢瘡	lau bi non kon tshaon
+老布	lau pu
+老虎牙	lau fu nga
+老虎天窗	lau fu thie tshaon
+老虎黃	lau fu vaon
+老虎榻車	lau fu thaeq tsho
+老虎腳爪	lau fu ciaq tsau
+老虎肉	lau fu gnioq
+老芥菜	lau ka tshe
+老價鈿	lau ka die
+老來子	lau le tsy
+老天菩薩	lau thie bu saeq
+老鹽頭	lau ye deu
+老卵	lau loe
+老刀牌	lau tau ba
+老老早	lau lau tsau
+老老頭	lau lau deu
+老糟	lau tsau
+老酵	lau kau
+老掉	lau diau
+老交	lau ciau
+老口	lau kheu
+老渣渣	lau tso tso
+老娘家	lau gnian ka
+老嫩	lau nen
+老菱	lau lin
+老蟲	lau zon
+老法	lau faeq
+老阿爹	lau aeq tia
+老百曉	lau paq shiau
+老白酒	lau baq tsieu
+老白蝨	lau baq seq
+老甲魚	lau ciaq ng
+老色媒	lau seq me
+老十三	lau zeq sae
+老喫老做	lau chieq lau tsu
+老勿死	lau ueq si
+老結	lau ciq
+老縮	lau soq
+勞曹	lau zau
+勞動大姊	lau don da tsi
+招勢	tsau sy
+招耳朵	tsau gni tu
+招冤做怪	tsau ioe tsu kua
+招貼紙	tsau thiq tsy
+朝數裏	tsau su li
+早晏	tsau ae
+早華	tsau gho
+早筍	tsau sen
+早晨頭	tsau zen deu
+早發頭	tsau faeq deu
+蚤蝨	tsau seq
+照牌頭	tsau ba deu
+罩袖	tsau zieu
+竈肚	tsau du
+竈家菩薩	tsau ka bu saeq
+竈山	tsau sae
+竈面磚	tsau mie tse
+竈門洞	tsau men don
+竈豁豁裏	tsau faeq faeq li
+抄排	tshau ba
+抄牙齒	tshau nga tshy
+抄下巴	tshau ghau bo
+抄湯	tshau thaon
+抄發祿	tshau faeq loq
+抄石角	tshau zaq kaoq
+操牌	tshau ba
+吵世界	tshau sy ka
+吵新房	tshau sin vaon
+炒米花	tshau mi ho
+炒麵	tshau mie
+草棲	tshau tshi
+草楷	tshau kha
+草簾子	tshau lie tsy
+草棚棚	tshau ban ban
+草席	tshau ziq
+耖田	tshau die
+燒火凳	sau fu ten
+燒火弄堂	sau fu lon daon
+燒飯師父	sau vae sy vu
+燒小菜	sau siau tshe
+燒窯個	sau yau geq
+燒腳	sau ciaq
+掃青碼子	sau tshin mo tsy
+少年白	sau gnie baq
+皂隸	zau di
+造造反反	zau zau fae fae
+造房子	zau vaon tsy
+紹興戲	zau shin shi
+紹興大班	zau shin du pae
+朝仔	zau zy
+朝外頭	zau nga deu
+朝南坐	zau ne zu
+朝天睏	zau thie khuen
+槽槽	zau zau
+槽頭肉	zau deu gnioq
+潮來	zau le
+潮來水	zau le sy
+潮頭囡	zau deu noe
+潮濕天	zau saq thie
+潮落水	zau laoq sy
+交我	kau ngu
+交秋	kau tshieu
+交郎中	kau laon tson
+交春	kau tshen
+交伏	kau voq
+高墩	kau ten
+高腳饅頭	kau ciaq me deu
+高腳盆子	kau ciaq ben tsy
+高腳腳桶	kau ciaq ciaq don
+膏滋藥	kau tsy yaq
+膏方	kau faon
+絞絲邊旁	kau sy pie baon
+絞捩棒	kau liq baon
+敲開木魚	khau khe moq yu
+敲天牌	khau thie ba
+敲紗	khau so
+敲甏底	khau ban ti
+敲釘轉腳	khau tin tse ciaq
+考籃	khau lae
+烤子魚	khau tsy ng
+靠手椅	khau seu iu
+靠右手	khau yeu seu
+靠東橫頭	khau ton van deu
+搞路子	gau lu tsy
+搞七廿三	gau tshiq gniae sae
+攪頭勢	gau deu sy
+瓦爿餅	ngau bae pin
+瓦老爺	ngau lau ya
+瓦楞草	ngau len tshau
+瓦泠	ngau lin
+咬牙齒印	ngau nga tshy in
+咬口	ngau kheu
+咬極口	ngau jiq kheu
+嗷食	ngau zeq
+熬好戲	ngau hau shi
+熬勿得	ngau ueq teq
+好戶頭	hau vu deu
+好看相	hau khoe sian
+好好叫	hau hau ciau
+好人家大細	hau gnin ka du si
+好勒	hau leq
+好喫果子	hau chieq ku tsy
+好一眼	hau iq ngae
+好說好話	hau soeq hau gho
+下預告	ghau yu kau
+下竈	ghau tsau
+下風頭	ghau fon deu
+下隻角	ghau tsaq kaoq
+丫求苦惱	au jieu khu nau
+丫杈頭	au tsho deu
+凹進凸出	au tsin deq tsheq
+懊憦	au lau
+扷磨	au mu
+拗味	au mi
+拗手勁	au seu cin
+拗春冷	au tshen lan
+拗出挖進	au tsheq uaeq tsin
+表汗	piau ghoe
+表阿姊	piau aeq tsi
+表阿妹	piau aeq me
+裱心紙	piau sin tsy
+描紅簿	miau ghon bu
+刁鑽促掐	tiau tsoe tshoq khaeq
+鳥窠	tiau khu
+吊櫥	tiau zyu
+吊提	tiau di
+吊眼皮	tiau ngae bi
+吊鹽水	tiau ye sy
+吊車子	tiau tsho tsy
+吊長絲瓜	tiau zan sy ko
+吊心境	tiau sin cin
+吊桶繩	tiau don zen
+挑頭路	thiau deu lu
+挑方巾	thiau faon cin
+跳浜	thiau pan
+跳橡皮筋	thiau zian bi cin
+跳蝨	thiau seq
+條頭糕	diau deu kau
+掉勿落	diau ueq laoq
+調排	diau ba
+調槍花	diau tshian ho
+調龍燈	diau lon ten
+潦草字	liau tshau zy
+焦毛氣	tsiau mau chi
+繰邊	tshiau pie
+硝皮作	siau bi tsaoq
+小豬玀	siau tsy lu
+小米子	siau mi tsy
+小姊妹淘裏	siau tsi me dau li
+小蒲桃	siau bu dau
+小大姐	siau du tsia
+小肚皮	siau du bi
+小鬼丫頭	siau ciu au deu
+小排骨	siau ba kueq
+小家敗氣	siau ka ba chi
+小矮凳	siau a ten
+小寫字	siau sia zy
+小爺叔	siau ya soq
+小乖人	siau kua gnin
+小菜場	siau tshe zan
+小殮	siau lie
+小寒豆	siau ghoe deu
+小寒頭	siau ghoe deu
+小圓子	siau yoe tsy
+小爆眼	siau pau ngae
+小刁碼子	siau tiau mo tsy
+小馬裌	siau mo kaeq
+小花面	siau ho mie
+小腸氣	siau zan chi
+小髈	siau phaon
+小堂名	siau daon min
+小塘菜	siau daon tshe
+小盆子	siau ben tsy
+小襟	siau cin
+小籠饅頭	siau lon me deu
+小八辣子	siau paeq laeq tsy
+小腳褲	siau ciaq khu
+小腳鞋子	siau ciaq gha tsy
+小腳粽	siau ciaq tson
+小滴子帽	siau tiq tsy mau
+小節頭	siau tsiq deu
+小即零丁	siau tsiq lin tin
+小一半	siau iq pe
+小樂惠	siau laoq ve
+小木作	siau moq tsaoq
+小月生	siau gnioeq san
+笑面老虎	siau mie lau fu
+笑面堂堂	siau mie daon daon
+笑話奇談	siau gho ji dae
+膠菜	ciau tshe
+澆糞	ciau fen
+嬌寡	ciau ko
+嬌鳳	ciau von
+叫喜	ciau shi
+叫苦惱	ciau khu nau
+叫句子	ciau ciu tsy
+叫扁	ciau pie
+叫饒	ciau gniau
+叫名叫姓	ciau min ciau sin
+叫應	ciau in
+教棒	ciau baon
+教門館子	ciau men kue tsy
+蹺腳	chiau ciaq
+巧月	chiau gnioeq
+翹老三	chiau lau sae
+翹鬆鬆	chiau son son
+蹺二郎腿	chiau er laon the
+繞山頭	gniau sae deu
+繞腳布	gniau ciaq pu
+餚肉麵	shiau gnioq mie
+孝孫	shiau sen
+舀糞	yau fen
+搖虎撐	yau fu tshan
+搖船個	yau ze geq
+窯貨店	yau fu tie
+耀眼睛	yau ngae tsin
+耀梗	yau kan
+幺二角落	iau gni kaoq laoq
+妖怪精	iau kua tsin
+妖聲怪氣	iau san kua chi
+闄轉	iau tse
+闄場	iau zan
+腰子病	iau tsy bin
+腰菱	iau lin
+要長要短	iau zan iau toe
+要場面	iau zan mie
+要緊要慢	iau cin iau mae
+兜火	teu fu
+兜篷	teu bon
+偷私乖	theu sy kua
+偷來人參	theu le gnin sen
+偷瓜精	theu ko tsin
+偷糞老鼠	theu fen lau tshyu
+偷影蟠影	theu in be in
+透火棒	theu fu baon
+豆牛	deu gnieu
+豆沙色	deu so seq
+豆結	deu ciq
+投人身	deu gnin sen
+投帖	deu thiq
+痘神娘娘	deu zen gnian gnian
+頭裏痛	deu li thon
+頭起頭	deu chi deu
+頭窠蛋	deu khu dae
+頭眠	deu mie
+頭鈿	deu die
+頭端面正	deu toe mie tsen
+頭刀肉	deu tau gnioq
+頭腦子	deu nau tsy
+頭腦殼	deu nau khaoq
+頭頭轉	deu deu tse
+頭紐	deu gnieu
+頭橫頭	deu van deu
+頭浪	deu laon
+頭渾	deu ven
+頭頂心	deu tin sin
+頭性性	deu sin sin
+頭頸套	deu cin thau
+頭寣	deu feq
+僂佝	leu geu
+漏臍風	leu zi fon
+漏肩風	leu cie fon
+漏風牙	leu fon nga
+漏縫	leu von
+嘍孛相	leu beq sian
+樓梯門	leu thi men
+樓浪	leu laon
+走梳頭	tseu sy deu
+走路場	tseu lu zan
+走做	tseu tsu
+走潮	tseu zau
+走油肉	tseu yeu gnioq
+走陽	tseu yan
+走方郎中	tseu faon laon tson
+走黃	tseu vaon
+走月亮	tseu gnioeq lian
+皺皮阿奶	tseu bi aeq na
+皺邊	tseu pie
+縐紗餛飩	tseu so ven den
+醜百怪	tsheu paq kua
+臭乳腐	tsheu zyu vu
+臭梧桐	tsheu vu don
+臭鹵	tsheu lu
+臭要死	tsheu iau si
+臭豆腐乾	tsheu deu vu koe
+臭蝨	tsheu seq
+收老人	seu lau gnin
+收身	seu sen
+收骨頭	seu kueq deu
+收斫稻	seu tsaoq dau
+收福	seu foq
+餿氣	seu chi
+手提燈	seu di ten
+手癱腳軟	seu thae ciaq gnioe
+手攙手	seu tshae seu
+手摜脫	seu guae theq
+手工生活	seu kon san veq
+手節頭	seu tsiq deu
+守生	seu san
+首飾匣	seu seq ghaeq
+瘦長條子	seu zan diau tsy
+瘦呱呱	seu kuaq kuaq
+揉肚腸	zeu du zan
+揉藤瓜	zeu den ko
+壽字香	zeu zy shian
+壽器店	zeu chi tie
+壽麵	zeu mie
+壽幛	zeu tsaon
+壽星頭	zeu sin deu
+壽星竹	zeu sin tsoq
+壽燭	zeu tsoq
+勾尖	keu tsie
+勾頸搭背	keu cin taeq pe
+溝勒匠	keu leq zian
+狗窠	keu khu
+狗涎水	keu ye sy
+狗咬鑼	keu ngau lu
+狗生日	keu san gniq
+狗食鉢	keu zeq peq
+枸杞頭	keu chi deu
+枸橘藜	keu cioeq li
+摳地牌	kheu di ba
+瞘牙齒	kheu nga tshy
+瞘眼	kheu ngae
+口眼勿閉	kheu ngae ueq pi
+口涎水	kheu ye sy
+口輕飄飄	kheu chin phiau phiau
+扣扣叫	kheu kheu ciau
+齁世	heu sy
+齁世天	heu sy thie
+厚皮豬玀	gheu bi tsy lu
+厚粥	gheu tsoq
+後頭枕	gheu deu tsen
+後樓	gheu leu
+後生家	gheu san ka
+後廂房	gheu sian vaon
+後客堂	gheu khaq daon
+後謁岳	gheu iq ngaoq
+候口	gheu kheu
+候分候數	gheu fen gheu su
+喉蛾	gheu ngu
+猴極	gheu jiq
+傴籃	eu lae
+傴籃禿	eu lae thoq
+留聲機器	lieu sen ci chi
+流珠	lieu tsyu
+流醫	lieu i
+酒水糊塗	tsieu sy vu du
+酒排間	tsieu ba kae
+酒鈿	tsieu die
+酒糟鼻頭	tsieu tsau biq deu
+酒甏	tsieu ban
+皺皮皺捺	tsieu bi tsieu naeq
+秋賴柴	tshieu la za
+秋香色	tshieu shian seq
+秋孛碌	tshieu beq loq
+繡球風	sieu jieu fon
+繡娘	sieu gnian
+九子盤	cieu tsy be
+九九折	cieu cieu tseq
+韭芽	cieu nga
+韭菜麵	cieu tshe mie
+救火會	cieu fu ve
+救命車	cieu min tsho
+救命王菩薩	cieu min vaon bu saeq
+求簽	jieu tshie
+求仙方	jieu sie faon
+求允	jieu iun
+求八字	jieu paeq zy
+求帖	jieu thiq
+牛眼罩	gnieu ngae tsau
+牛鞭子	gnieu pie tsy
+牛舌頭	gnieu zeq deu
+牛鼻銷	gnieu biq siau
+紐襻	gnieu phae
+紐頭	gnieu deu
+紐洞	gnieu don
+友輩	yeu pe
+右半爿	yeu pe bae
+有氣性	yeu chi sin
+有數脈	yeu su maq
+有且可	yeu tshia khu
+有還價	yeu vae ka
+有眼瞎子	yeu ngae haeq tsy
+有咬嚼	yeu ngau ziaq
+有要嘸緊	yeu iau m cin
+有話有商量	yeu gho yeu saon lian
+有長性	yeu zan sin
+有常時	yeu zan zy
+有上落	yeu zaon laoq
+有講張	yeu kaon tsan
+有心思	yeu sin sy
+有心相	yeu sin sian
+有骨子	yeu kueq tsy
+油脂夾膩	yeu tsy kaeq gni
+油水飯	yeu sy vae
+油膩光菜	yeu gni kuaon tshe
+油羅羅	yeu lu lu
+油灰節掐	yeu fe tsiq khaeq
+油面搨	yeu mie thaeq
+油麵筋	yeu mie cin
+油頭繩	yeu deu zen
+油氽果肉	yeu then ku gnioq
+油桐樹	yeu don zyu
+油發肉皮	yeu faeq gnioq bi
+油落落	yeu laoq laoq
+油博士	yeu poq zy
+游火蟲	yeu fu zon
+游沿摸索	yeu ye moq soq
+游碼頭	yeu mo deu
+巴望勿得	po maon ueq teq
+把屙	po u
+把根	po ken
+壩頭	po deu
+怕光	pho kuaon
+怕縮絲絲	pho soq sy sy
+扒兒手	bo er seu
+爬來碌起	bo le loq chi
+爬上司	bo zaon sy
+䶕牙齒	bo nga tshy
+馬蘭頭	mo lae deu
+馬浪蕩	mo laon daon
+馬拎燈	mo lin ten
+馬鈴	mo lin
+馬鈴浜瓜	mo lin pan ko
+馬桶間	mo don kae
+馬桶箱	mo don sian
+馬桶豁筅	mo don faeq sie
+馬裌	mo kaeq
+麻腐	mo vu
+麻酥糖	mo su daon
+麻蜆子	mo shie tsy
+麻花雨	mo ho yu
+麻將堂	mo tsian daon
+麻辣辣	mo laeq laeq
+遮世人眼	tso sy gnin ngae
+遮糊面子	tso vu mie tsy
+痄腮脹	tso se tsan
+詐人	tso gnin
+叉袋	tsho de
+叉胸袋	tsho shion de
+車子外頭	tsho tsy nga deu
+車子前頭	tsho tsy zie deu
+車子後頭	tsho tsy gheu deu
+車鯿魚	tsho pie ng
+車桁	tsho ghan
+車玉器	tsho gnioq chi
+差二勿多	tsho gni ueq tu
+差扳	tsho pae
+差扳勿起	tsho pae ueq chi
+差殺有限	tsho saeq yeu ghae
+差勿多	tsho ueq tu
+差一眼	tsho iq ngae
+沙胡嚨	so vu lon
+沙角菱	so kaoq lin
+舍姆裏	so m li
+舍姆娘	so m gnian
+捨勿得	so ueq teq
+曬衣裳	so i zaon
+茶桶	zo don
+茶食店	zo zeq tie
+蛇蛻殼	zo thoe khaoq
+蛇蟲百腳	zo zon paq ciaq
+蛇脫腳	zo theq ciaq
+瓜子片	ko tsy phie
+掛涎水	ko ye sy
+掛龍	ko lon
+跨大步	kho da bu
+花里花綠	ho li ho loq
+花里八賴	ho li paeq la
+花几	ho ci
+花磚地面	ho tse di mie
+花鰱	ho lie
+花煙間	ho ie kae
+花卷	ho cioe
+花妙	ho miau
+花頭花腦	ho deu ho nau
+花頭經	ho deu cin
+花樣經	ho yan cin
+花粉店	ho fen tie
+花生衣	ho sen i
+花功道地	ho kon dau di
+花格子門	ho kaq tsy men
+花席店	ho ziq tie
+化錠	ho din
+化人堆	ho gnin te
+畫地圖	gho di du
+畫張	gho tsan
+畫鏡線	gho cin sie
+話壞	gho va
+話把戲	gho po shi
+話長話短	gho zan gho toe
+話睏話	gho khuen gho
+話搭頭	gho taeq deu
+話孛相	gho beq sian
+話勿出	gho ueq tsheq
+劃飯	gho vae
+搲空	o khon
+喔喔雞	o o ci
+畝把田	m po die
+嘸滋味	m tsy mi
+嘸數	m su
+嘸啥哪能	m sa na nen
+嘸啥啥	m sa sa
+嘸還價	m vae ka
+嘸關攔	m kuae lae
+嘸千嘸萬	m tshie m vae
+嘸淘成	m dau zen
+嘸咬嚼	m ngau ziaq
+嘸了日	m liau gniq
+嘸聊摸	m liau moq
+嘸要嘸緊	m iau m cin
+嘸頭告示	m deu kau zy
+嘸頭信	m deu sin
+嘸頭帖子	m deu thiq tsy
+嘸場面	m zan mie
+嘸本生意	m pen san i
+嘸進出	m tsin tsheq
+嘸清野頭	m tshin ya deu
+嘸清頭	m tshin deu
+嘸心相	m sin sian
+嘸用	m yon
+嘸用坯	m yon phe
+嘸用黑心人	m yon heq sin gnin
+嘸藥醫	m yaq i
+嘸沒	m meq
+嘸設法	m seq faeq
+嘸落場	m laoq zan
+五䫲六腫	ng he loq tson
+五件頭	ng jie deu
+五化細散	ng ho si sae
+五香豆	ng shian deu
+五荒六月	ng faon loq gnioeq
+五葷六素	ng fen loq su
+魚仙人	ng sie gnin
+魚圓	ng yoe
+魚泡泡	ng phau phau
+魚生粥	ng san tsoq
+魚盆	ng ben
+魚蛤鰓	ng keq se
+浜灘	pan thae
+浜兜	pan teu
+浜瓜	pan ko
+乓頭酒	phan deu tsieu
+碰和臺	phan vu de
+蚌殼棉鞋	ban khaoq mie gha
+碰門	ban men
+碰額角頭	ban ngaq kaoq deu
+碰哭精	ban khoq tsin
+甏頭鹹菜	ban deu ghae tshe
+猛門	man men
+橫堵裏	van tu li
+橫白眼	van baq ngae
+橫得頭	van teq deu
+橫一歇	van iq shiq
+橫觸槍	van tshoq tshian
+打勢	tan sy
+打派司	tan pha sy
+打襉	tan kae
+打開司	tan khe sy
+打蓮湘	tan lie sian
+打官司草	tan kue sy tshau
+打乾呃	tan koe eq
+打拳蛆	tan jioe tshi
+打腰鼓	tan iau ku
+打頭塔	tan deu thaeq
+打沙蟹	tan so ha
+打棚	tan ban
+打冷呃	tan lan eq
+打昏塗	tan fen du
+打乒乓	tan phin phan
+打菱角	tan lin kaoq
+打金針	tan cin tsen
+打中覺	tan tson kau
+打公館	tan kon kue
+打窮結	tan jion ciq
+打雄	tan yon
+打雜差	tan zeq tsha
+打佮	tan keq
+打疙頓	tan keq ten
+打瞌𥅻	tan kheq tshon
+打勿識秤	tan ueq seq tshen
+打積食	tan tsiq zeq
+打切口	tan tshiq kheu
+打霍險	tan haoq shie
+宕頭	dan deu
+宕宕圈	dan dan chioe
+冷水壺	lan sy vu
+冷飯頭	lan vae deu
+冷面滑稽	lan mie vaeq ci
+冷麵	lan mie
+冷天冷世	lan thie lan sy
+冷麻痧	lan mo so
+冷夯頭	lan han deu
+冷餛飩	lan ven den
+冷陌生頭	lan maq san deu
+冷角落	lan kaoq laoq
+爭嘴爭舌	tsan tsy tsan zeq
+爭食潭	tsan zeq de
+長發頭裏	tsan faeq deu li
+帳竿竹	tsan koe tsoq
+帳門	tsan men
+帳頂	tsan tin
+脹底子	tsan ti tsy
+脹家當	tsan ka taon
+賬臺	tsan de
+賬房間	tsan vaon kae
+撐士	tshan zy
+撐腰糕	tshan iau kau
+撐頭	tshan deu
+撐牆	tshan zian
+撐檔	tshan taon
+撐壓棒	tshan aeq baon
+生梨	san li
+生梨瓜	san li ko
+生意清	san i tshin
+生啦	san la
+生小囡	san siau noe
+生油臭	san yeu tsheu
+生瓜	san ko
+生病天	san bin thie
+生病人	san bin gnin
+生疔瘡	san tin tshaon
+生清	san tshin
+生孛落托	san beq laoq thaoq
+生𤿩𤿩	san khaoq khaoq
+長臍	zan zi
+長埭頭日腳	zan da deu gniq ciaq
+長臺	zan de
+長條子	zan diau tsy
+長條桌	zan diau tsaoq
+長腰細頸	zan iau si cin
+長腰腰	zan iau iau
+長壽麵	zan zeu mie
+長錠	zan din
+長鱗	zan lin
+長腳雨	zan ciaq yu
+常怕	zan pho
+常樂錢	zan laoq zie
+場東	zan ton
+剩貨	zan fu
+耿轉做	kan tse tsu
+梗子	kan tsy
+骾牢	kan lau
+骾骾叫	kan kan ciau
+坑棚	khan ban
+坑缸	khan kaon
+硬做主張	ngan tsu tsyu tsan
+硬柴	ngan za
+硬頭	ngan deu
+硬頭家生	ngan deu ka san
+硬爭	ngan tsan
+硬張	ngan tsan
+硬嗆嗆	ngan tshian tshian
+硬勁	ngan cin
+硬扎	ngan tsaeq
+硬柏紙	ngan paq tsy
+硬出頭	ngan tsheq deu
+硬𤿩𤿩	ngan khaoq khaoq
+亨孛冷	han beq lan
+行盤	ghan be
+行打	ghan tan
+行身勿動	ghan sen ueq don
+行篷船	ghan bon ze
+行腳頭	ghan ciaq deu
+杏子乾	ghan tsy koe
+兩尾子	lian mi tsy
+兩起生	lian chi san
+兩扯扯	lian tsha tsha
+兩爿生	lian bae san
+兩面黃	lian mie vaon
+兩頭爿	lian deu bae
+兩橫頭	lian van deu
+兩旁邊	lian baon pie
+兩用衫	lian yon sae
+兩個頭腡	lian geq deu lu
+亮頭裏	lian deu li
+亮打亮	lian tan lian
+量米	lian mi
+量地皮	lian di bi
+量來	lian le
+糧串	lian tshe
+漿衣裳	tsian i zaon
+醬乳腐	tsian zyu vu
+醬油湯	tsian yeu thaon
+槍斃鬼	tshian bi ciu
+搶四角	tshian sy kaoq
+搶牙	tshian nga
+搶羹飯	tshian kan vae
+相贏	sian yin
+相攏送	sian lon son
+箱櫥	sian zyu
+箱夾	sian kaeq
+相面先生	sian mie sie san
+相道	sian dau
+象牙紅	zian nga ghon
+詳簽卷	zian tshie cioe
+像腔	zian chian
+像不同	zian peq don
+橡皮電車	zian bi die tsho
+橡皮魚	zian bi ng
+牆頭外頭	zian deu nga deu
+牆門	zian men
+牆門間	zian men kae
+牆夾弄	zian kaeq lon
+牆腳根	zian ciaq ken
+蟓子	zian tsy
+羌餅	chian pin
+強盜坯	jian dau phe
+強兇霸道	jian shion po dau
+犟白嘴	jian baq tsy
+娘兩家頭	gnian lian ka deu
+香榧子	shian fi tsy
+香爐腳	shian lu ciaq
+香酥餅	shian su pin
+香灰色	shian fe seq
+香面孔	shian mie khon
+香涎蟲	shian ye zon
+香煙店	shian ie tie
+香煙咬子	shian ie ngau tsy
+香煙殼子	shian ie khaoq tsy
+香脆餅	shian tshoe pin
+香玄紗	shian yoe so
+香瓜子	shian ko tsy
+香花被褥	shian ho bi gnioq
+香堂	shian daon
+香樟木	shian tsaon moq
+香椿頭	shian tshen deu
+香鼻頭	shian biq deu
+響勿落	shian ueq laoq
+向導社	shian dau ze
+羊眼	yan ngae
+羊棚	yan ban
+佯假勸	yan ka chioe
+洋雞	yan ci
+洋尼姑	yan gni ku
+洋簿	yan bu
+洋貨店	yan fu tie
+洋鉛	yan khae
+洋鉛桶	yan khae don
+洋鈿	yan die
+洋線團	yan sie doe
+洋泡泡	yan phau phau
+洋刀	yan tau
+洋淘淘	yan dau dau
+洋老蟲	yan lau zon
+洋瓦	yan ngau
+洋橋	yan jiau
+洋裝癟三	yan tsaon piq sae
+洋行大班	yan ghaon da pae
+洋行小鬼	yan ghaon siau ciu
+洋盆	yan ben
+洋芹	yan jin
+洋風爐	yan fon lu
+洋蟲	yan zon
+洋襪	yan maeq
+洋蠟燭	yan laeq tsoq
+洋白頭	yan baq deu
+洋鐵鋪	yan thiq phu
+陽春麵	yan tshen mie
+揚麥	yan maq
+楊樹頭	yan zyu deu
+楊妃榻	yan fi thaeq
+楊梅瘡	yan me tshaon
+養豬玀個	yan tsy lu geq
+養刁	yan tiau
+養小囡	yan siau noe
+養身娘	yan sen gnian
+養新婦	yan sin vu
+癢監瘡	yan kae tshaon
+央腔	ian chian
+秧把頭	ian po deu
+橫𠡒	uan te
+綁腿布	paon the pu
+髈豁郎當	phaon faeq laon taon
+防風鏡	baon fon cin
+旁旁	baon baon
+棒香	baon shian
+鰟鮍魚	baon bi ng
+忘記大	maon ci du
+望外頭	maon nga deu
+望高	maon kau
+網絲骨	maon sy kueq
+網船	maon ze
+網線袋	maon sie de
+網浪油	maon laon yeu
+方柿	faon zy
+方臺	faon de
+方作	faon tsaoq
+放過門	faon ku men
+放夜學	faon ya ghaoq
+放飯學	faon vae ghaoq
+放花筒	faon ho don
+放心托膽	faon sin thaoq tae
+放尺	faon tshaq
+放鼻紅	faon biq ghon
+房子外頭	vaon tsy nga deu
+房子後頭	vaon tsy gheu deu
+房數裏	vaon su li
+黃泥螺	vaon gni lu
+黃糯糯	vaon nu nu
+黃籃頭	vaon lae deu
+黃蜆	vaon shie
+黃牛肩胛	vaon gnieu cie ka
+黃花郎	vaon ho laon
+黃魚肚皮	vaon ng du bi
+黃魚腦子	vaon ng nau tsy
+黃胖綠	vaon phaon loq
+黃狼	vaon laon
+黃狼屁	vaon laon phi
+黃狼節頭	vaon laon tsiq deu
+黃昏曉	vaon fen shiau
+黃昏頭	vaon fen deu
+黃昏戌時	vaon fen siq zy
+黃鬆糕	vaon son kau
+黃熟梅子	vaon zoq me tsy
+簧鎖	vaon su
+當場戳	taon zan tshoq
+當葷	taon fen
+當中橫裏	taon tson van li
+當中人	taon tson gnin
+當中節頭	taon tson tsiq deu
+擋舵	taon du
+當仔	taon tsy
+湯水圓	thaon sy yoe
+湯三鮮	thaon sae sie
+湯山芋	thaon sae yu
+湯麵	thaon mie
+湯淘飯	thaon dau vae
+𢴳風牌	thaon fon ba
+鐋頭	thaon deu
+淌白	thaon baq
+躺死屍	thaon si sy
+躺一歇	thaon iq shiq
+趟數	thaon su
+宕賬	daon tsan
+堂幔	daon me
+堂阿哥	daon aeq ku
+堂阿姐	daon aeq tsia
+塘肚	daon du
+塘藕	daon ngeu
+糖山楂	daon sae tso
+糖茶	daon zo
+糖粥	daon tsoq
+盪河船	daon vu ze
+盪口杯	daon kheu pe
+鏜鑼	daon lu
+誏聲	laon sen
+郎戇	laon gaon
+郎搭	laon taeq
+廊棚	laon ban
+㫰衣裳	laon i zaon
+㫰竿	laon koe
+莊票	tsaon phiau
+裝假肚	tsaon ka du
+裝戇	tsaon gaon
+掌禮	tsaon li
+倉庫場	tshaon khu zan
+窗口外頭	tshaon kheu nga deu
+唱口聲	tshaon kheu sen
+唱滑稽個	tshaon vaeq ci geq
+唱獨腳戲	tshaon doq ciaq shi
+闖禍坯	tshaon vu phe
+闖鄉鄰	tshaon shian lin
+桑子	saon tsy
+墒溝	saon keu
+霜打	saon tan
+雙耳朵	saon gni tu
+雙腡	saon lu
+雙滿月	saon me yoeq
+雙隑人	saon ge gnin
+雙料頭	saon liau deu
+雙釀糰	saon gnian doe
+雙虹	saon ghon
+雙角子	saon kaoq tsy
+上巳節	zaon zy tsiq
+上譜	zaon phu
+上鞋子	zaon gha tsy
+上南	zaon ne
+上肩	zaon cie
+上馬桶	zaon mo don
+上棚	zaon ban
+上生意	zaon san i
+上場昏	zaon zan fen
+上腔	zaon chian
+上當真	zaon taon tsen
+上秤	zaon tshen
+上心事	zaon sin zy
+上人家	zaon gnin ka
+上刑罰	zaon yin vaeq
+上風頭	zaon fon deu
+上柵	zaon saq
+上脫一樁	zaon theq iq tsaon
+上個號頭	zaon geq ghau deu
+上勿上	zaon ueq zaon
+上霍	zaon haoq
+牀圍	zaon yu
+牀橫頭	zaon van deu
+牀頂板	zaon tin pae
+江湖先生	kaon vu sie san
+江北棚棚	kaon poq ban ban
+江北人	kaon poq gnin
+扛嘴皮	kaon tsy bi
+扛肩胛	kaon cie ka
+缸底	kaon ti
+缸爿雲	kaon bae yun
+缸甏店	kaon ban tie
+剛炭	kaon thae
+剛正好	kaon tsen hau
+剛白圖	kaon baq du
+鋼皮尺	kaon bi tshaq
+鋼中	kaon tson
+鋼中鑊子	kaon tson ghaoq tsy
+講張	kaon tsan
+講夢話	kaon maon gho
+講斤頭	kaon cin deu
+講孛相	kaon beq sian
+囥肉	khaon gnioq
+炕几	khaon ci
+戇大	gaon du
+戇大女婿	gaon du gniu si
+昂板	ngaon pae
+行情行市	ghaon zin ghaon zy
+杭州籃	ghaon tseu lae
+杭勿住	ghaon ueq zyu
+杭鐵頭	ghaon thiq deu
+㽘頭地	ghaon deu di
+項鏈	ghaon lie
+絎針	ghaon tsen
+骯三	aon sae
+骯小囡	aon siau noe
+䱀䲉魚	aon sy ng
+光麵	kuaon mie
+光標相	kuaon piau sian
+廣漆	kuaon tshiq
+廣勺	kuaon zaoq
+汪汪狗	uaon uaon keu
+本地灘簧	pen di thae vaon
+本地房子	pen di vaon tsy
+本街弟兄	pen ka di shion
+本鈿	pen die
+本元	pen gnioe
+噴鬆	phen son
+坌田	ben die
+悶宮將	men kon tsian
+門牌號頭	men ba ghau deu
+門背後	men pe gheu
+門閂公館	men se kon kue
+門面房子	men mie vaon tsy
+門後頭	men gheu deu
+門槍	men tshian
+門當	men taon
+門搭	men taeq
+蚊子甲魚	men tsy ciaq ng
+分家飯	fen ka vae
+分開勒	fen khe leq
+粉線袋	fen sie de
+粉粉碎	fen fen se
+粉桶	fen don
+糞船	fen ze
+糞勺	fen zaoq
+混天糊塗	ven thie vu du
+混誚	ven tshiau
+混腔水	ven chian sy
+混日腳	ven gniq ciaq
+混一色	ven iq seq
+渾淘淘	ven dau dau
+紋腡	ven lu
+登腔	ten chian
+燈籠辣椒	ten lon laeq tsiau
+驐豬	ten tsy
+驐雞	ten ci
+驐牛	ten gnieu
+等穿	ten tshe
+戥盤	ten be
+𩞬食	ten zeq
+吞土皮	then thu bi
+吞頭勢	then deu sy
+吞痧	then so
+氽江浮屍	then kaon veu sy
+鈍卵	den loe
+鄧祿普	den loq phu
+臀狄肚翹	den diq du chiau
+藤籃	den lae
+藤榻	den thaeq
+能長能大	nen zan nen du
+嫩菱	nen lin
+嫩赤	nen tshaq
+倫千倫萬	len tshie len vae
+埨頭	len deu
+正月半	tsen gnioeq pe
+真也	tsen gha
+真嶄實貨	tsen tsae zeq fu
+真生活	tsen san veq
+針線匾	tsen sie pie
+蒸䈆	tsen da
+蒸圓子	tsen yoe tsy
+蒸籠頭	tsen lon deu
+蒸格	tsen kaq
+正殿菩薩	tsen die bu saeq
+正行正經	tsen ghan tsen cin
+正梁	tsen lian
+正門正路	tsen men tsen lu
+正辣	tsen laeq
+枕頭心子	tsen deu sin tsy
+枕頭粽	tsen deu tson
+春二三月	tshen gni sae gnioeq
+春癬	tshen sie
+春卷	tshen cioe
+春朝	tshen tsau
+春頭臘底	tshen deu laeq ti
+春臼	tshen jieu
+寸金地	tshen cin di
+寸金糖	tshen cin daon
+趁嗆勢裏	tshen tshian sy li
+趁湯下麵	tshen thaon ghau mie
+襯裏短衫褲子	tshen li toe sae khu tsy
+襯頭	tshen deu
+襯絨	tshen gnion
+襯絨袍子	tshen gnion bau tsy
+升籮	sen lu
+伸後腳	sen gheu ciaq
+伸伸腰	sen sen iau
+身坯	sen phe
+身骨	sen kueq
+孫囡	sen noe
+孫新婦	sen sin vu
+損腰	sen iau
+審官司	sen kue sy
+嬸媽	sen ma
+滲酒	sen tsieu
+滲酒小菜	sen tsieu siau tshe
+成更半夜	zen kan pe ya
+呈堂勿出	zen daon ueq tsheq
+承審官	zen sen kue
+城垛子	zen tu tsy
+城壕地	zen ghau di
+神志無知	zen tsy vu tsy
+神主牌位	zen tsyu ba ve
+神仙湯	zen sie thaon
+神洋洋	zen yan yan
+神皇鬼叫	zen vaon ciu ciau
+神軸	zen jioq
+陳年宿貨	zen gnie soq fu
+陳年宿古董	zen gnie soq ku ton
+陳年宿賬	zen gnie soq tsan
+乘風涼	zen fon lian
+純陽仙生日	zen yan sie san gniq
+順仔	zen zy
+順帶便	zen ta bie
+順口拖	zen kheu tha
+順風落篷	zen fon laoq bon
+根牢果實	ken lau ku zeq
+跟嘴跟舌	ken tsy ken zeq
+跟班碌班	ken pae loq pae
+掯支掯支	khen tsy khen tsy
+狠三狠四	hen sae hen sy
+狠霸霸	hen po po
+恨如切骨	ghen zyu tshiq kueq
+冰膠	pin kau
+冰雪糖	pin siq daon
+檳榔芋	pin laon yu
+稟單	pin tae
+餅乾聽	pin koe thin
+平几	bin ci
+平機布	bin ci pu
+平彭山響	bin ban sae shian
+病汪汪	bin uaon uaon
+瓶甏罐頭	bin ban kue deu
+明朝會	min tsau ve
+明霜	min saon
+明角窗	min kaoq tshaon
+明綠	min loq
+命宮裏	min kon li
+脗縫	min von
+丁倒立	tin tau liq
+頂頭雷	tin deu le
+頂針箍	tin tsen ku
+釘被頭	tin bi deu
+釘紐子	tin gnieu tsy
+聽回音	thin ve in
+聽客	thin khaq
+挺刮	thin kuaeq
+艇子粥	thin tsy tsoq
+聽張	thin tsan
+定水湖	din sy vu
+定被頭	din bi deu
+定被頭針	din bi deu tsen
+定頭貨	din deu fu
+定心定相	din sin din sian
+庭心	din sin
+停湯水	din thaon sy
+停停歇歇	din din shiq shiq
+筳子	din tsy
+拎水	lin sy
+拎襻	lin phae
+拎箱	lin sian
+拎得清	lin teq tshin
+另有一功	lin yeu iq kon
+凌宕	lin daon
+菱粉	lin fen
+聆市面	lin zy mie
+零碎駁躉當	lin se poq ten taon
+領來兒子	lin le gni tsy
+領套	lin thau
+領盆	lin ben
+領襯	lin tshen
+繗被頭	lin bi deu
+靈眼樹	lin ngae zyu
+靈清	lin tshin
+腈肉	tsin gnioq
+精乾	tsin koe
+精刮	tsin kuaeq
+井欄圈	tsin lae chioe
+進炮	tsin phau
+進九	tsin cieu
+青泥苔	tshin gni de
+青蚶	tshin he
+青鹽陳皮	tshin ye zen bi
+青糰	tshin doe
+青條	tshin diau
+青黃豆	tshin vaon deu
+青春癗	tshin tshen le
+清水平頂	tshin sy bin tin
+清趣	tshin tshiu
+清早晨	tshin tsau zen
+清湯麵	tshin thaon mie
+清湯光水	tshin thaon kuaon sy
+清真教門館	tshin tsen ciau men kue
+清清有頭	tshin tshin yeu deu
+親家姆	tshin ka m
+親眷朋友	tshin cioe ban yeu
+親生娘	tshin san gnian
+親親眷眷	tshin tshin cioe cioe
+心帶帶	sin ta ta
+心𤵥	sin zau
+心口痛	sin kheu thon
+星搬場	sin pe zan
+新破礱	sin phu lon
+新開豆腐店	sin khe deu vu tie
+新年新世	sin gnie sin sy
+醒睏	sin khuen
+信殼	sin khaoq
+淨浴	zin yoq
+淨浴間	zin yoq kae
+淨浴凳	zin yoq ten
+情彎理曲	zin uae li chioq
+尋對象	zin te zian
+尋保人	zin pau gnin
+尋齁世	zin heu sy
+尋相罵	zin sian mo
+尋銅鈿	zin don die
+尋孔討氣	zin khon thau chi
+盡頭牙	zin deu nga
+靜幽幽	zin ieu ieu
+金絲蜜棗	cin sy miq tsau
+金胡蟲	cin vu zon
+金糰	cin doe
+金銀眼	cin gnin ngae
+金鯽魚	cin tsiq ng
+京貨店	cin fu tie
+筋絲無力	cin sy vu liq
+筋筋拉拉	cin cin la la
+筋出骨出	cin tsheq kueq tsheq
+筋肉痱子	cin gnioq be tsy
+經布	cin pu
+經韌	cin gnin
+經折	cin tseq
+驚吵	cin tshau
+緊酵饅頭	cin kau me deu
+緊湯	cin thaon
+輕麵重澆	chin mie zon ciau
+撳手印	chin seu in
+撳紐	chin gnieu
+撳釘	chin tin
+近邊	jin pie
+近近乎	jin jin vu
+人氣味	gnin chi mi
+人牌	gnin ba
+人天人地	gnin thie gnin di
+人淘	gnin dau
+人客	gnin khaq
+韌皮條筋	gnin bi diau cin
+韌牢	gnin lau
+韌頭	gnin deu
+韌凍凍	gnin ton ton
+韌粥	gnin tsoq
+寧蚶	gnin he
+認勿得	gnin ueq teq
+銀洋鈿	gnin yan die
+興隆饅頭	shin lon me deu
+引路石	yin lu zaq
+引線屁股	yin sie phi ku
+引線頭	yin sie deu
+引小囡	yin siau noe
+陰司鬼	in sy ciu
+陰癬	in sie
+陰皂隸	in zau di
+陰頭裏	in deu li
+陰陽面	in yan mie
+蔭涼頭裏	in lian deu li
+鷹爪鼻	in tsau biq
+影戲館	in shi kue
+影跡無蹤	in tsiq vu tson
+印子鈿	in tsy die
+印泥缸	in gni kaon
+印糕	in kau
+印花紙	in ho tsy
+應時貨	in zy fu
+瀴颼颼	in seu seu
+瀴沰沰	in taoq taoq
+滾地雷	kuen di le
+滾繡球	kuen sieu jieu
+滾滾燙	kuen kuen thaon
+睏斯懵懂	khuen sy mon ton
+睏衣	khuen i
+睏衣睏褲	khuen i khuen khu
+睏褲	khuen khu
+睏鞋	khuen gha
+睏晏覺	khuen ae kau
+睏扁頭	khuen pie deu
+睏下去	khuen ghau chi
+睏話	khuen gho
+睏搶頭頸骨	khuen tshian deu cin kueq
+睏中覺	khuen tson kau
+睏一寣	khuen iq feq
+睏一歇	khuen iq shiq
+溫州席	uen tseu ziq
+溫暾水	uen then sy
+瘟雞	uen ci
+裙筒	jiun don
+燻青豆	shiun tshin deu
+耘稻	yun dau
+雲耳	yun gni
+雲頭雨	yun deu yu
+雲銅	yun don
+埲塵	bon zen
+埲塵雨	bon zen yu
+蓬蒿菜	bon hau tshe
+蓬頭癡子	bon deu tshy tsy
+蒙蒙亮	mon mon lian
+風吹肉痛	fon tshy gnioq thon
+風雨雪落	fon yu siq laoq
+風涼皮鞋	fon lian bi gha
+風涼鞋	fon lian gha
+風菱	fon lin
+風腳	fon ciaq
+風屑	fon siq
+蜂窠	fon khu
+東厾西摜	ton taoq si guae
+凍水	ton sy
+凍殺鬼	ton saeq ciu
+通路子	thon lu tsy
+洞庭紅	don din ghon
+桶耳朵	don gni tu
+童身姑娘	don sen ku gnian
+銅鈿	don die
+銅鈿銀子	don die gnin tsy
+銅吊	don tiau
+銅匠擔	don zian tae
+銅盆柿	don ben zy
+銅盆帽	don ben mau
+銅勺	don zaoq
+膿頭	non deu
+弄火	lon fu
+弄花巧	lon ho chiau
+弄松	lon son
+弄筆頭	lon piq deu
+龍衣	lon i
+礱糠搓繩	lon khaon tshu zen
+聾膨	lon ban
+中飯前頭	tson vae zie deu
+中灰	tson fe
+中浪	tson laon
+中牆門	tson zian men
+衆街娘舅	tson ka gnian jieu
+種田個	tson die geq
+種秧	tson ian
+粽箬	tson gniaq
+充得過	tshon teq ku
+沖得出	tshon teq tsheq
+蔥白頭	tshon baq deu
+蔥葉	tshon yiq
+舂臼	son jieu
+鬆緊鞋子	son cin gha tsy
+送貨汽車	son fu chi tsho
+送野客	son ya khaq
+送竈日	son tsau gniq
+送羹飯	son kan vae
+送客書	son khaq syu
+重件頭	zon jie deu
+重頭生活	zon deu san veq
+重陽糕	zon yan kau
+蟲蛀郎當	zon tsyu laon taon
+工鈿	kon die
+公事送達	kon zy son daeq
+功架十足	kon ka zeq tsoq
+貢乾	kon koe
+貢橘	kon cioeq
+空口白舌	khon kheu baq zeq
+空陣頭	khon zen deu
+空心肚裏	khon sin du li
+紅醋	ghon tshu
+紅豆樹	ghon deu zyu
+紅棗子	ghon tsau tsy
+紅襯襯	ghon tshen tshen
+紅白團穿	ghon baq doe tshe
+紅白鑲	ghon baq sian
+紅木作	ghon moq tsaoq
+䐥臭	on tsheu
+𪖵𪖵叫	on on ciau
+窮禍	jion vu
+窮碰極	jion ban jiq
+濃油赤醬	gnion yeu tshaq tsian
+兄弟淘裏	shion di dau li
+兄弟兩家頭	shion di lian ka deu
+用客賬	yon khaq tsan
+雄鴨頭叫	yon aeq deu ciau
+八月半	paeq gnioeq pe
+拔苗頭	baeq miau deu
+襪套頭	maeq thau deu
+法國冬青	faeq koq ton tshin
+發武	faeq vu
+發芽豆	faeq nga deu
+發麵	faeq mie
+發冷訊	faeq lan sin
+發請帖	faeq tshin thiq
+發夾	faeq kaeq
+發瘧子	faeq ngaoq tsy
+發碌	faeq loq
+發厥	faeq cioeq
+豁水	faeq sy
+豁火球	faeq fu jieu
+豁虎跳	faeq fu thiau
+豁牙	faeq nga
+豁眼梢	faeq ngae sau
+豁邊	faeq pie
+豁圈門	faeq chioe men
+豁流星	faeq lieu sin
+豁翎子	faeq lin tsy
+豁豁	faeq faeq
+豁鑊	faeq vaoq
+滑離離	vaeq li li
+滑胡梯	vaeq vu thi
+滑翻	vaeq fae
+滑躂	vaeq daeq
+滑腳	vaeq ciaq
+罰銀子	vaeq gnin tsy
+搭底	taeq ti
+搭死摜	taeq si guae
+搭乾	taeq koe
+搭牢	taeq lau
+搭酒賣	taeq tsieu ma
+搭棚睏	taeq ban khuen
+搭涼棚	taeq lian ban
+搭濕	taeq saq
+搭得夠	taeq teq keu
+搭勿夠	taeq ueq keu
+答鼓	taeq ku
+塔塔潽	thaeq thaeq phu
+塌皮	thaeq bi
+塌餅	thaeq pin
+搨幣	thaeq bi
+搨地	thaeq di
+搨貨	thaeq fu
+搨眼藥	thaeq ngae yaq
+搨累	thaeq le
+搨開眼睛	thaeq khe ngae tsin
+搨便宜	thaeq bie gni
+搨花	thaeq ho
+搨藥膏	thaeq yaq kau
+達月	daeq yoeq
+踏水	daeq sy
+踏塗	daeq du
+踏外跳	daeq nga thiau
+踏㮇	daeq thie
+踏高蹺	daeq kau chiau
+踏腳步	daeq ciaq bu
+踏級石	daeq ciq zaq
+踏軸	daeq jioq
+辣貨醬	laeq fu tsian
+辣手辣腳	laeq seu laeq ciaq
+辣陌生頭	laeq maq san deu
+辣辣海	laeq laeq he
+辣辣叫	laeq laeq ciau
+辣末	laeq meq
+邋遢天氣	laeq thaeq thie chi
+臘梅花	laeq me ho
+蠟燭扦	laeq tsoq tshie
+蠟燭包	laeq tsoq pau
+扎致	tsaeq tsy
+扎底線	tsaeq ti sie
+扎底針	tsaeq ti tsen
+扎鞋底	tsaeq gha ti
+扎頓	tsaeq ten
+扎緊	tsaeq cin
+扎勁	tsaeq cin
+扎滑	tsaeq vaeq
+扎足	tsaeq tsoq
+紮臍帶	tsaeq zi ta
+紮腳帶	tsaeq ciaq ta
+插蠟燭	tshaeq laeq tsoq
+擦幣	tshaeq bi
+擦上擦落	tshaeq zaon tshaeq laoq
+鍤刀	tshaeq tau
+剎年夜	saeq gnie ya
+剎風雨	saeq fon yu
+殺豬玀個	saeq tsy lu geq
+殺豬作	saeq tsy tsaoq
+煞口	saeq kheu
+煞爬	saeq bo
+煞爽	saeq saon
+煞辣	saeq laeq
+煞夾	saeq kaeq
+夾䈆	kaeq da
+夾䩍勢白	kaeq liau sy baq
+夾頭夾面	kaeq deu kaeq mie
+夾五	kaeq ng
+夾忙頭裏	kaeq maon deu li
+夾精頭	kaeq tsin deu
+夾心肉	kaeq sin gnioq
+夾弄	kaeq lon
+夾八	kaeq paeq
+夾夾嬲	kaeq kaeq gniau
+夾七	kaeq tshiq
+裌裏	kaeq li
+裌褲	kaeq khu
+裌鞋	kaeq gha
+掐卦	khaeq ko
+掐掐	khaeq khaeq
+掐掐叫	khaeq khaeq ciau
+軋子	gaeq tsy
+軋扁頭	gaeq pie deu
+軋剪	gaeq tsie
+軋淘	gaeq dau
+軋稻	gaeq dau
+軋鬧猛	gaeq nau man
+軋苗頭	gaeq miau deu
+軋頭	gaeq deu
+軋釵	gaeq tsho
+軋腳	gaeq ciaq
+軋腳馬	gaeq ciaq mo
+軋實	gaeq zeq
+軋勿平	gaeq ueq bin
+齾口	ngaeq kheu
+齾七齾八	ngaeq tshiq ngaeq paeq
+瞎起勁	haeq chi cin
+瞎和調	haeq vu diau
+瞎污搞	haeq u gau
+瞎纏	haeq ze
+瞎誚	haeq tshiau
+瞎七搭八	haeq tshiq taeq paeq
+瞎肏拍	haeq tshaoq phaq
+狹長條子	ghaeq zan diau tsy
+阿是啊	aeq zy gha
+阿鬍子	aeq vu tsy
+阿胡卵	aeq vu loe
+阿土孫	aeq thu sen
+阿蘇兒	aeq su er
+阿爹拉娘	aeq tia la gnian
+阿要	aeq iau
+阿有啥	aeq yeu sa
+阿有介事	aeq yeu ka zy
+阿曾	aeq zen
+阿末	aeq meq
+阿侄	aeq zeq
+阿作興	aeq tsaoq shin
+押頭店	aeq deu tie
+鴨船	aeq ze
+鴨頭綠	aeq deu loq
+壓歲鈿	aeq soe die
+壓勿殺	aeq ueq saeq
+捏起拳頭	gniaeq chi jioe deu
+捏粉囡	gniaeq fen noe
+刮水	kuaeq sy
+刮米尖	kuaeq mi tsie
+刮鬼	kuaeq ciu
+刮腳	kuaeq ciaq
+挖兒水	uaeq er sy
+挖耳	uaeq gni
+挖腰包	uaeq iau pau
+挖打	uaeq tan
+挖襟	uaeq cin
+挖掐	uaeq khaeq
+百子炮	paq tsy phau
+百草膏	paq tshau kau
+百曉	paq shiau
+百有份	paq yeu ven
+百把個	paq po geq
+百靈臺	paq lin de
+百腳	paq ciaq
+柏支	paq tsy
+擘辮子	paq bie tsy
+拍臺球	phaq de jieu
+拍粉	phaq fen
+拍攏	phaq lon
+𤖼腳扶梯	phaq ciaq vu thi
+𤖼一字腿	phaq iq zy the
+白䲉魚	baq sy ng
+白水粽	baq sy tson
+白字先生	baq zy sie san
+白蒲棗	baq bu tsau
+白呼呼	baq fu fu
+白果眼	baq ku ngae
+白蟹	baq ha
+白鞋子	baq gha tsy
+白劗雞	baq tsae ci
+白眼睛	baq ngae tsin
+白蜆	baq shie
+白頭韭菜	baq deu cieu tshe
+白花郎中	baq ho laon tson
+白雲耳	baq yun gni
+白夾邋遢	baq kaeq laeq thaeq
+白白裏	baq baq li
+白腳花狸貓	baq ciaq ho li mau
+白蝨	baq seq
+白蝨精	baq seq tsin
+白鐵師父	baq thiq sy vu
+白鐵店	baq thiq tie
+脈息窠	maq siq khu
+麥柴	maq za
+麥延蝶	maq ye diq
+麥色頭	maq seq deu
+酌貨	tsaq fu
+尺盆	tshaq ben
+赤腳地皮光	tshaq ciaq di bi kuaon
+赤鼻頭	tshaq biq deu
+拆屁蟲	tshaq phi zon
+拆屙出	tshaq u tsheq
+拆家敗	tshaq ka ba
+拆瀉	tshaq sia
+拆臺腳	tshaq de ciaq
+拆開勒	tshaq khe leq
+拆梢	tshaq sau
+拆料匠	tshaq liau zian
+拆身體	tshaq sen thi
+拆空老壽星	tshaq khon lau zeu sin
+坼坼	tshaq tshaq
+濕淋淋	saq lin lin
+石鼓墩	zaq ku ten
+石卵子	zaq loe tsy
+石蕭牆	zaq siau zian
+石石老	zaq zaq lau
+石屑	zaq siq
+石駁岸	zaq poq ngoe
+格苗頭	kaq miau deu
+隔手賬	kaq seu tsan
+隔日會	kaq gniq ve
+客邊人	khaq pie gnin
+客堂樓	khaq daon leu
+客堂後間	khaq daon gheu kae
+額角頭	ngaq kaoq deu
+嚇絲絲	haq sy sy
+嚇人倒怪	haq gnin tau kua
+嚇殺	haq saeq
+阿拉兩家頭	aq laq lian ka deu
+削水片	siaq sy phie
+削泥	siaq gni
+削骨臉	siaq kueq lie
+嚼白蛆	ziaq baq tshi
+嚼勿動	ziaq ueq don
+腳布	ciaq pu
+腳骷骨	ciaq khu kueq
+腳帶麵	ciaq ta mie
+腳班	ciaq pae
+腳板頭	ciaq pae deu
+腳饅頭	ciaq me deu
+腳塊子	ciaq khue tsy
+腳高腳低	ciaq kau ciaq ti
+腳蹺黃天寶	ciaq chiau vaon thie pau
+腳丘彎	ciaq chieu uae
+腳麻手冷	ciaq mo seu lan
+腳花	ciaq ho
+腳碰腳	ciaq ban ciaq
+腳髈	ciaq phaon
+腳跟頭	ciaq ken deu
+腳踏兩頭船	ciaq daeq lian deu ze
+腳腳佔	ciaq ciaq tsie
+腳腳頭	ciaq ciaq deu
+腳節頭	ciaq tsiq deu
+腳節掐	ciaq tsiq khaeq
+鰙鰨魚	gniaq thaeq ng
+藥水肥皂	yaq sy bi zau
+藥材店倌	yaq ze tie kue
+藥罐頭	yaq kue deu
+藥腥氣	yaq sin chi
+藥芹	yaq jin
+約約乎	iaq iaq vu
+呱三	kuaq sae
+呱呱抖	kuaq kuaq teu
+鉢陀	peq du
+撥人家講	peq gnin ka kaon
+孛倫頭	beq len deu
+孛雜	beq zeq
+勃交	beq kau
+勃交打滾	beq kau tan kuen
+勃勿倒	beq ueq tau
+末拖	meq thu
+墨晶眼鏡	meq tsin ngae cin
+佛婆	veq bu
+活泛泛	veq fae fae
+活蛻	veq thoe
+活龍鮮跳	veq lon sie thiau
+活脫活像	veq theq veq zian
+活突	veq deq
+活息	veq siq
+活絡扳頭	veq laoq pae deu
+活絡臺子	veq laoq de tsy
+得極	teq jiq
+得肉	teq gnioq
+脫底棺材	theq ti kue ze
+脫我	theq ngu
+脫頭頸	theq deu cin
+脫頭落襻	theq deu laoq phae
+凸進凸出	deq tsin deq tsheq
+突頭呆	deq deu nge
+突脫	deq theq
+特里特別	deq li deq biq
+肋棚骨	leq ban kueq
+捋直	leq zeq
+勒殺吊死	leq saeq tiau si
+鰳魚	leq ng
+仄水桶	tseq sy don
+仄轉睏	tseq tse khuen
+只必過	tseq piq ku
+折倒貨	tseq tau fu
+側刀	tseq tau
+摺被頭	tseq bi deu
+摺帽	tseq mau
+摺印	tseq in
+出批頭	tsheq phi deu
+出科弟兄	tsheq khu di shion
+出窠	tsheq khu
+出外快	tsheq nga khua
+出會	tsheq ve
+出田	tsheq die
+出罪	tsheq zoe
+出軟	tsheq gnioe
+出告示	tsheq kau zy
+出痘子	tsheq deu tsy
+出頭椽子	tsheq deu ze tsy
+出碼頭	tsheq mo deu
+出亮	tsheq lian
+出娘胞胎	tsheq gnian pau the
+出當	tsheq taon
+出趟	tsheq thaon
+出精	tsheq tsin
+出通換通	tsheq thon ve thon
+出膿	tsheq non
+出龍燈	tsheq lon ten
+出松	tsheq son
+出八字	tsheq paeq zy
+出白花	tsheq baq ho
+出客	tsheq khaq
+出客衣裳	tsheq khaq i zaon
+出孛勿轉	tsheq beq ueq tse
+出骨	tsheq kueq
+出鼻血	tsheq biq shioeq
+出毒	tsheq doq
+出說話	tsheq soeq gho
+赤佬碼子	tsheq lau mo tsy
+撤手放腳	tsheq seu faon ciaq
+齣頭戲	tsheq deu shi
+失寣	seq feq
+式氣	seq chi
+刷牙齒	seq nga tshy
+塞頭	seq deu
+塞銅鈿	seq don die
+塞足	seq tsoq
+入木	zeq moq
+十幾日	zeq ci gniq
+十三塊六角	zeq sae khue loq kaoq
+十靈五爽	zeq lin ng saon
+十日八夜	zeq gniq paeq ya
+十六兩秤	zeq loq lian tshen
+十月朝	zeq gnioeq tsau
+直絲直落	zeq sy zeq laoq
+直裏向	zeq li shian
+直檔	zeq taon
+直心直肚腸	zeq sin zeq du zan
+直通弄堂	zeq thon lon daon
+直弄通	zeq lon thon
+直拔直	zeq baeq zeq
+直直腰	zeq zeq iau
+侄囡	zeq noe
+食肚	zeq tu
+值銅鈿	zeq don die
+賊坯	zeq phe
+賊腔	zeq chian
+賊形賊狀	zeq yin zeq zaon
+賊忒兮兮	zeq theq shi shi
+實頭	zeq deu
+雜糧店	zeq lian tie
+雜零之碎	zeq lin tsy se
+雜佮	zeq keq
+雜佮龍冬	zeq keq lon ton
+佮做生意	keq tsu san i
+佮家過	keq ka ku
+佮會	keq ve
+佮算	keq soe
+佮淘	keq dau
+佮角	keq kaoq
+疙里糊塗	keq li vu du
+疙瘩精	keq taeq tsin
+虼蜢	keq man
+胳肢毛	keq tsy mau
+葛末	keq meq
+蛤端	keq toe
+刻實	kheq zeq
+磕頭求拜	kheq deu jieu pa
+搿面	geq mie
+搿手	geq seu
+搿能	geq nen
+搿搭	geq taeq
+搿個	geq geq
+搿個月	geq geq gnioeq
+黑癡癡	heq tshy tshy
+黑板揩	heq pae kha
+黑眼烏珠	heq ngae u tsyu
+黑棗子	heq tsau tsy
+黑幽幽	heq ieu ieu
+黑良心	heq lian sin
+黑洋酥	heq yan su
+黑塔塔	heq thaeq thaeq
+合秤合價鈿	gheq tshen gheq ka die
+合撲睏	gheq phoq khuen
+喫螺螄	chieq lu sy
+喫壞脫	chieq va theq
+喫大菜	chieq da tshe
+喫家生	chieq ka san
+喫價	chieq ka
+喫夜飯	chieq ya vae
+喫野食	chieq ya zeq
+喫飯家生	chieq vae ka san
+喫飯臺子	chieq vae de tsy
+喫飯同	chieq vae don
+喫殘	chieq zae
+喫隑飯	chieq ge vae
+喫酸	chieq soe
+喫飽勒	chieq pau leq
+喫老酒	chieq lau tsieu
+喫牢	chieq lau
+喫好中飯	chieq hau tson vae
+喫下巴饞	chieq ghau bo zae
+喫料	chieq liau
+喫壽酒	chieq zeu tsieu
+喫香煙	chieq shian ie
+喫講茶	chieq kaon zo
+喫𩞬	chieq ten
+喫心狠	chieq sin hen
+喫勁喫力	chieq cin chieq liq
+喫人家飯	chieq gnin ka vae
+喫中飯	chieq tson vae
+喫紅燈	chieq ghon ten
+喫夾當	chieq kaeq taon
+喫食乖	chieq zeq kua
+喫個物事	chieq geq meq zy
+喫勿消	chieq ueq siau
+喫勿準	chieq ueq tsen
+喫勿識頭	chieq ueq seq deu
+喫勿落	chieq ueq laoq
+骨灰箱	kueq fe sian
+骨簪	kueq tse
+骨殖甏	kueq zeq ban
+闊客	khueq khaq
+勿止	ueq tsy
+勿如	ueq zyu
+勿比	ueq pi
+勿二勿三	ueq gni ueq sae
+勿多一歇	ueq tu iq shiq
+勿大便小	ueq du bie siau
+勿過	ueq ku
+勿罷	ueq ba
+勿哪能	ueq na nen
+勿但	ueq dae
+勿尷勿尬	ueq kae ueq ka
+勿推扳	ueq the pae
+勿來三	ueq le sae
+勿然	ueq ze
+勿礙	ueq nge
+勿連牽	ueq lie chie
+勿見世面	ueq cie sy mie
+勿見脫	ueq cie theq
+勿超至於	ueq tshau tsy yu
+勿好	ueq hau
+勿了局	ueq liau jioq
+勿消	ueq siau
+勿消化	ueq siau ho
+勿要好	ueq iau hau
+勿要緊	ueq iau cin
+勿求人	ueq jieu zen
+勿差	ueq tsho
+勿生心	ueq san sin
+勿響	ueq shian
+勿上路	ueq zaon lu
+勿上臺面	ueq zaon de mie
+勿寸勿光	ueq tshen ueq kuaon
+勿平	ueq bin
+勿靈	ueq lin
+勿攻勿發	ueq kon ueq faeq
+勿殺	ueq saeq
+勿得了	ueq teq liau
+勿得勿然	ueq teq ueq ze
+勿適意	ueq seq i
+勿識字個	ueq seq zy geq
+勿識頭	ueq seq deu
+勿入耳	ueq zeq gni
+勿入調	ueq zeq diau
+勿入流品	ueq zeq lieu phin
+勿及格	ueq jiq kaq
+勿一樣	ueq iq yan
+勿殼脹	ueq khaoq tsan
+勿服	ueq voq
+勿碌局	ueq loq jioq
+殟塞	ueq seq
+必過	piq ku
+畢嶄司齊	piq tsae sy zi
+畢靜	piq zin
+筆套管	piq thau kue
+碧綠生青	piq loq san tshin
+潷藥	piq yaq
+壁角落	piq kaoq laoq
+壁篤翹	piq toq chiau
+壁篤直	piq toq zeq
+癟嘴	piq tsy
+癟子糰	piq tsy doe
+癟塌塌	piq thaeq thaeq
+癟蝨	piq seq
+癟穀	piq koq
+劈硬柴	phiq ngan za
+別他	biq tha
+別勿轉	biq ueq tse
+別別跳	biq biq thiau
+鼻屙	biq u
+鼻泡	biq phau
+鼻頭洞	biq deu don
+鼻頭勿靈	biq deu ueq lin
+鼻蕈	biq zin
+鼻結	biq ciq
+蹩腰	biq iau
+密密猛猛	miq miq man man
+密屑鬼	miq siq ciu
+蜜同瓜	miq don ko
+的溜	tiq lieu
+的滑	tiq vaeq
+的的呱呱	tiq tiq kuaq kuaq
+跌跟朵	tiq ken tu
+跌勿倒	tiq ueq tau
+擿背	tiq pe
+擿痧	tiq so
+貼配	thiq phe
+貼告示	thiq kau zy
+貼當中	thiq taon tson
+貼正	thiq tsen
+踢土旁	thiq thu baon
+鐵鼠	thiq tshyu
+鐵烏青	thiq u tshin
+鐵船	thiq ze
+鐵扦子	thiq tshie tsy
+鐵抄	thiq tshau
+鐵銹紅	thiq sieu ghon
+鐵匠店	thiq zian tie
+鐵墩	thiq ten
+迭爲	diq ve
+迭橫頭	diq van deu
+立字據	liq zy ciu
+立嗣爺	liq zy ya
+立嗣娘	liq zy gnian
+立衣邊旁	liq i pie baon
+立囤	liq den
+立壁角	liq piq kaoq
+栗子頸	liq tsy cin
+栗殼色	liq khaoq seq
+粒頭糖	liq deu daon
+粒粒屑屑	liq liq siq siq
+粒屑	liq siq
+歷古以來	liq ku i le
+歷歷碌碌	liq liq loq loq
+即鈴子	tsiq lin tsy
+脊柱骨	tsiq zyu kueq
+接受罐	tsiq zeu kue
+接翎子	tsiq lin tsy
+接骨甏	tsiq kueq ban
+接一連二	tsiq iq lie gni
+節頭官	tsiq deu kue
+節頭縫	tsiq deu von
+節掐眼	tsiq khaeq ngae
+節節骱骱	tsiq tsiq ga ga
+七知八搭	tshiq tsy paeq taeq
+七子盤	tshiq tsy be
+七裏向	tshiq li shian
+七步蛇	tshiq bu zo
+七歪八牽	tshiq fa paeq chie
+七穿八洞	tshiq tshe paeq don
+七包八裹	tshiq pau paeq ku
+七挑八揀	tshiq thiau paeq kae
+七喬八裂	tshiq jiau paeq liq
+七打八	tshiq tan paeq
+七更八調	tshiq kan paeq diau
+七停八當	tshiq din paeq taon
+七弄八弄	tshiq lon paeq lon
+七式八樣	tshiq seq paeq yan
+七勿老欠	tshiq ueq lau chie
+七月七	tshiq yoeq tshiq
+切麵	tshiq mie
+切麵店	tshiq mie tie
+切切促促	tshiq tshiq tshoq tshoq
+雪珠	siq tsyu
+雪天回晴	siq thie ve zin
+雪燥	siq sau
+雪爽	siq saon
+雪躉	siq ten
+雪青蓮	siq tshin lie
+雪白粉嫩	siq baq fen nen
+雪白滾壯	siq baq kuen tsaon
+膝窠	siq khu
+膝窠統	siq khu thon
+膝饅頭	siq me deu
+拾皮夾子	ziq bi kaeq tsy
+疾殼子	ziq khaoq tsy
+習上	ziq zaon
+急溜溜	ciq lieu lieu
+結蛛	ciq tsyu
+結固固	ciq ku ku
+結蓋	ciq ke
+結繭子	ciq cie tsy
+結頭	ciq deu
+結棍	ciq kuen
+結作	ciq tsaoq
+結毒	ciq doq
+激江	ciq kaon
+䥛子	ciq tsy
+極吼吼	jiq heu heu
+極殼皮	jiq khaoq bi
+日戲	gniq shi
+日枷	gniq ka
+日間日	gniq kae gniq
+日長世久	gniq zan sy cieu
+日光接火光	gniq kuaon tsiq fu kuaon
+日輕夜重	gniq chin ya zon
+日中心	gniq tson sin
+日出卯時	gniq tsheq mau zy
+逆槍	gniq tshian
+熱滋潽燙	gniq tsy phu thaon
+熱天熱世	gniq thie gniq sy
+熱齁齁	gniq heu heu
+熱癤頭	gniq tsiq deu
+鑷子鉗	gniq tsy jie
+歇勿歇	shiq ueq shiq
+歇擱	shiq kaoq
+逸眼法	yiq ngae faeq
+一清兩白	iq tshin lian baq
+一時頭浪	iq zy deu laon
+一米米	iq mi mi
+一底一面	iq ti iq mie
+一記頭	iq ci deu
+一步裙	iq bu jiun
+一無細絲	iq vu si sy
+一裹裙	iq ku jiun
+一顆印	iq khu in
+一家裏	iq ka li
+一家頭	iq ka deu
+一家一當	iq ka iq taon
+一萬兩千	iq vae lian tshie
+一萬兩千個	iq vae lian tshie geq
+一眼眼	iq ngae ngae
+一來興	iq le shin
+一來一去	iq le iq chi
+一天世界	iq thie sy ka
+一鈿如命	iq die zyu min
+一千九百	iq tshie cieu paq
+一千一百	iq tshie iq paq
+一塊洋鈿	iq khue yan die
+一乾兩淨	iq koe lian zin
+一包氣	iq pau chi
+一淘辣海	iq dau laeq he
+一交圈	iq kau chioe
+一頭一腦	iq deu iq nau
+一勾	iq keu
+一流如水	iq lieu zyu sy
+一把紮	iq po tsaeq
+一張鈔票	iq tsan tshau phiau
+一兩里路	iq lian li lu
+一兩畝田	iq lian m die
+一槍頭	iq tshian deu
+一嗆	iq tshian
+一趟勢平	iq thaon sy bin
+一躉當	iq ten taon
+一聲半句	iq sen pe ciu
+一進宅	iq tsin zaq
+一進一出	iq tsin iq tsheq
+一清兩楚	iq tshin lian tshu
+一拔直	iq baeq zeq
+一搭搭	iq taeq taeq
+一搨刮子	iq thaeq kuaeq tsy
+一百十	iq paq zeq
+一百十一	iq paq zeq iq
+一隻分頭	iq tsaq fen deu
+一隻鼎	iq tsaq tin
+一腳去	iq ciaq chi
+一腳一手	iq ciaq iq seu
+一腳落手	iq ciaq laoq seu
+一呱兩響	iq kuaq lian shian
+一個禮拜	iq geq li pa
+一個號頭	iq geq ghau deu
+一個銅板	iq geq don pae
+一帖藥	iq thiq yaq
+一粒焦	iq liq tsiau
+一日到夜	iq gniq tau ya
+一歇勿歇	iq shiq ueq shiq
+一沰醬	iq taoq tsian
+一沰沰	iq taoq taoq
+一落式	iq laoq seq
+一桌酒水	iq tsaoq tsieu sy
+一角洋鈿	iq kaoq yan die
+一觸打	iq tshoq tan
+一觸一跳	iq tshoq iq thiau
+鑊肚臍	vaoq du zi
+鑊鏟	vaoq tshae
+鑊煤	vaoq me
+鑊蓋	vaoq ke
+鑊竈	vaoq tsau
+鑊竈水	vaoq tsau sy
+厾籃球	taoq lae jieu
+托底布	thaoq ti pu
+落水鬼	laoq sy ciu
+落士	laoq zy
+落市	laoq zy
+落地開花	laoq di khe ho
+落地長窗	laoq di zan tshaon
+落耳	laoq gni
+落露水	laoq lu sy
+落雨天	laoq yu thie
+落班	laoq pae
+落眼	laoq ngae
+落眼淚	laoq ngae li
+落船	laoq ze
+落田	laoq die
+落錨	laoq mau
+落頭	laoq deu
+落沙天	laoq so thie
+落象	laoq zian
+落楊花	laoq yan ho
+落樣	laoq yan
+落榫	laoq sen
+落篷	laoq bon
+落腳屋	laoq ciaq aoq
+落寣	laoq feq
+落脫	laoq theq
+落北	laoq poq
+作嗲	tsaoq tia
+作頭	tsaoq deu
+作冷	tsaoq lan
+作凳	tsaoq ten
+作膿	tsaoq non
+斫稻	tsaoq dau
+斫草	tsaoq tshau
+斫麥	tsaoq maq
+捉雞屙	tsaoq ci u
+捉野貓	tsaoq ya mau
+捉扳頭	tsaoq pae deu
+捉漏	tsaoq leu
+捉狗屙	tsaoq keu u
+捉花	tsaoq ho
+捉魚船	tsaoq ng ze
+捉冷刺	tsaoq lan tshy
+捉帖子	tsaoq thiq tsy
+捉落花	tsaoq laoq ho
+鐲頭	zaoq deu
+鑿花匠	zaoq ho zian
+角角抖	kaoq kaoq teu
+擱几	kaoq ci
+擱田	kaoq die
+擱柵	kaoq saq
+擱宿氣	kaoq soq chi
+殼落	khaoq laoq
+霍險	haoq shie
+霍險娘娘	haoq shie gnian gnian
+學嘴學舌	ghaoq tsy ghaoq zeq
+學舌理	ghaoq zeq li
+屋草	aoq tshau
+屋梢頭	aoq sau deu
+屋脊頭	aoq tsiq deu
+屋殼落	aoq khaoq laoq
+惡死做	aoq si tsu
+惡訟師	aoq zon sy
+卜卜跳	poq poq thiau
+北喊	poq hae
+北京藍	poq cin lae
+剝豬玀	poq tsy lu
+剝田雞	poq die ci
+剝光雞蛋	poq kuaon ci dae
+駁屁股	poq phi ku
+撲碌	phoq loq
+𩔈屍	phoq sy
+𩔈肉	phoq gnioq
+薄皮棺材	boq bi kue ze
+薄塔塔	boq thaeq thaeq
+薄粥	boq tsoq
+木知木覺	moq tsy moq kaoq
+木呼呼	moq fu fu
+木圍身	moq yu sen
+木紗團	moq so doe
+木行	moq ghaon
+木人頭戲	moq gnin deu shi
+木兄	moq shion
+摸蟹	moq ha
+福得得	foq teq teq
+服裏向	voq li shian
+𡰪嘴	toq tsy
+𡰪底	toq ti
+篤悠悠	toq ieu ieu
+篤篤叫	toq toq ciau
+𧝴襠	toq taon
+禿灰	thoq fe
+獨多	doq tu
+獨家村	doq ka tshen
+獨家獨戶	doq ka doq vu
+獨眼竈	doq ngae tsau
+獨桿子	doq koe tsy
+獨吊	doq tiau
+獨怕	doq pho
+獨行生意	doq ghaon san i
+獨幅	doq foq
+六眼做親	loq ngae tsu tshin
+六親嘸靠	loq tshin m khau
+六十日	loq seq gniq
+六節頭	loq tsiq deu
+六角籃	loq kaoq lae
+祿筍	loq sen
+碌起碌坐	loq chi loq zu
+碌亂	loq loe
+䃙磚	loq tse
+竹絲掃帚	tsoq sy sau tseu
+竹絲牆門	tsoq sy zian men
+竹爿頭	tsoq bae deu
+竹衫	tsoq sae
+竹梢	tsoq sau
+竹行	tsoq ghaon
+竹榻	tsoq thaeq
+竹箬	tsoq gniaq
+竹笠頭	tsoq liq deu
+足輸贏	tsoq syu yin
+足秤	tsoq tshen
+足尺加三	tsoq tshaq ka sae
+粥韌	tsoq gnin
+促掐鬼	tshoq khaeq ciu
+簇嶄司齊	tshoq tsae sy zi
+戳背脊骨	tshoq pe tsiq kueq
+戳短槍	tshoq toe tshian
+戳魚	tshoq ng
+戳槍戳劍	tshoq tshian tshoq cie
+觸氣	tshoq chi
+觸山頭	tshoq sae deu
+觸心境	tshoq sin cin
+觸骨棒	tshoq kueq baon
+束腰帶	soq iau ta
+束手縛腳	soq seu boq ciaq
+叔接嫂	soq tsiq sau
+宿貨	soq fu
+宿飯	soq vae
+宿宿抖	soq soq teu
+縮貨	soq fu
+縮折傘	soq tseq sae
+熟肉店	zoq gnioq tie
+谷索	koq soq
+咯咯雞	koq koq ci
+嘓嘴	koq tsy
+嘓口杯	koq kheu pe
+穀眼烏珠	koq ngae u tsyu
+哭鬼	khoq ciu
+哭出糊啦	khoq tsheq vu la
+淴浴間	hoq yoq kae
+斛子	ghoq tsy
+曲腳之	chioq ciaq tsy
+肉裏眼	gnioq li ngae
+肉裏鈿	gnioq li die
+肉脂肉面	gnioq tsy gnioq mie
+肉段	gnioq doe
+肉癢	gnioq yan
+肉百腳	gnioq paq ciaq
+肉拆屁	gnioq tshaq phi
+肉勿酥	gnioq ueq su
+肉曲	gnioq chioq
+褥子套	gnioq tsy thau
+浴湯	yoq thaon
+脫衣裳	thoeq i zaon
+脫骱	thoeq ga
+脫元	thoeq gnioe
+脫身法	thoeq sen faeq
+脫腳	thoeq ciaq
+脫力傷寒	thoeq liq saon ghoe
+撮空	tshoeq khon
+說死話	soeq si gho
+說因果	soeq in ku
+說松香	soeq son shian
+說勿定	soeq ueq din
+割割裂裂	koeq koeq liq liq
+厥氣	cioeq chi
+橘紅糕	cioeq ghon kau
+屈搭搭	chioeq taeq taeq
+缺秤	chioeq tshen
+掘樹	jioeq zyu
+掘稻根	jioeq dau ken
+掘藏	jioeq zaon
+掘壁洞	jioeq piq don
+月裏向	gnioeq li shian
+月枷	gnioeq ka
+月牙牙	gnioeq nga nga
+月半頭	gnioeq pe deu
+月頭月底	gnioeq deu gnioeq ti
+月亮底下	gnioeq lian ti ghau
+血利利	shioeq li li
+血牙紅	shioeq nga ghon
+血泡泡	shioeq phau phau
+血葬	shioeq tsaon
+血淋帶渧	shioeq lin ta ti
+血力尖	shioeq liq tsie
+噱千	shioeq tshie
+噱頭勢	shioeq deu sy
+月不空房	yoeq peq khon vaon
+越話越旺	yoeq gho yoeq yaon
+姊妹兩個	tsy me lian geq
+紙催	tsy tshoe
+紫青蓮	tsy tshin lie
+嘴唇皮	tsy zen bi
+水裏向	sy li shian
+水菜肉	sy tshe gnioq
+水泡泡	sy phau phau
+水餃子	sy ciau tsy
+水河芹	sy vu jin
+水木兩作	sy moq lian tsaoq
+四隻眼	sy tsaq ngae
+勢必至於	sy piq tsy iu
+士林布	zy lin pu
+先棉祠	sie mie zy
+時露	zy lu
+書房間	syu vaon kae
+書畫桌	syu gho tsaoq
+除勒	zyu leq
+除出	zyu tsheq
+豎煙囪	zyu ie tshon
+樹丫杈	zyu au tsho
+丫枝	au tsy
+樹葉子	zyu yiq tsy
+被頭洞	bi deu don
+尾巴樁骨	mi po tsaon kueq
+肺風痰喘	fi fon dae tshoe
+蒂頭	ti deu
+地線石	di sie zaq
+地擱板	di kaoq pae
+弟兄兩個	di shion lian geq
+西喊	si hae
+西橫頭	si van deu
+死皮塌臉	si bi thaeq lie
+齊頭好	zi deu hau
+雞金皮	ci cin bi
+雞冠頭	ci kue deu
+雞黃	ci vaon
+起霧露	chi vu lu
+頂起碼	tin chi mo
+頂頂起碼	tin tin chi mo
+起秤	chi tshen
+伲兩個	gni lian geq
+衣搭戶蕩	i taeq vu daon
+布鞋子	pu gha tsy
+婆新婦兩個	bu sin vu lian geq
+雞筍	ci sen
+磨臍	mu zi
+夫妻兩個	fu tshi lian geq
+河浜	vu pan
+霧露	vu lu
+拖蓬	thu bon
+土墩墩	thu ten ten
+大半夜天	du pe ya thie
+大前年子	du zie gnie tsy
+大腳髈	du ciaq phaon
+大手節頭	du seu tsiq deu
+大米節頭	du mi tsiq deu
+杜做主意	du tsu tsyu i
+肚皮痛	du bi thon
+肚皮眼	du bi ngae
+圖死日	du si gniq
+路個邊浪向	lu geq pie laon shian
+路邊浪	lu pie laon
+蘆席	lu ziq
+綉花	sieu ho
+姑面搭	ku mie taeq
+果子盤	ku tsy be
+骷郎頭	khu laon deu
+課堂間	khu daon kae
+烏蘇相	u su sian
+墨黢黑	meq tsheq heq
+幸虧得	yin chiu teq
+去年子	chiu gnie tsy
+舊年子	jieu gnie tsy
+女相幫	gniu sian paon
+羽毛紗	yu mau so
+羽綢	yu zeu
+雨濛濛	yu mon mon
+圍袋袋	yu de de
+圍身	yu sen
+椅子浪向	iu tsy laon shian
+擺奎勁	pa khue cin
+擺酒水	pa tsieu sy
+敗家精	ba ka tsin
+壞料	va liau
+大凡中	da vae tson
+奶嬸嬸	na sen sen
+㑚兩個	na lian geq
+背縴	pe chie
+癩團	la doe
+啥個	sa geq
+階沿石	ka ye zaq
+揩臺布	kha de pu
+骱節	ga tsiq
+骱節骨落	ga tsiq kueq laoq
+懈門相	ga men sian
+牙肉	nga gnioq
+外間屋	nga kae aoq
+外公爹爹	nga kon tia tia
+外公老爹	nga kon lau tia
+蟹𨂝	ha bae
+何裏個	gha li geq
+鞋沿拔	gha ye baeq
+嗲里里	tia li li
+笡對面	tshia te mie
+夜快同	ya khua don
+夜裏向	ya li shian
+夜到	ya tau
+頑皮囡	mae bi noe
+爺兩個	ya lian geq
+呆板數	nge pae su
+攀親眷	phae tshin cioe
+慢請	mae tshin
+番茄配司	fae ga phe sy
+飯筲箕	vae sau ci
+飯籃	vae lae
+飯燒粥	vae sau tsoq
+飯勺子	vae zaoq tsy
+擔干肩	tae koe cie
+坍招勢	thae tsau sy
+淡嘴疙瘩	dae tsy keq taeq
+難朝	nae tsau
+難看相	nae khoe sian
+難朝後	nae zau gheu
+難朝後頭	nae zau gheu deu
+難後來	nae gheu le
+懶撲	lae phoq
+懶撲鬼	lae phoq ciu
+三門櫥	sae men zyu
+三長四短	sae zan sy toe
+三百三	sae paq sae
+三百八	sae paq paeq
+三百六	sae paq loq
+三朝四日	sae tsau sy gniq
+散戲館	sae shi kue
+饞癆坯	zae lau phe
+饞坯	zae phe
+眼屙	ngae u
+搬人家	pe gnin ka
+半腰當中	pe iau taon tson
+背後頭	pe gheu deu
+每天夜裏	me thie ya li
+煤炭店	me thae tie
+對牢仔	te lau zy
+對勿住	te ueq zyu
+袋袋	de de
+回轉來	ve tse le
+菜結	tshe ciq
+泔腳鉢頭	ke ciaq peq deu
+蓋頭綢	ke deu zeu
+開年子	khe gnie tsy
+艾蓬	nge bon
+呆木頭	nge moq deu
+呆大	nge du
+哀面搭	e mie taeq
+哀點	e tie
+哀眼	e ngae
+哀眼眼	e ngae ngae
+哀滴滴	e tiq tiq
+哀能	e nen
+哀搭塊	e taeq khue
+哀搭裏	e taeq li
+邊浪	pie laon
+邊浪向	pie laon shian
+面孔別過去	mie khon beq ku chi
+面結箍	mie ciq ku
+麵條	mie diau
+田爿	die bae
+田老蟲	die lau zon
+連牢仔	lie lau zy
+剪節	tsie tsiq
+薦頭人	tsie deu gnin
+先起頭	sie chi deu
+鮮龍活跳	sie lon veq thiau
+前額角	zie ngaq kaoq
+年腳	gnie ciaq
+年底邊頭	gnie ti pie deu
+年腳邊頭	gnie ciaq pie deu
+年夜腳邊	gnie ya ciaq pie
+年夜晚頭	gnie ya mae deu
+年三十夜	gnie sae seq ya
+年常	gnie zan
+年勢	gnie sy
+驗貨員	gnie fu yoe
+妗搭搭	shie taeq taeq
+現在辰光	ye ze zen kuaon
+碗底陀	ue ti du
+短統褲	toe thon khu
+短壽命	toe zeu min
+喫沒	chieq meq
+汗馬裌	ghoe mo kaeq
+寒毛管	ghoe mau kue
+捲刨	cioe bau
+倦搭搭	jioe taeq taeq
+走三橋	tseu sae jiau
+原脫原	gnioe theq gnioe
+刨鐵	bau thiq
+毛刺太通	mau tshy tha thon
+到究	tau cieu
+討娘子	thau gnian tsy
+淘米飯籮	dau mi vae lu
+稻穗頭	dau zoe deu
+老板娘娘	lau pae gnian gnian
+老光眼	lau kuaon ngae
+嫩薑	nen cian
+早晏點	tsau ae tie
+早浪	tsau laon
+早浪向	tsau laon shian
+照仔	tsau zy
+竈家老爺	tsau ka lau ya
+竈披	tsau phi
+竈披間	tsau phi kae
+竈頭間	tsau deu kae
+稍須	sau siu
+高泥墩	kau gni ten
+高裝	kau tsaon
+靠背椅子	khau pe iu tsy
+下底頭	ghau ti deu
+夏場裏	ghau zan li
+懊門痛	au men thon
+表阿嫂	piau aeq sau
+表阿姐	piau aeq tsia
+勿要客氣	ueq iau khaq chi
+挑手旁	thiau seu baon
+小舍姆	siau so m
+小小囡	siau siau noe
+小腳髈	siau ciaq phaon
+小籠包子	siau lon pau tsy
+小手節頭	siau seu tsiq deu
+小米節頭	siau mi tsiq deu
+橋腳	jiau ciaq
+轎班	jiau pae
+幺二三角落	iau gni sae kaoq laoq
+豆蟲	deu zon
+頭光面滑	deu kuaon mie vaeq
+頭頸骨	deu cin kueq
+樓浪向	leu laon shian
+手心底	seu sin ti
+手裏向	seu li shian
+守孝堂	seu hau daon
+瘦節節	seu tsiq tsiq
+壽頭碼子	zeu deu mo tsy
+瞘裏挖眼	kheu li uaeq ngae
+口口頭	kheu kheu deu
+齁病	heu bin
+後年子	gheu gnie tsy
+後底	gheu ti
+後底頭	gheu ti deu
+後腦勺子	gheu nau zaoq tsy
+後日子	gheu gniq tsy
+後日顛	gheu gniq tie
+後天子	gheu thie tsy
+酒排	tsieu ba
+秋場裏	tshieu zan li
+袖子管	zieu tsy kue
+牛繩	gnieu zen
+有辰光	yeu zen kuaon
+油滋滋	yeu tsy tsy
+巴勿扎得	po ueq tsaeq teq
+巴勿能夠	po ueq nen keu
+巴勿得	po ueq teq
+疤印	po in
+䶕牙	bo nga
+車浪	tsho laon
+車浪向	tsho laon shian
+杈槍	tsho tshian
+差仿勿多	tsho faon ueq tu
+差扳一眼眼	tsho pae iq ngae ngae
+差扳一點點	tsho pae iq tie tie
+花磚地板	ho tse di pae
+化人壇	ho gnin dae
+嘸趣	m tshiu
+嘸用場	m yon zan
+魚神仙	ng zen sie
+魚腥蝦蟹	ng sin hoe ha
+魚鱗爿	ng lin bae
+碰勿碰	ban ueq ban
+橫堵裏向	van tu li shian
+冷拌麵	lan be mie
+冷天家	lan thie ka
+冷天色	lan thie seq
+冷天冷色	lan thie lan seq
+帳子竹	tsan tsy tsoq
+賬桌	tsan tsaoq
+生意清淡	san i tshin dae
+生毛病	san mau bin
+長悠悠	zan ieu ieu
+長頭雨	zan deu yu
+骾住	kan zyu
+硬拍硬	ngan phaq ngan
+亨孛冷打	han beq lan tan
+亮光下	lian kuaon ghau
+將光郎頭	tsian kuaon laon deu
+槍笆	tshian po
+像心像意	zian sin zian i
+牆角落	zian kaoq laoq
+娘兩個	gnian lian geq
+香煙咬口	shian ie ngau kheu
+鄉下頭	shian ghau deu
+放銅鈿	faon don die
+房單	vaon tae
+當時辰光	taon zy zen kuaon
+當時候	taon zy gheu
+當仔面	taon zy mie
+湯盅	thaon tson
+堂妹子	daon me tsy
+堂房兄弟	daon vaon shion di
+堂房阿哥	daon vaon aeq ku
+堂阿姊	daon aeq tsi
+浪向	laon shian
+㫰衣裳竹	laon i zaon tsoq
+窗盤	tshaon be
+窗口頭	tshaon kheu deu
+雙鱟	saon heu
+牀下頭	zaon ghau deu
+疊牙牀	deq nga zaon
+鋼中鍋子	kaon tson ku tsy
+往後起	uaon gheu chi
+本灘	pen thae
+門柵	men saq
+門前頭	men zie deu
+門外頭	men nga deu
+門搭襻	men taeq phae
+門襻	men phae
+門搭紐	men taeq gnieu
+門搭連	men taeq lie
+蚊蟲香	men zon shian
+魂靈心	ven lin sin
+墳墩	ven ten
+正辣辣	tsen laeq laeq
+春場裏	tshen zan li
+春浪向	tshen laon shian
+春浪	tshen laon
+襯裏褲子	tshen li khu tsy
+神志野胡	zen tsy ya vu
+神野胡志	zen ya vu tsy
+甚而至於	zen er tsy yu
+陳年宿債	zen gnie soq tsa
+餅乾箱	pin koe sian
+餅乾筒	pin koe don
+平常辰光	bin zan zen kuaon
+平常日腳	bin zan gniq ciaq
+病房間	bin vaon kae
+明明仔	min min tsy
+明瓦窗	min ngau tshaon
+定被針	din bi tsen
+定頭鈿	din deu die
+零湯糰	lin thaon doe
+零用鈿	lin yon die
+心裏向	sin li shian
+心裏𤵥	sin li zau
+新官人	sin kue gnin
+盡根牙	zin ken nga
+今年子	cin gnie tsy
+今朝子	cin tsau tsy
+陰間秀才	in kae sieu ze
+陰子天	in tsy thie
+陰涼頭裏	in lian deu li
+印泥匣	in gni ghaeq
+睏晏早	khuen ae tsau
+睏頭裏	khuen deu li
+睏去	khuen chi
+睏一覺	khuen iq kau
+勻落	yun laoq
+風痧	fon so
+冬場裏	ton zan li
+東丟西摜	ton tieu si guae
+銅罐	don kue
+中浪向	tson laon shian
+中式衣裳	tson seq i zaon
+恐防	khon baon
+空地皮	khon di bi
+窮兇窮惡	jion shion jion aoq
+胸口頭	shion kheu deu
+發冷頭	faeq lan deu
+發極夾	faeq jiq kaeq
+豁牙齒	faeq nga tshy
+豁翎	faeq lin
+搭訕頭	taeq sae deu
+踏步級	daeq bu ciq
+邋搭	laeq taeq
+夾頭夾腦	kaeq deu kaeq nau
+狹竄條	ghaeq tshoe diau
+阿胡	aeq vu
+刮皮鬼	kuaeq bi ciu
+白米粽	baq mi tson
+白眼樹	baq ngae zyu
+白和蛋	baq vu dae
+白塔塔	baq thaeq thaeq
+麥穗頭	maq zoe deu
+石墩頭	zaq ten deu
+客堂間	khaq daon kae
+嚇咾咾	haq lau lau
+削刀磨剪刀	siaq tau mu tsie tau
+腳下頭	ciaq ghau deu
+腳彎彎	ciaq uae uae
+腳桶	ciaq don
+腳指掐	ciaq tsy khaeq
+水肥皂	sy bi zau
+迸坼	pan tshaq
+活脫勢像	veq theq sy zian
+忒個	theq geq
+忒厭	theq ie
+脫線腳	theq sie ciaq
+肋條肉	leq diau gnioq
+出店師父	tsheq tie sy vu
+出棺材	tsheq kue ze
+十來日	zeq le gniq
+賊頭狗腦	zeq deu keu nau
+雜佮倫登	zeq keq len ten
+雜佮亂盤	zeq keq loe be
+搿頭	geq deu
+搿面搭	geq mie taeq
+搿能介	geq nen ka
+搿個能	geq geq nen
+搿搭塊	geq taeq khue
+搿搭裏	geq taeq li
+黑鐵墨禿	heq thiq meq thoq
+黑漆墨通	heq tshiq meq thon
+黑黢墨鐵塔	heq tsheq meq thiq thaeq
+喫奶奶	chieq na na
+喫零碎	chieq lin se
+喫食精	chieq zeq tsin
+喫勿住	chieq ueq zyu
+骨灰匣	kueq fe ghaeq
+勿三勿四	ueq sae ueq sy
+勿來事	ueq le zy
+勿然介	ueq ze ka
+勿礙事	ueq nge zy
+勿上臺盤	ueq zaon de be
+勿舒服	ueq syu voq
+潷渣	piq tso
+壁立直	piq liq zeq
+鼻涕水	biq thi sy
+鼻屙乾	biq u koe
+的呱	tiq kuaq
+貼正好	thiq tsen hau
+迭誠	diq zen
+立桶	liq don
+節頭骨	tsiq deu kueq
+七丁八倒	tshiq tin paeq tau
+七曲八彎	tshiq chioq paeq uae
+七巧日	tshiq chiau gniq
+七巧節	tshiq chiau tsiq
+極里里	jiq li li
+極出無賴	jiq tsheq vu la
+熱天家	gniq thie ka
+熱天熱色	gniq thie gniq seq
+一萬兩	iq vae lian
+一千九	iq tshie cieu
+一千一	iq tshie iq
+一淘辣浪	iq dau laeq laon
+一樣生	iq yan san
+一百三	iq paq sae
+一天到夜	iq thie tau ya
+一歇勿停	iq shiq ueq din
+斫刀	tsaoq tau
+捉猛猛	tsaoq man man
+捉蝨	tsaoq seq
+學生子	ghaoq san tsy
+屋頭頂	aoq deu tin
+木而覺知	moq er kaoq tsy
+木太	moq tha
+木尺	moq tshaq
+木局局	moq jioq jioq
+竹椅子	tsoq iu tsy
+竹桃	tsoq dau
+鑿頭	zoq deu
+嘓嘴杯	koq tsy pe
+哭囡	khoq noe
+哭屄里支司	khoq pi li tsy sy
+哭出比把	khoq tsheq pi po
+哭出畢剝	khoq tsheq piq poq
+肉裏分	gnioq li fen
+肉莊	gnioq tsaon
+月亮帶枷	gnioeq lian ta ka
+月亮頭裏	gnioeq lian deu li
+月亮地裏	gnioeq lian di li
+# END AUTO — 《上海方言詞典》普通多字詞
+
+# BEGIN NOTES — 《上海方言詞典》注釋復核
+# 依原書逐詞區分派別和地域。僅聲調有疑時，無調碼照錄。
+吹隱	tshy in
+# 第 4 頁。原書明記老派用語。
+私門頭	sy men deu
+施藥郎中	sy yaq laon tson
+時鮮貨	zy sie fu
+臂巴	pi po
+皮膚燥癢	bi fu sau yan
+# 第 16 頁。松江注指另一詞形，保留本詞。
+皮蟲	bi zon
+# 第 16 頁。兩處被絮均讀 si，《集字》第 60 頁絮口語 si°。首字變調之別不影響詞碼。
+被絮	bi si
+微微小	mi mi siau
+替手腳	thi seu ciaq
+地浪	di laon
+里弄房子	li lon vaon tsy
+利市飯	li zy vae
+裏向	li shian
+# 第 22 頁。《集字》第 22 頁左有口語 tsi°，左叠牙亦明列兩讀。
+左手風	tsi seu fon
+# 第 22 頁。《集字》第 22 頁左有口語 tsi°，左叠牙亦明列兩讀。
+左叠牙	tsi deq nga
+西貝貨	si pe fu
+死坯	si phe
+死樣怪氣	si yan kua chi
+死血	si shioeq
+# 第 24 頁裙的元音橫畫不清，參百襉裙及裙。
+細襉裙	si kae jiun
+雞棚	ci ban
+# 第 25 頁。兩字下圈。第 25 頁本條明注此音，《集字》第 74 頁計 kyi°。
+計夾	ci kaeq
+# 第 26 頁。新派說法是「坐起間」，本詞語序相反。
+起坐間	chi zu kae
+起陣頭	chi zen deu
+# 第 28 頁。原書明記老派用語。
+騎馬布	ji mo pu
+# 第 28 頁說明巴在此讀濁聲母。
+二下巴	gni ghau bo
+# 第 28 頁二十頭原注 zeq，保留詞中讀法。
+二十頭	gni zeq deu
+耳朵邊旁	gni tu pie baon
+泥滑溜秋	gni vaeq lieu tshieu
+# 第 30 頁。右調筆畫不清，音段可辨。
+稀奇勿煞	shi ji ueq saeq
+嬉皮塌臉	shi bi thaeq lie
+喜幔	shi me
+# 第 31 頁。伊拉多見 yi，《集字》第 3 頁伊兼列 yi、i。第 31 頁拉的變調待核。
+伊拉	yi la
+# 第 31 頁。伊拉多見 yi，《集字》第 3 頁伊兼列 yi、i。第 31 頁拉的變調待核。
+伊拉兩家頭	yi la lian ka deu
+夷加	yi ka
+補補釘	pu pu tin
+浦東說書	phu ton soeq syu
+破靴黨	phu shio taon
+破郎當	phu laon taon
+# 第 34 頁孵單字亦讀 bu。獸的本調與野獸有別。
+孵雞獸頭	bu ci seu deu
+夫妻老婆店	fu tshi lau bu tie
+# 第 38 頁。《集字》第 69 頁蔔口語 bok，第 70 頁蘿有 lau、loo。照各詞原音。
+胡蘿蔔	vu lau boq
+胡嚨	vu lon
+# 第 42 頁。本調有異例，同書亦有相應詞例，依本詞原碼。
+大姨姆媽	du yi m ma
+大推扳	du the pae
+# 第 43 頁。本調有異例，同書亦有相應詞例，依本詞原碼。
+大姆媽	du m ma
+大盆子	du ben tsy
+路個西面	lu geq si mie
+做事體	tsu zy thi
+# 第 48 頁。疑誤 009 已撤銷，兩詞互引，個均作 keu。
+做個虎勢	tsu keu fu sy
+粗紙	tshu tsy
+粗礪礪	tshu li li
+粗坯	tshu phe
+粗光趟	tshu kuaon thaon
+# 第 50 頁。疑誤 010。正文作紐，索引作鈕，從正文。
+鎖紐洞	su gnieu don
+# 第 52 頁。原書明記老派用語。
+過歇	ku shiq
+我伲	ngu gni
+烏黢黑	u tsheq heq
+女太太	gniu tha tha
+# 第 57 頁。「老派不說」指同條引述的「小孩」，不及「囡」。
+女小囡	gniu siau noe
+蕊頭	gniu deu
+雨報頭	yu pau deu
+# 第 345 頁哉主讀 zeq，另讀 ze、tse，不推入各詞。
+雨停哉	yu din zeq
+排門板	ba men pae
+# 第 61、347 頁互證，机指小凳，保留原字。
+牌机	ba ngeq
+馬大嫂	ma da sau
+買舊貨個	ma jieu fu geq
+大約摸酌	da iaq moq tsaq
+大伏天	da voq thie
+汏衣裳作	da i zaon tsaoq
+# 第 345 頁哉主讀 zeq，另讀 ze、tse，不推入各詞。
+啦哉	la zeq
+喇叭腔	la pa chian
+# 第 67 頁。英語 last car 的音譯。賴本調殘缺，卡原印不送氣，無調碼照錄。
+賴斯卡	la sy ka
+篩馱	sa du
+啥地方	sa di faon
+惹屙	za u
+街浪	ka laon
+解大溲	ka du seu
+解小溲	ka siau seu
+揩面水	kha mie sy
+揩面毛巾	kha mie mau cin
+揩黑板	kha heq pae
+外國銅匠	nga koq don zian
+何裏	gha li
+鞋襪鈿	gha maeq die
+# 第 74 頁。鴉下墨點是否爲圈待核，音段可辨。
+鴉片煙鬼	a phie ie ciu
+邪狗	zia keu
+斜裏向	zia li shian
+# 第 76 頁舊詞，首字原注 dʑiɑ，與單字條同。
+𲄨頭	jia deu
+夜游河	ya yeu vu
+翻腳底	fae ciaq ti
+飯餈	vae zy
+飯米糝	vae mi soe
+飯碗頭	vae ue deu
+飯鑊子	vae vaoq tsy
+單牆	tae zian
+擔湯掇水	tae thaon toeq sy
+坍寵	thae tshon
+炭團	thae doe
+難扳	nae pae
+難總	nae tson
+籃頭	lae deu
+爛喉痧	lae gheu so
+# 第 89 頁。首義拉一把可收。新派多用限第二義握手慶祝。
+攙一把	tshae iq po
+三道頭茶	sae dau deu zo
+山浪	sae laon
+# 第 92 頁蟋蟀名，字形參筆畫索引第 485 頁。
+𬆉𧉆	zae tsiq
+眼門前	ngae men zie
+雁鵝	ngae ngu
+# 第 95 頁。閑話多次見 ghae gho，照原字形。
+閑話	ghae gho
+# 第 96 頁。兩條約數互證，三在此讀 sa。
+廿三四五	gniae sa sy ng
+摜稻	guae dau
+搬亂說	pe loe soeq
+半半日日	pe pe gniq gniq
+背褡	pe taeq
+# 第 102 頁。《集字》第 86 頁霉 me，附調差別不影響詞碼。
+霉乾菜	me koe tshe
+# 第 102 頁。《集字》第 86 頁霉 me，附調差別不影響詞碼。
+霉黰氣	me tsen chi
+鮰老司	ve lau sy
+銛鎖	the su
+臺球	de jieu
+男太太	ne tha tha
+# 第 108 頁。「老派不說」指同條引述的「小孩」，不及「囡」。
+男囡頭	ne noe deu
+轉彎扶梯	tse uae vu thi
+碎鈔票	se tshau phiau
+船篙	ze kau
+隑度	ge du
+呆瞪瞪	nge ten ten
+䫲腫	he tson
+海冬青	he ton tshin
+面湯水	mie thaon sy
+面盆架	mie ben ka
+面篤嘴翹	mie toq tsy chiau
+面熟陌生	mie zoq maq san
+掂斤兩	tie cin lian
+# 第 121 頁。《集字》第 23 頁幔有 men°、man，支持兩韻分存。
+天幔	thie mae
+天浪	thie laon
+# 第 123 頁。原書明記老派用語。
+墊手補	die seu pu
+謰謱	lie leu
+尖鑽	tsie tsoe
+千刀肉	tshie tau gnioq
+全夜	zie ya
+前生前世	zie san zie sy
+前腳後腳	zie ciaq gheu ciaq
+旋腡	zie lu
+牽筋	chie cin
+牽礱	chie lon
+欠銅鈿	chie don die
+黏滋疙瘩	gnie tsy keq taeq
+黏介介	gnie ka ka
+現鈿	ye die
+掩襟	ie cin
+# 第 133 頁。保留原書記錄的舊稱，現已少用或不用。
+官官	kue kue
+棺材和頭	kue ze vu deu
+# 第 133 頁。《集字》第 35 頁暴兼列 pau°、bau°，照詞讀清音。
+觀音暴	kue in pau
+灌墨水	kue meq sy
+短統襪	toe thon maeq
+蛻毛	thoe mau
+# 第 136 頁說明囡兒爲重疊式，兩詞兒均讀成音節鼻音。
+囡兒	noe ng
+# 第 136 頁說明囡兒爲重疊式，兩詞兒均讀成音節鼻音。
+囡兒小姐	noe ng siau tsia
+# 第 327 頁濕明列 seq 又讀，乾濕、裝乾濕兩見。
+乾濕	koe seq
+汗濕勞曹	ghoe saq lau zau
+# 第 143 頁本詞和重疊式互證，揎下圈。
+揎紅	shioe ghon
+圓菜	yoe tshe
+冤枉孽賬	ioe uaon gniq tsan
+包梢	pau sau
+# 第 145 頁。疑誤 169。胸脯肉讀 phu，包拍胸脯讀 bu，兩讀各有對例。
+包拍胸脯	pau phaq shion bu
+跑早清	bau tsau tshin
+# 第 345 頁哉主讀 zeq，另讀 ze、tse，不推入各詞。
+毛病好哉	mau bin hau zeq
+倒塌鬼	tau thaeq ciu
+# 第 150 頁。原書明言蛋讀清聲母。《集字》第 31 頁搗 °tau。
+搗蛋鬼	tau tae ciu
+稻柴	dau za
+稻柴結	dau za ciq
+老鬼三	lau ciu sae
+老茄	lau ga
+老蟹	lau ha
+老早子	lau tsau tsy
+# 第 155 頁。原書交代借詞來源，未限原產地使用。
+老頭浜	lau deu pan
+# 第 156 頁。《集字》第 40 頁檻口語 k‘an°，兩詞同音。
+老門檻	lau men khae
+老清老早	lau tshin lau tsau
+老八腳	lau paeq ciaq
+# 第 157 頁。不見於老派的是「興間」。
+咾啥	lau sa
+# 第 157 頁。《集字》第 69 頁蔔口語 bok，第 70 頁蘿有 lau、loo。照各詞原音。
+蘿蔔	lau boq
+# 第 157 頁。《集字》第 69 頁蔔口語 bok，第 70 頁蘿有 lau、loo。照各詞原音。
+蘿蔔乾	lau boq koe
+炒麥粉	tshau maq fen
+梢馬袋	sau mo de
+告地狀個	kau di zaon geq
+酵頭	kau deu
+# 第 164 頁。《集字》第 39 頁槓 kaung°。
+敲竹槓	khau tsoq kaon
+靠左手	khau tsu seu
+搞落	gau laoq
+熬辛喫苦	ngau sin chieq khu
+# 第 166 頁。原書交代借詞來源，未限原產地使用。
+好婆	hau bu
+下半日	ghau pe gniq
+拗掐	au khaeq
+挑痧	thiau so
+料作	liau tsaoq
+# 第 345 頁哉主讀 zeq，另讀 ze、tse，不推入各詞。
+焦香哉	tsiau shian zeq
+# 第 173 頁。原書明記老派用語。
+銷場	siau zan
+# 第 173 頁。本調有異例，同書亦有相應詞例，依本詞原碼。
+小姨姆媽	siau yi m ma
+小分頭	siau fen deu
+# 第 176 頁。原書說來自郊區方言，未限郊區使用。
+小搨皮	siau thaeq bi
+小赤佬	siau tsheq lau
+繞腳	gniau ciaq
+校役	yau yoeq
+搖盪鼓	yau daon ku
+搖丁搖當	yau tin yau taon
+耀上	yau zaon
+抖抖病	teu teu bin
+偷盤	theu be
+豆酥糖	deu su daon
+頭潽	deu phu
+走親眷	tseu tshin cioe
+手臂巴	seu pi po
+手條子	seu diau tsy
+手腳架	seu ciaq ka
+守生婆	seu san bu
+後半日	gheu pe gniq
+秀溜	sieu lieu
+九斤黃	cieu cin vaon
+牛頭褲	gnieu deu khu
+有天嘸日頭	yeu thie m gniq deu
+# 第 200 頁。《集字》第 46 頁炸兼列 zah、tso°。
+油炸檜	yeu zaeq kue
+油肉	yeu gnioq
+麻鳥	mo tiau
+茶宴	zo ie
+瓜刨	ko bau
+嘸啥	m sa
+嘸角菱	m kaoq lin
+迸拆	pan tshaq
+# 第 217 頁。原書明說竪讀音特殊，另列 zy。
+橫竪	van sy
+橫裏向	van li shian
+橫冷橫冷	van lan van lan
+# 第 219 頁。疑誤 009 已撤銷，兩詞互引，個均作 keu。
+打個虎勢	tan keu fu sy
+打霜	tan saon
+打滑躂	tan vaeq daeq
+打墨水	tan meq sy
+冷氣肉	lan chi gnioq
+生光的滑	san kuan tiq vaeq
+# 第 224 頁。松江注指另一詞形，保留本詞。
+長枕頭	zan tsen deu
+常樁	zan tsaon
+常錫文戲	zan siq ven shi
+硬嗆	ngan tshian
+# 第 226 頁。本調有異例，同書亦有相應詞例，依本詞原碼。
+硬裝斧頭柄	ngan tsaon fu deu pin
+兩百五十	lian paq ng seq
+兩百五十個	lian paq ng seq geq
+兩腳車	lian ciaq tsho
+量氣	lian chi
+象鼻頭	zian beq deu
+像煞	zian saeq
+犟頭倔腦	jian deu jioeq nau
+# 第 232 頁。本條及釋文兩見相同字音，保留嬢字。
+嬢嬢	gnian gnian
+香萵筍	shian u sen
+# 第 234 頁。保留原書記錄的舊稱，現已少用或不用。
+洋機	yan ci
+洋喇叭	yan la pa
+陽眷	yan cioe
+秧泥溝	ian gni keu
+髈牽筋	phaon chie cin
+望親眷	maon tshin cioe
+方棚	faon ban
+# 第 241 頁。《集字》第 37 頁框文讀 k‘waung，與門框等詞合。
+方框檔	faon khuaon taon
+# 第 61 頁釋文明列今稱，未限定新派。
+方凳	faon ten
+放白鴿	faon baq keq
+# 第 242 頁。原書明記老派用語。
+忘命	vaon min
+忘伯伯	vaon paq paq
+黃二胖	vaon gni phaon
+黃梅信	vaon me sin
+黃魚鯗	vaon ng sian
+溏黃	daon faon
+裝湖羊	tsaon vu yan
+壯肉	tsaon gnioq
+倉間	tshaon kae
+# 第 248 頁。原書說新派不用，保留舊詞。
+倉脫	tshaon theq
+上排門板	zaon ba men pae
+上半日	zaon pe gniq
+# 第 251 頁。原書交代借詞來源，未限原產地使用。
+上橫頭	zaon van deu
+枉空	uaon khon
+# 第 258 頁。《集字》第 40 頁檻口語 k‘an°，兩詞同音。
+門檻	men khae
+門圈郎當	men chioe laon taon
+# 第 259 頁。《集字》第 37 頁框文讀 k‘waung，與門框等詞合。
+門框	men khuaon
+昏冬冬	fen ton ton
+等一歇	ten iq shiq
+# 第 262 頁炖單字亦讀 ten。
+炖粥	ten tsoq
+臀疘	den kon
+能個	nen geq
+# 第 263、383 頁嫩薑與伏薑互引均印 tsian，第 156 頁另有嫩薑 nen cian。
+嫩薑	nen tsian
+楞嘴	len tsy
+砧墩	tsen ten
+準作	tsen tsaoq
+申報紙	sen pau tsy
+筍殼	sen khaoq
+筍肉	sen gnioq
+陣頭雨	zen deu yu
+陣頭風	zen deu fon
+陳年隔宿	zen gnie kaq soq
+# 第 269 頁。《集字》第 65 頁臟 zaung°。
+腎臟	zen zaon
+平腳	bin ciaq
+平腳褲	bin ciaq khu
+叮咚擔	tin ton tae
+# 第 276 頁。原書交代借詞來源，未限原產地使用。
+定肩	din cie
+# 第 276 頁。保留原書記錄的舊稱，現已少用或不用。
+定席	din ziq
+停生意	din san i
+拎勿清	lin ueq tshin
+零碎銅鈿	lin se don die
+臨時豁腳	lin zy faeq ciaq
+# 第 278 頁。疑誤 118 已核清，按兩處一致的原注。
+精赤仔	tsin tshaq tsy
+進分	tsin fen
+# 第 279 頁。青鑽魚與黃鑽均指鱤魚，兩處魚名均讀 tse。
+青鑽魚	tshin tse ng
+# 第 280 頁。松江注指另一詞形，保留本詞。
+心心掛念	sin sin ko gniae
+尋快活	zin kha veq
+尋軋頭	zin gaeq deu
+金石瓜	cin zaq ko
+緊猛	cin man
+人家人	gnin ka gnin
+銀絲芥菜	gnin sy ka tshe
+姻伯母	in paq mu
+滾地龍	kuen di lon
+滾條	kuen diau
+滾壯	kuen tsaon
+# 第 289 頁。原書明說藻在此讀送氣音。
+蕰藻	uen tshau
+允帖	iun thiq
+# 第 345 頁哉主讀 zeq，另讀 ze、tse，不推入各詞。
+風停哉	fon din zeq
+東家娘娘	ton ka gnian gnian
+# 第 293 頁。《集字》第 47 頁爿兼列 ban、pan°，兩詞均用清音。
+東爿爿	ton pae pae
+凍瘃	ton tsoq
+洞裏老虎	don li lau fu
+洞疘	don kon
+桐子	don tsy
+# 第 294 頁。保留原書記錄的舊稱，現已少用或不用。
+動肝風	don koe fon
+銅掇	don teq
+弄堂房子	lon daon vaon tsy
+衆牲	tson san
+鐘卵子	tson loe tsy
+送行衣	son ghan i
+弓長張	kon zan tsan
+# 第 299 頁。保留原書記錄的舊稱，現已少用或不用。
+公份	kon ven
+空銅鈿	khon don die
+紅米莧	ghon mi shie
+紅派司	ghon pha sy
+紅幫裁縫	ghon paon ze von
+紅湯	ghon thaon
+𪖵鼻頭	on biq deu
+# 第 303 頁。疑誤 169。胸脯肉讀 phu，包拍胸脯讀 bu，兩讀各有對例。
+胸脯肉	shion phu gnioq
+八姆兩家頭	paeq m lian ka deu
+八臘	paeq laeq
+發瘢傷寒	faeq pae saon ghoe
+發寒熱	faeq ghoe gniq
+發凚	faeq jin
+搭仔	taeq zy
+搭手腳	taeq seu ciaq
+搭煞	taeq saeq
+搭腳搭手	taeq ciaq taeq seu
+溚溚渧	taeq taeq ti
+搨搨	thaeq thaeq
+踏踏滾	daeq daeq kuen
+# 第 311 頁。保留原書記錄的舊稱，現已少用或不用。
+辣裏	laeq li
+辣海	laeq he
+紮采	tsaeq tshe
+擦板	tshaeq pae
+殺快	saeq khua
+夾裏	kaeq li
+夾九	kaeq cieu
+胛板骨	kaeq pae kueq
+裌衫	kaeq sae
+軋辣	gaeq laeq
+軋別丁	gaeq biq tin
+瞎來來	haeq le le
+阿弟官	aeq di kue
+阿大先生	aeq du sie san
+# 第 318 頁。保留原書記錄的舊稱，現已少用或不用。
+阿官	aeq kue
+阿木靈	aeq moq lin
+# 第 319 頁。原書交代借詞來源，未限原產地使用。
+鴨利利	aeq li li
+百葉肚	paq yiq tu
+柏紙簿	paq tsy bu
+# 第 323 頁。《集字》第 65 頁膛 daung。
+拍胸膛	phaq shion daon
+拍拍滿	phaq phaq me
+𤖼開	phaq khe
+白米莧	baq mi shie
+白烏龜	baq u ciu
+白䩍䩍	baq liau liau
+白殼蝦	baq khaoq hoe
+麥門	maq men
+赤卵	tshaq loe
+# 第 326 頁。《集字》第 65 頁膊兼列 pauh、pok。
+赤卵赤膊	tshaq loe tshaq poq
+拆屙	tshaq u
+石庫門房子	zaq khu men vaon tsy
+石灰漿	zaq fe tsian
+石硬	zaq ngan
+# 第 328 頁。與原庫「著」zaq 同音，照正文保留「着」字形。
+着夜燥	zaq ya sau
+# 第 329 頁。與原庫「著」zaq 同音，照正文保留「着」字形。
+着力	zaq liq
+隔河照牆	kaq vu tsau zian
+隔奶	kaq na
+阿爺貨	aq ya fu
+阿末名	aq maq min
+雀子斑	tsiaq tsy pae
+約摸酌	iaq moq tsaq
+撥腳底儂看	peq ciaq ti non khoe
+別轉頭	beq tse deu
+孛萄	beq dau
+孛相幹	beq sian koe
+孛相淘	beq sian dau
+孛相相	beq sian sian
+孛相人	beq sian gnin
+孛相人嫂嫂	beq sian gnin sau sau
+# 第 345 頁哉主讀 zeq，另讀 ze、tse，不推入各詞。
+末哉	meq zeq
+得仔	teq zy
+得頭	teq deu
+脫仔	theq zy
+# 第 339 頁。《集字》第 10 頁叠 deh。
+叠起來	deq chi le
+赤佬	tsheq lau
+# 第 342 頁。原書明言老派說塞過，不說賽過。
+塞過	seq ku
+塞板	seq pae
+# 第 327 頁濕明列 seq 又讀，乾濕、裝乾濕兩見。
+濕氣	seq chi
+十一路電車	zeq iq lu die tsho
+吃嘴	keq tsy
+# 第 345 頁。佮伙爲本條，合伙另標新派多用。
+佮伙	keq fu
+胳落竹	keq laoq tsoq
+葛咾	keq lau
+搿點	geq tie
+搿點點	geq tie tie
+# 第 61、347 頁互證，机指小凳，保留原字。
+机子	ngeq tsy
+黑㿳㿳	heq tsy tsy
+黑佬	heq lau
+# 第 349 頁。《集字》第 69 頁蔔口語 bok，第 70 頁蘿有 lau、loo。照各詞原音。
+喫蘿蔔乾飯	chieq lu boq koe vae
+喫辛喫苦	chieq sin chieq khu
+# 第 351 頁。原書明記老派用語。
+喫局	chieq jioq
+骨牌凳	kueq ba ten
+勿大	ueq da
+勿啦	ueq la
+勿談	ueq dae
+勿會	ueq ve
+勿來	ueq le
+# 第 354 頁。原書明記老派用語。
+勿有	ueq yeu
+勿曾	ueq zen
+勿送	ueq son
+勿搭界	ueq taeq ka
+勿答應	ueq taeq in
+勿勿少少	ueq ueq sau sau
+# 第 355 頁。原書明記老派用語。
+勿局	ueq jioq
+# 第 356 頁。英語借詞，參《集字》第 13 頁嗶 pih。
+嗶嘰	piq ci
+癟腡痧	piq lu so
+別搭	biq taeq
+鼻煙瓶	biq ie bin
+# 第 358 頁。冲下圈，兩詞互證，《集字》第 6 頁冲 ts‘ong。
+鼻冲	biq tshon
+米達尺	miq daeq tshaq
+# 第 358 頁。外來詞，原書另註厘又音 li，照本詞 liq。
+米厘	miq liq
+密屑	miq siq
+的搭	tiq taeq
+的篤班	tiq toq pae
+的篤板	tiq toq pae
+滴滴頭	tiq tiq deu
+# 第 360 頁。保留原書記錄的舊稱，現已少用或不用。
+鐵車	thiq tsho
+鐵鑊子	thiq ghaoq tsy
+# 第 360 頁。《集字》第 9 頁化口語 hau°，兩詞互證。
+迭搭場化	diq taeq zan hau
+立早章	liq tsau tsaon
+# 第 362 頁。《集字》第 46 頁煞有 sa°、sah，照本條舒聲。
+接煞	tsiq sa
+節掐子	tsiq khaeq tsy
+七石缸	tshiq zaq kaon
+切司	tshiq sy
+切理	tshiq li
+# 第 345 頁哉主讀 zeq，另讀 ze、tse，不推入各詞。
+雪烊哉	siq yan zeq
+絕嫩	ziq nen
+席枕衣	ziq tsen i
+日頭裏向	gniq deu li shian
+日正午時	gniq tsen ng zy
+逆舍女婿	gniq so gniu si
+熱氣肉	gniq chi gnioq
+吸墨水	shiq meq sy
+歇生意	shiq san i
+一大歇	iq du shiq
+# 第 370 頁。原書說新派不用，保留舊詞。
+一桿子	iq koe tsy
+一淘	iq dau
+一旁邊	iq baon pie
+一門兩䈳房子	iq men lian daeq vaon tsy
+# 第 371 頁。本調有異例，同書亦有相應詞例，依本詞原碼。
+一整日	iq tsen gniq
+一聲勿響	iq sen ueq shian
+一百廿	iq paq gniae
+一歇歇	iq shiq shiq
+一落勻	iq laoq yun
+噎牢	iq lau
+鑊子	vaoq tsy
+托襪底	thaoq maeq ti
+踱上	daoq zaon
+踱出	daoq tsheq
+樂脈	laoq maq
+落市貨	laoq zy fu
+落蘇	laoq su
+落毛	laoq mau
+落喬	laoq jiau
+落頭疽	laoq deu ciu
+落場勢	laoq zan sy
+落燈	laoq ten
+樂惠	laoq ve
+作臺板	tsaoq de pae
+桌圍	tsaoq ve
+# 第 377 頁。原書說 tshaoq 殘留在個別詞，照本條收詞。
+肏祭	tshaoq tsi
+角浪	kaoq laon
+# 第 378 頁。與原庫「著」zaq 同音，照正文保留「着」字形。
+覺着	kaoq zaq
+# 第 378 頁。原書說新派不用，保留舊詞。
+殼脹	khaoq tsan
+學嘴舌	ghaoq tsy zeq
+學生意	ghaoq san i
+屋裏向	aoq li shian
+屋裏個	aoq li geq
+# 第 379 頁。原書明記老派用語。
+屋肚腸	aoq du zan
+惡掐	aoq khaeq
+濮刀	boq tau
+木拖鞋	moq thu gha
+# 第 382 頁。原書交代借詞來源，未限原產地使用。
+木老老	moq lau lau
+木角星宿	moq kaoq sin sieu
+# 第 263、383 頁嫩薑與伏薑互引均印 tsian，第 156 頁另有嫩薑 nen cian。
+伏薑	voq tsian
+# 第 383 頁。松江注指另一詞形，保留本詞。
+督盅	toq tson
+篤粥	toq tsoq
+獨獨滾	doq doq kuen
+六缸水渾	loq kaon sy ven
+六穀粉	loq koq fen
+碌起來	loq chi le
+粥糝	tsoq soe
+# 第 386 頁。交合義按書中說明取 tshoq，與市區罵語分開。
+戳屄	tshoq pi
+戳千刀	tshoq tshie tau
+觸罷	tshoq bo
+# 第 387 頁。兩個語言遊戲名末字同音，正文作韵。
+縮中韵	soq tson yun
+# 第 388 頁。兩個語言遊戲名末字同音，正文作韵。
+縮腳韵	soq ciaq yun
+肉皵皮	gnioq tshiaq bi
+厥倒	cioeq tau
+月大	yoeq du
+月規鈿	yoeq kue die
+月小	yoeq siau
+結蛛網	ciq tsyu maon
+嘴蒲	tsy bu
+此地塊	tshy di khue
+# 第 9 頁。松江注指另一詞形，保留本詞。
+自來火公司	zy le fu kon sy
+蛀牙齒	tsyu nga tshy
+# 第 16 頁皮襖釋文明列皮茄克，茄在本詞讀 jia。
+皮茄克	bi jia kheq
+勿單	ueq tae
+搭手搭腳	taeq seu taeq ciaq
+# 第 20 頁。本調有異例，同書亦有相應詞例，依本詞原碼。
+地浪向	di laon shian
+地皮浪	di bi laon
+# 第 20 頁。本調有異例，同書亦有相應詞例，依本詞原碼。
+地皮浪向	di bi laon shian
+地高頭	di kau deu
+裏間屋	li kae aoq
+裏向頭	li shian deu
+裏首	li seu
+# 第 22 頁。《集字》第 22 頁左有口語 tsi°，左叠牙亦明列兩讀。
+左袋牙	tsi de nga
+死樣活氣	si yan veq chi
+雞窠	ci khu
+# 第 25 頁翅膀兩讀本調有別，無調碼相同。
+翅膀	tshy paon
+耳朵旁	gni tu baon
+# 第 31 頁。伊拉多見 yi，《集字》第 3 頁伊兼列 yi、i。第 31 頁拉的變調待核。
+伊拉兩個	yi la lian geq
+勿管哪能	ueq kue na nen
+勿論哪能	ueq len na nen
+隨便哪能	zoe bie na nen
+大推大扳	du the du pae
+大推野扳	du the ya pae
+路浪	lu laon
+褲腳管	khu ciaq kue
+雨點子	yu tie tsy
+# 第 61、347 頁互證，机指小凳，保留原字。
+机凳	ngeq ten
+舊貨換	jieu fu ve
+大約光景	da iaq kuaon cin
+汏衣裳板	da i zaon pae
+啦勒	la leq
+辣海勒	laeq he leq
+街浪向	ka laon shian
+何裏搭	gha li taeq
+何裏頭	gha li deu
+何裏眼	gha li ngae
+爺老頭子	ya lau deu tsy
+飯鍋子	vae ku tsy
+單清	tae tshin
+單光光	tae kuaon kuaon
+單堵牆	tae tu zian
+五寸牆	ng tshen zian
+歡喜團	fe shi doe
+難難扳扳	nae nae pae pae
+千年難扳	tshie gnie nae pae
+千總難扳	tshie tson nae pae
+爛糊泥	lae vu gni
+# 第 91 頁。松江、青浦指九峰所在地。
+九峰	cieu fon
+山浪向	sae laon shian
+饞唾水	zae thu sy
+# 第 96 頁。兩條約數互證，三在此讀 sa。
+廿三五六	gniae sa ng loq
+牽礱摜稻	chie lon guae dau
+半夜裏向	pe ya li shian
+半半十日	pe pe seq gniq
+# 第 99 頁。右調筆畫不清，音段可辨。
+半半六十日	pe pe loq seq gniq
+當日回門	taon gniq ve men
+三朝回門	sae tsau ve men
+爲仔	ve zy
+爲勒	ve leq
+鮰魚	ve ng
+臺浪	de laon
+# 第 108 頁。「老派不說」指同條引述的「小孩」，不及「囡」。
+男小囡	ne siau noe
+來勢勿其	le sy ueq ji
+青皮綠肉	tshin bi loq gnioq
+天浪向	thie laon shian
+天高頭	thie kau deu
+前日子	zie gniq tsy
+黏搭搭	gnie taeq taeq
+黏夾夾	gnie kaeq kaeq
+𣍐得	ue teq
+# 第 327 頁濕明列 seq 又讀，乾濕、裝乾濕兩見。
+裝乾濕	tsaon koe seq
+# 第 140 頁。本調有異例，同書亦有相應詞例，依本詞原碼。
+看準作	khoe tsen tsaoq
+# 第 140 頁。《集字》第 45 頁瀝 lih。
+汗瀝瀝	ghoe liq liq
+軟脆	gnioe tshoe
+# 第 143 頁本詞和重疊式互證，揎下圈。
+揎揎紅	shioe shioe ghon
+血血紅	shioeq shioeq ghon
+老茄茄	lau ga ga
+老茄三千	lau ga sae tshie
+# 第 156 頁。本調有異例，同書亦有相應詞例，依本詞原碼。
+老屁眼	lau phi ngae
+吵貨	tshau fu
+瓦爿	ngau bae
+好仔	hau zy
+下作黨	ghau tsaoq taon
+表阿弟	piau aeq di
+料作水	liau tsaoq sy
+小鬼三	siau ciu sae
+要要命	iau iau min
+偷盤子	theu be tsy
+偷偷叫	theu theu ciau
+豆門酥	deu men su
+二潽	gni phu
+# 第 187 頁斗與《集字》第 34 頁 °teu 合。
+抽斗	tsheu teu
+手指掐	seu tsy khaeq
+後頭來	gheu deu le
+茶葉茶	zo yiq zo
+餛飩菱	ven den lin
+圓角菱	yoe kaoq lin
+丈人阿伯	zan gnin aeq paq
+丈人老頭	zan gnin lau deu
+長褲子	zan khu tsy
+煨行竈	ue ghan tsau
+歇兩日	shiq lian gniq
+兩百五	lian paq ng
+犟頭白腦	jian deu baq nau
+犟頭捩腦	jian deu liq nau
+唱堂會	tshaon daon ve
+上學堂	zaon ghaoq daon
+門宕子	men daon tsy
+# 第 259 頁。《集字》第 37 頁框文讀 k‘waung，與門框等詞合。
+門框框	men khuaon khuaon
+等歇	ten shiq
+燒粥	sau tsoq
+# 第 265 頁。保留原書記錄的舊稱，現已少用或不用。
+枕頭衣	tsen deu i
+平頂頭	bin tin deu
+挺兵	thin pin
+零碎鈔票	lin se tshau phiau
+滾滾壯	kuen kuen tsaon
+穩當當	uen taon taon
+# 第 293 頁。《集字》第 47 頁爿兼列 ban、pan°，兩詞均用清音。
+東半爿	ton pe pae
+東喊	ton hae
+通通紅	thon thon ghon
+紫銅掇	tsy don teq
+錫掇	siq teq
+八姆兩個	paeq m lian geq
+塌塌長	thaeq thaeq tsan
+塌鼻梁	thaeq biq lian
+# 第 311 頁明列有人說 le ke，與 laeq he 並存。
+辣海	le ke
+煞根	saeq ken
+煞克	saeq kheq
+瞎話三千	haeq gho sae tshie
+瞎講八講	haeq kaon paeq kaon
+瞎弄弄	haeq lon lon
+赤屁股	tshaq phi ku
+庫門	khu men
+石石硬	zaq zaq ngan
+# 第 328 頁。原書另列石磙子，松江注指後者。
+石碾子	zaq gnie tsy
+# 第 335 頁明列撥辣，給予義有句法限制。
+撥辣	peq laeq
+末勒	meq leq
+末唻	meq le
+墨墨黑	meq meq heq
+實能	zeq nen
+# 第 346 頁明列 kau lau，兩種連讀調同碼。
+葛咾	kau lau
+搿眼	geq ngae
+搿醒	geq sin
+搿眼眼	geq ngae ngae
+搿滴滴	geq tiq tiq
+搿醒醒	geq sin sin
+勿大哪能	ueq da na nen
+勿是哪能	ueq zy na nen
+勿光	ueq kuaon
+勿僅	ueq jin
+渾身勿搭界	ven sen ueq taeq ka
+勿肯	ueq khen
+勿少	ueq sau
+別搭塊	biq taeq khue
+別搭裏	biq taeq li
+別地方	biq di faon
+別搭戶蕩	biq taeq vu daon
+# 第 357 頁。《集字》第 9 頁化口語 hau°，兩詞互證。
+別搭場化	biq taeq zan hau
+別塊戶蕩	biq khue vu daon
+# 第 358 頁。冲下圈，兩詞互證，《集字》第 6 頁冲 ts‘ong。
+豬鼻冲	tsy biq tshon
+迭搭戶蕩	diq taeq vu daon
+# 第 362 頁明列老派約數七八歲讀 tshia。
+七八歲	tshia paeq soe
+雞司	ci sy
+絕絕嫩	ziq ziq nen
+枕頭席子	tsen deu ziq tsy
+結蛛梁網絲	ciq tsyu lian maon sy
+日裏向	gniq li shian
+日逐日	gniq zoq gniq
+日多	gniq tu
+熱烔烔	gniq don don
+一搭一檔	iq taeq iq taon
+一歇工夫	iq shiq kon fu
+一落之勻	iq laoq tsy yun
+踱下	daoq ghau
+踱進	daoq tsin
+# 第 375 頁。戲曲人物名，原書明說邱諧休，照引文。
+邱六橋	chieu loq jiau
+# 第 377 頁等號列 saoq ka，新派另讀 soq ka。
+索介	saoq ka
+角浪向	kaoq laon shian
+惡里惡掐	aoq li aoq khaeq
+木拖板	moq thu pae
+獨獨煎	doq doq tsie
+三缸清水六缸渾	sae kaon tshin sy loq kaon ven
+促里促掐	tshoq li tshoq khaeq
+簇簇新	tshoq tshoq sin
+簇嶄全新	tshoq tsae zie sin
+簇刮全新	tshoq kuaeq zie sin
+# 第 386 頁。交合義按書中說明取 tshoq，與市區罵語分開。
+戳𡰪	tshoq toq
+齷里齷齪	oq li oq tshaoq
+噘嘴噘舌頭	cioeq tsy cioeq zeq deu
+
+# 字形對應、缺字及有據詞讀。照錄原書字形和詞碼，不增單字。
+紙紥	tsy tsaeq
+紙紥店	tsy tsaeq tie
+雌孵雄	tshy bu yon
+梳頭髮團	sy deu faeq doe
+自伙淘裏	zy fu dau li
+皮鎯頭	bi laon deu
+# 《集字》第 90 頁鬚口語 soo、文讀 sui，照原詞讀 su。
+剃鬍鬚	thi vu su
+蹄膀	di phaon
+理髮店	li faeq tie
+籼米	si mi
+嘰里咕嚕	ci li ku lu
+計件工	ci jie kon
+耳朵耷落	gni tu taeq laoq
+泥鰍	gni tshieu
+𨵤開	shi khe
+# 第 225 頁場化的化爲記音字，老派讀 hau。蘇州話亦寫作場化。
+衣搭場化	i taeq zan hau
+依規蹈矩	i kue dau ciu
+鋪嫁妝	phu ka tsaon
+孵窠	bu khu
+孵太陽	bu tha yan
+孵退蛋	bu the dae
+孵豆芽	bu deu nga
+孵茶館	bu zo kue
+蘑菇	mu ku
+火着	fu zaq
+火𤉤雞	fu piq ci
+伙計	fu ci
+伙頭軍	fu deu ciun
+伙食	fu zeq
+扶乩	vu ci
+狐肷	vu khae
+胡葱	vu tshon
+葫蘆	vu lu
+蝴蝶	vu diq
+蝴蝶門	vu diq men
+蝴蝶結	vu diq ciq
+杜孵雞	du bu ci
+杜鵑花	du cioe ho
+囉唆	lu su
+櫓綳繩	lu pan zen
+做頭髮	tsu deu faeq
+做綳子	tsu pan tsy
+# 第 90 頁三與四或五合用表約數時，老派可變讀 sa。限本詞，不改單字 sae。
+初三五裏	tshu sa ng li
+估計	ku ci
+卧蠶	ngu ze
+虚頭	shiu deu
+芋艿	yu na
+芋艿子	yu na tsy
+芋艿頭	yu na deu
+垃圾癟三	la si piq sae
+賴孵雞	la bu ci
+啥犯着	sa vae zaq
+家伙	ka fu
+戒杠	ka kaon
+庎櫥	ka zyu
+嫁妝	ka tsaon
+咖啡色	kha fi seq
+笳三胡	ga sae vu
+# 《集字》第 90 頁鬚口語 soo、文讀 sui，照原詞讀 su。
+牙鬚	nga su
+𧻲食	nga zeq
+阿蜊殼	a li khaoq
+家伙	cia fu
+𲄨人頭	jia gnin deu
+鯰魚	gnia ng
+翻門檻	fae men khae
+翻跟斗	fae ken teu
+犯着	vae zaq
+犯勿着	vae ueq zaq
+癱瘓	thae fe
+炭墼	thae ciq
+# 《集字》第 90 頁鬚口語 soo、文讀 sui，照原詞讀 su。
+三牙鬚	sae nga su
+# 《集字》第 90 頁鬚口語 soo、文讀 sui，照原詞讀 su。
+山羊鬍鬚	sae yan vu su
+眼挫	ngae tshu
+眼凼	ngae daon
+眼睛一眨	ngae tsin iq saeq
+閑書	ghae syu
+閑家	ghae ka
+閑游浪蕩	ghae yeu laon daon
+閑常裏	ghae zan li
+閑講張	ghae kaon tsan
+閑插花	ghae tshaeq ho
+閑食	ghae zeq
+搬嫁妝	pe ka tsaon
+玫瑰紫	me kue tsy
+玫瑰醋	me kue tshu
+玫瑰紅	me kue ghon
+霉氣	me chi
+霉麩	me fu
+胎髮	the faeq
+薹心菜	de sin tshe
+穿綳	tshe pan
+穿紅着綠	tshe ghon tsaq loq
+穿着	tshe tsaq
+船艄	ze sau
+開伙倉	khe fu tshaon
+開苞頭	khe pau deu
+開骻	khe kho
+海蜇	he zeq
+海蜇皮	he zeq bi
+海蜇頭	he zeq deu
+面紅膛采	mie ghon daon tshe
+棉𧜞	mie me
+天疱瘡	thie phau tshaon
+千跟斗	tshie ken teu
+鑒貌辨色	cie mau bie seq
+染坊	gnie faon
+冶坊	ye faon
+檐漏水	ye leu sy
+檐塵	ye zen
+煙囱	ie tshon
+腌禿鮮	ie thoq sie
+團儿	doe ci
+斷轎杠	doe jiau kaon
+亂頭髮	loe deu faeq
+䱗鰷魚	tshoe diau ng
+攛掇	tshoe teq
+税單	soe tae
+税鈿	soe die
+算計	soe ci
+乾綳綳	koe pan pan
+擀麵杖	koe mie zan
+看妝酒	khoe tsaon tsieu
+寒毛凜凜	ghoe mau lin lin
+倦哉	jioe zeq
+鬈頭髮	jioe deu faeq
+貓咪	mau mi
+毛病好點哉	mau bin hau tie zeq
+帽檐	mau ye
+倒霉	tau me
+討孵	thau bu
+撈錫箔灰	lau siq boq fe
+老𱮏猻	lau veq sen
+抄靶子	tshau pa tsy
+槽坊	zau faon
+交税	kau soe
+拷魚	khau ng
+孝𲞵	hau teu
+下願虚	ghau gnioe shiu
+凹凹凼凼	au au daon daon
+凹凼	au daon
+𤐷料	au liau
+叼嘴	tiau tsy
+吊膀子	tiau paon tsy
+釣魚鈎	tiau ng keu
+挑綳綳	thiau pan pan
+料着	liau zaq
+橑檐水	liau ye sy
+小伙子	siau fu tsy
+小老嬤	siau lau mo
+小敨卵	siau theu loe
+小廣播	siau kuaon pu
+竅檻	chiau khae
+橋堍	jiau thu
+哮喘	shiau tshoe
+腰窩	iau u
+斗丑茶	teu tsheu zo
+斗車	teu tsho
+偷籽眼	theu tsy ngae
+敨亂	theu loe
+豆粞	deu si
+豆蠹	deu daoq
+頭髮	deu faeq
+頭髮簪	deu faeq tse
+頭髮團	deu faeq doe
+漏斗	leu teu
+鈎秤	keu tshen
+𧺤頭縮頸	geu deu soq cin
+流産	lieu tshae
+流氓	lieu maon
+牛牽馬綳	gnieu chie mo pan
+油葫蘆	yeu vu lu
+笆斗	po teu
+馬鮫魚	mo kau ng
+馬褂	mo ko
+詐癡不癲	tso tshy peq tie
+花哨	ho sau
+# 第 25、40 頁幾化均印 hɔ，照詞讀 hau。
+嘸啥幾化	m sa ci hau
+嘸沒閑話	m meq ghae gho
+五顔六色	ng ngae loq seq
+五臟殿	ng zaon die
+五臟六腑	ng zaon loq fu
+綳子	pan tsy
+綳架	pan ka
+綳面子	pan mie tsy
+綳綳	pan pan
+綳硬	pan ngan
+綳凳	pan ten
+棚戶區	ban vu chiu
+碰着	ban zaq
+碰着法	ban zaq faeq
+帳顔	tsan ngae
+帳鈎	tsan keu
+長腳鷺鷥	zan ciaq lu sy
+# 第 225 頁場化的化爲記音字，老派讀 hau。蘇州話亦寫作場化。
+場化	zan hau
+硬綳	ngan pan
+硬橛橛	ngan jioeq jioeq
+行嫁妝	ghan ka tsaon
+櫻里咕里	an li ku li
+強賖硬買	jian so ngan ma
+嬢嬢婆婆	gnian gnian bu bu
+香菇	shian ku
+香斗	shian teu
+橫綳	uan pan
+凼田	daon die
+塘鱧魚	daon li ng
+糖坊	daon faon
+狼狽	laon pe
+廊檐	laon ye
+窗鈎	tshaon keu
+撞着法	zaon zaq faeq
+臟腸	zaon zan
+講閑話	kaon ghae gho
+杠棒	kaon baon
+炖蛋	ten dae
+藤綳	den pan
+秤砣	tshen du
+秤鈎	tshen keu
+城隍廟	zen vaon miau
+嬪相	pin sian
+平菇	bin ku
+親眼目睹	tshin ngae moq tu
+尋着	zin zaq
+金釧邊	cin tshe pie
+金針菇	cin tsen ku
+洇水紙	in sy tsy
+睏着	khuen zaq
+熨斗	yun teu
+冬菇	ton ku
+棕綳	tson pan
+棕綳牀	tson pan zaon
+空斗牆	khon teu zian
+紅顔綠色	ghon ngae loq seq
+用勿着	yon ueq zaq
+發妝	faeq tsaon
+搭得着	taeq teq zaq
+插髮簪	tshaeq faeq tse
+𧾁出𧾁進	zaeq tsheq zaeq tsin
+壓髮簪	aeq faeq tse
+百伶百俐	paq lin paq li
+白葫蘆	baq vu lu
+着水	tsaq sy
+着水貨	tsaq sy fu
+着棋	tsaq ji
+着膩	tsaq gni
+着衣裳	tsaq i zaon
+着衣鏡	tsaq i cin
+着乖	tsaq kua
+着白	tsaq baq
+着濕布衫	tsaq saq pu sae
+赤膊	tshaq poq
+赤膊雞	tshaq poq ci
+拆穿綳	tshaq tshe pan
+着地雷	zaq di le
+着火	zaq fu
+着大後年	zaq du gheu gnie
+着腳	zaq ciaq
+着前年子	zaq zie gnie tsy
+着前個月	zaq zie geq gnioeq
+着前日	zaq zie gniq
+着冷	zaq lan
+着生頭裏	zaq san deu li
+着寣	zaq feq
+着實	zaq zeq
+削髮剪	siaq faeq tsie
+腳𲶋	ciaq pie
+腳划船	ciaq gho ze
+没出出	meq tsheq tsheq
+墨斗	meq teu
+𱮏猻	veq sen
+𱮏猻屁股	veq sen phi ku
+𱮏猻精	veq sen tsin
+叠羅漢	deq lu hoe
+叠牙牀	deq nga zaon
+摺叠桌	tseq deq tsaoq
+# 第 90 頁三與四或五合用表約數時，老派可變讀 sa。限本詞，不改單字 sae。
+十三五六	zeq sa ng loq
+舌叼扳起	zeq tiau pae chi
+實别别	zeq biq biq
+實叠牆	zeq diq zian
+蛤蜊	keq li
+曷得	eq teq
+曷塞	eq seq
+喫斗	chieq teu
+喫没	chieq meq
+# 第 25、40 頁幾化均印 hɔ，照詞讀 hau。
+勿多幾化	ueq tu ci hau
+勿着寣	ueq zaq feq
+勿着勿落	ueq zaq ueq laoq
+鐵鎝	thiq taeq
+跡浞	tsiq tsoq
+七曲八裊	tshiq chioq paeq gniau
+錫箔	siq boq
+錫箔蟲	siq boq zon
+結綳綳	ciq pan pan
+結絨綫	ciq gnion sie
+逆面冲	gniq mie tshon
+一句閑話	iq ciu ghae gho
+一般性	iq pae sin
+一包葱	iq pau tshon
+一脱式	iq theq seq
+厾脱貨	taoq theq fu
+落檻	laoq khae
+捉𬆉𧉆	tsaoq zae tsiq
+肏産	tshaoq tshae
+屋檐	aoq ye
+木樨花	moq siq ho
+禿龍着	thoq lon tsaq
+獨腳伙	doq ciaq fu
+竹瀝	tsoq liq
+觸霉頭	tshoq me deu
+哭唠叨	khoq lau tau
+蛐蟮	chioq zoe
+肉咕咕	gnioq ku ku
+𢫭麵	gnioq mie
+缺凼	chioeq daon
+水凼	sy daon
+剃頭髮	thi deu faeq
+嘰咕	ci ku
+孵日房	bu gniq vaon
+蘆蕟	lu fi
+# 《集字》第 90 頁鬚口語 soo、文讀 sui，照原詞讀 su。
+鬚頭	su deu
+芋艿老頭	yu na lau deu
+# 第 136 頁囡兒的兒讀成音節鼻音，照原詞讀 ng。
+嫁囡兒	ka noe ng
+嗲咪咪	tia mi mi
+閑扯	ghae tsha
+玫瑰	me kue
+鰻鱺	me li
+海蜇皮子	he zeq bi tsy
+田畈	die pae
+年夜卅邊	gnie ya sae pie
+毛病輕點哉	mau bin chin tie zeq
+竈膛	tsau daon
+竈蟣	tsau ci
+拷浜	khau pan
+拷浜頭	khau pan deu
+五臟六肺	ng zaon loq fi
+綳場面	pan zan mie
+碰着爲數	ban zaq ve su
+洋娃娃	yan ua ua
+窗檻	tshaon khae
+渾瀆瀆	ven doq doq
+# 第 136 頁囡兒的兒讀成音節鼻音，照原詞讀 ng。
+孫囡兒	sen noe ng
+城隍	zen vaon
+胸膛頭	shion daon deu
+煞膊	saeq poq
+濕漉漉	saq loq loq
+着陌生頭	zaq maq san deu
+着陌生裏	zaq maq san li
+出閑話	tsheq ghae gho
+# 第 136 頁囡兒的兒讀成音節鼻音，照原詞讀 ng。
+侄囡兒	zeq noe ng
+乾没	koe meq
+脊椎骨	tsiq tsoe kueq
+一般	iq pae
+洋綫團	yan sie doe
+
+# 詞讀考證。只增列有據的整詞讀音。
+# 第32、52頁「以」分見 yi、i，第165、346頁明列「可以」「所以」。松江、奉賢兼有 ɦi、i，早期教材 i 未必能分辨兩讀。
+至以其誠	tsy yi ji zen
+# 第6、367頁同記不送氣。川沙、惠南「汀」均將「水～」與送氣讀法分列。
+水汀	sy tin
+# 第4、12頁「梳」兩音互見，「妝」同書「嫁妝」亦 tsaon。《集字》妝 tsaung。
+梳妝臺	syu tsaon de
+# 《集字》左 tsi°†，Edkins 第147頁左邊，Pott 第53頁左手 tsi° °seu，川沙 tsi35 注「～手」。
+左面	tsi mie
+# 《集字》左 tsi°†，Edkins 第147頁左邊，Pott 第53頁左手 tsi° °seu，川沙 tsi35 注「～手」。
+左湊筆	tsi tsheu piq
+# 《集字》左 tsi°†，Edkins 第147頁左邊，Pott 第53頁左手 tsi° °seu，川沙 tsi35 注「～手」。
+左手	tsi seu
+# McIntosh 第14頁幾化 kyi-hau。《集字》化 hau°†，參「場化」。
+幾化	ci hau
+# Edkins 第71頁尾杷 ní‘ pó，《集字》尾 °nyi†，松江、川沙均注「～巴」。
+尾巴	gni po
+# 《集字》蘿兼列 loo、lau，第38、157頁又有 lu，真如「藤蘿」亦 lu。
+波蘿	pu lu
+# 《詞典》第76頁稱八十年代後廣用，如另讀 zyu。《上海話大詞典》第305頁亦列 lu。日母 l 讀權重設為 0%。
+如果	lu ku	0%
+# 真如柵 sæʔ，與本條同為清入，另見《詞典》「□柵」。
+爐柵	lu saeq
+# 第32、52頁「以」分見 yi、i，第165、346頁明列「可以」「所以」。松江、奉賢兼有 ɦi、i，早期教材 i 未必能分辨兩讀。
+故所以	ku su yi
+# 第32、52頁「以」分見 yi、i，第165、346頁明列「可以」「所以」。松江、奉賢兼有 ɦi、i，早期教材 i 未必能分辨兩讀。
+可以	khu yi
+# 《集字》梧 ngoo，松江文讀 ŋu，川沙、真如亦有 ŋu。保留詞中鼻音。
+梧桐樹	ngu don zyu
+# 第54頁蠻明列 ma、mae 兩讀。《上海話大詞典》第280頁同義詞支持後一讀，兩讀均收。
+烏理蠻理	u li ma li
+# 《集字》懷 wa†，松江白 βɑ、文 βɛ。懷孕在第41、63、198頁同碼。
+懷錶	va piau
+# 《集字》懷 wa†，松江白 βɑ、文 βɛ。懷孕在第41、63、198頁同碼。
+懷孕	va yun
+# 《上海話大詞典》第148頁拿摩温同音，工頭、蝌蚪兩義均合，按借詞收。
+拿摩溫	na mo uen
+# 《上海話大詞典》第128頁「爪手」釋為拐手，與第68、344頁同讀 tsa seu。第339頁「爪手爪腳」兩個爪亦讀 tsa。
+爪手	tsa seu
+# 真如「模」俗讀 muo，舉「一模一樣」，另有 mu。莘庄、松江、奉賢見 mo。
+挨模樣	a mo yan
+# 第76、123頁同記 jia，第123頁明說茄門借自英語 German，不套用茄子字音。
+茄門辣椒	jia men laeq tsiau
+# 《上海話大詞典》第270頁烂糟糟同指破舊欲爛，兩個糟均讀 tsɔ。保留《詞典》用字，不推及凹槽。
+爛槽槽	lae tsau tsau
+# 第97頁明說借自蘇北話，實錄「乖乖隆的咚」省略語。松江另有文讀 kuɛ，按感嘆詞收。
+乖乖	kuae kuae
+# 第66頁拉關係明列 yi、shi。川沙「係」ɕi35 專注「關～」，與第97、212頁合。
+關係勿好	kuae shi ueq hau
+# 第100頁明注脊讀見母，背脊骨與所引背脊同音。Edkins 第25頁另記 tsih。
+背脊骨	pe ciq kueq
+# 《集字》分 fung、vung°。Edkins 第23頁「忒過分」用 vun。第100、273頁輩分義亦用 ven。
+輩分	pe ven
+# 《集字》玳文讀 de°*，第65、107頁 da、de 互見。
+玳玳花	de de ho
+# 第108、213頁祖母義均記 ne ne，與第65頁 na na 分收，不將文讀調類套入本詞。
+奶奶	ne ne
+# 第116、176頁均作 he ve ji dae，川沙亦有外 βe，依原書兩處整詞音收錄。
+海外奇談	he ve ji dae
+# Edkins 第71頁尾杷 ní‘ pó，《集字》尾 °nyi†，松江、川沙均注「～巴」。
+連頭搭尾巴	lie deu taeq gni po
+# Edkins 第49頁萬口語兼有 m、v。《集字》man°†，川沙 mɛ13 明舉「千叮～囑」。
+千思萬想	tshie sy mae sian
+# Edkins 第49頁萬口語兼有 m、v。《集字》man°†，川沙 mɛ13 明舉「千叮～囑」。
+千多萬謝	tshie tu mae zia
+# Edkins 第49頁萬口語兼有 m、v。《集字》man°†，川沙 mɛ13 明舉「千叮～囑」。
+千叮萬囑	tshie tin mae tsoq
+# 松江花文讀 ɸɑ、白讀 ho，支持此詞的 fa，僅按詞收。
+脆麻花	tshoe ma fa
+# 松江乎又讀 ɸu53，與本條兩個乎同為清聲母陰平。
+毛乎乎	mau fu fu
+# 《集字》分 fung、vung°。Edkins 第23頁「忒過分」用 vun。第100、273頁輩分義亦用 ven。
+照名分	tsau min ven
+# 疑誤051。《集字》絞 °kau†，《上海話大詞典》第131頁霍亂義整詞 kɔ zã sɔ，痧讀 sau 限此詞。
+絞腸痧	kau zan sau
+# Pott 第150頁「叫化子」kau° hwo°-°ts。第163、231頁同記叫 kau，化的本調差異另記。
+叫化子	kau ho tsy
+# 《集字》涎口語 zan†，川沙 zɛ213 注「～唾，唾沫」，支持口水義。
+下巴涎	ghau bo zae
+# Edkins 第71頁尾杷 ní‘ pó，《集字》尾 °nyi†，松江、川沙均注「～巴」。
+搖頭豁尾巴	yau deu faeq gni po
+# 《詞典》第183頁豆秸義與第207頁花箕同為莖稈義。《上海話大詞典》第47、20頁可旁證同一語素讀 ji，未見豆箕整詞。
+豆箕	deu ji
+# 《集字》涎口語 zan†，川沙 zɛ213 注「～唾，唾沫」，支持口水義。
+漏涎	leu zae
+# Pott 第169頁「有限」°yeu-°yien，《集字》限 °yien。松江亦分列「有～：不多」。
+有限	yeu ye
+# 《集字》上文讀 zang，Edkins 第35頁皇上。第202、277頁同用 zan，另見第360頁 zaon。調號參疑誤092。
+馬上	mo zan
+# 川沙荔 liʔ23 注「～枝」，惠南兼收舒入。《詞典》本條首義為荔枝，支持入聲。
+麻荔子	mo liq tsy
+# 《上海話大詞典》第47頁棉花莖梗義 ho dʑi，第20頁拔去棉花殘枝義亦同。保留《詞典》用字。
+花箕	ho ji
+# 《集字》眉文讀 me*，松江白 mi、文 me，第17、18頁亦列 me。
+畫眉	gho me
+# 松江唱兼有 tsʰæ̃、tsʰɔ̃，與上、掌的兩韻對立相參。兩詞均按原注 tshan 收。
+嘸沒戲唱	m meq shi tshan
+# 第66頁拉關係明列 yi、shi。川沙「係」ɕi35 專注「關～」，與第97、212頁合。
+嘸沒關係	m meq kuae shi
+# 松江唱兼有 tsʰæ̃、tsʰɔ̃，與上、掌的兩韻對立相參。兩詞均按原注 tshan 收。
+打唱	tan tshan
+# 第11頁「珠」另注 tsy，周浦珠兼收 tɕy、tsɿ，真如亦見 tsɿ。
+櫻珠	an tsy
+# Pott 第150頁「叫化子」kau° hwo°-°ts。第163、231頁同記叫 kau，化的本調差異另記。
+強叫化子	jian kau ho tsy
+# 第242頁黃鑽與第279頁青鑽魚同指鱤魚，均用 tse。郊區鑽洞、鑽頭義另讀。參疑誤078。
+黃鑽	vaon tse
+# 松江濃文 noŋ、白 ɲioŋ，周浦亦有兩讀。惠南 noŋ 標或為新派，僅按本詞收。
+黃濃鼻涕	vaon non biq thi
+# 三條蠅均清聲母。松江、惠南 iŋ53，莘庄、奉賢亦見陰平。
+蒼蠅老虎	tshaon in lau fu
+# 三條蠅均清聲母。松江、惠南 iŋ53，莘庄、奉賢亦見陰平。
+蒼蠅拍	tshaon in phaq
+# 第314頁炸 zaeq 指水煮，第262頁炖 ten。《集字》炸有 zah、tso°，真如等亦分舒入。
+炖炖炸炸	ten ten zaeq zaeq
+# 《集字》分 fung、vung°。Edkins 第23頁「忒過分」用 vun。第100、273頁輩分義亦用 ven。
+名分輩	min ven pe
+# 第386頁作下圈，鬧彆扭義明注 tsoq，與作天作地、作骨頭相連。第281頁尋死作活及第386頁作死作活同讀。周浦作有兩韻。
+尋死作活	zin si tsoq veq
+# 第285頁明列波 poq 或 pu。真如波另列入聲，注「[俗]浙江寧～」。
+寧波灘簧	gnin poq thae vaon
+# 第304頁傭 ion、yon 互見，《集字》傭 yong。郊區多濁讀，本詞依傭金義陰上收。
+傭鈿	ion die
+# 《集字》梧 ngoo，松江文讀 ŋu，川沙、真如亦有 ŋu。保留詞中鼻音。
+法國梧桐	faeq koq ngu don
+# 第314頁炸 zaeq 指水煮，第262頁炖 ten。《集字》炸有 zah、tso°，真如等亦分舒入。
+炸毛豆	zaeq mau deu
+# McIntosh 第44頁、Pott 第122頁隔壁 kah-pih。第315、329頁隔兩韻互見，真如隔 kæʔ。限隔壁一詞。
+隔壁西施	kaeq piq si sy
+# McIntosh 第44頁、Pott 第122頁隔壁 kah-pih。第315、329頁隔兩韻互見，真如隔 kæʔ。限隔壁一詞。
+隔壁鄰舍	kaeq piq lin so
+# 第314頁炸 zaeq 指水煮，第262頁炖 ten。《集字》炸有 zah、tso°，真如等亦分舒入。
+白炸蛋	baq zaeq dae
+# 第325頁畫押、第370頁一點一畫、第372頁一畫均用 vaq，筆畫、畫押義相互印證。郊區一般畫字舒聲另存。
+畫押	vaq aeq
+# Edkins 第19頁折手 zeh seu，Pott 第91頁折本 zeh-°pung，松江折 zəʔ 注「～脚」。限損傷、虧損義。
+拆折	tshaq zeq
+# 同書乾濕、濕氣亦讀 seq。松江「濕」文 səʔ、白 saʔ，川沙、惠南亦分兩韻。
+濕溫病	seq uen bin
+# 《集字》椅文讀 i°*，第58頁列或讀 i，莘庄、松江均有文讀 i。
+十景椅	zeq cin i
+# Edkins 第19頁折手 zeh seu，Pott 第91頁折本 zeh-°pung，松江折 zəʔ 注「～脚」。限損傷、虧損義。
+折手	zeq seu
+# Edkins 第19頁折手 zeh seu，Pott 第91頁折本 zeh-°pung，松江折 zəʔ 注「～脚」。限損傷、虧損義。
+折本	zeq pen
+# Edkins 第19頁折手 zeh seu，Pott 第91頁折本 zeh-°pung，松江折 zəʔ 注「～脚」。限損傷、虧損義。
+折本生意	zeq pen san i
+# Edkins 第19頁折手 zeh seu，Pott 第91頁折本 zeh-°pung，松江折 zəʔ 注「～脚」。限損傷、虧損義。
+折腳	zeq ciaq
+# 第365頁裏明列 liq、li，兩讀均收。《上海話大詞典》第48頁亦見舒聲讀法。
+雪裏蕻	siq liq hon
+# 《上海話大詞典》第296頁急下乌同指差一點，下讀 ɕiᴀ。松江、奉賢亦見此文讀。
+急下烏	ciq shia u
+# 第365頁牆明列 yan、zian，僅按本詞收兩讀。
+棘子牆	ciq tsy yan
+# 第6、367頁同記不送氣。川沙、惠南「汀」均將「水～」與送氣讀法分列。
+熱水汀	gniq sy tin
+# 《集字》期兼列 ji、kyi，支持清音 ci。郊區多濁音，僅按一周歲義收。
+一期歲	iq ci soe
+# 第325頁畫押、第370頁一點一畫、第372頁一畫均用 vaq，筆畫、畫押義相互印證。郊區一般畫字舒聲另存。
+一點一畫	iq tie iq vaq
+# 第325頁畫押、第370頁一點一畫、第372頁一畫均用 vaq，筆畫、畫押義相互印證。郊區一般畫字舒聲另存。
+一畫	iq vaq
+# 第386頁作下圈，鬧彆扭義明注 tsoq，與作天作地、作骨頭相連。第281頁尋死作活及第386頁作死作活同讀。周浦作有兩韻。
+作天作地	tsoq thie tsoq di
+# 第386頁作下圈，鬧彆扭義明注 tsoq，與作天作地、作骨頭相連。第281頁尋死作活及第386頁作死作活同讀。周浦作有兩韻。
+作骨頭	tsoq kueq deu
+# 川沙圈 dʑyø213 明注「豬～」，與「～子」送氣音分列。周浦亦見兩讀。
+豬圈	tsy jioe
+# 第29頁語氣詞呢與呢啥均明注或讀 neq。Edkins 第130頁另有 ní sá。
+呢啥	neq sa
+# 《集字》鬚口語 soo†，松江 su53 注「鬍～」，同書剃鬍鬚等亦用 su。
+鬍鬚	vu su
+# 《集字》分 fung、vung°。Edkins 第23頁「忒過分」用 vun。第100、273頁輩分義亦用 ven。
+過分	ku ven
+# 《集字》涎口語 zan†，川沙 zɛ213 注「～唾，唾沫」，支持口水義。
+圍涎	yu zae
+# 第90頁明注三與四、五合用表約數時老派可讀 sa。松江例「～四个」，川沙例「～五個」。
+三四歲	sa sy soe
+# 第90頁明注三與四、五合用表約數時老派可讀 sa。松江例「～四个」，川沙例「～五個」。
+三五個	sa ng geq
+# 第100頁明注脊讀見母，背脊骨與所引背脊同音。Edkins 第25頁另記 tsih。
+背脊	pe ciq
+# 第166頁好啦同條明列或讀 leq，限此詞。郊區啦啦隊義無涉。
+好啦	hau leq
+# 《集字》上文讀 zang，Edkins 第35頁皇上。第202、277頁同用 zan，另見第360頁 zaon。調號參疑誤092。
+馬上	ma zan
+# 《詞典》第207頁花箕又稱花箕柴。《上海話大詞典》第47、20頁可證詞幹 ho dʑi。
+花箕柴	ho ji za
+# 第66頁拉關係明列 yi、shi。川沙「係」ɕi35 專注「關～」，與第97、212頁合。
+嘸啥關係	m sa kuae shi
+# 三條蠅均清聲母。松江、惠南 iŋ53，莘庄、奉賢亦見陰平。
+蒼蠅拍子	tshaon in phaq tsy
+# McIntosh 第44頁、Pott 第122頁隔壁 kah-pih。第315、329頁隔兩韻互見，真如隔 kæʔ。限隔壁一詞。
+鄰舍隔壁	lin so kaeq piq
+# 《集字》元 nyoen、yoen。川沙、真如兼有鼻音及非鼻音，按本詞收 yoe。
+銀元	gnin yoe
+# 第323頁整詞明列 phaq fen、paq fen，送氣與不送氣兩讀均收。
+拍粉	paq fen
+# 《集字》掌 °tsang、°tsaung†，松江 tsæ̃、tsɔ̃ 亦分兩韻。參疑誤122。
+腳掌	ciaq tsan
+# 第343頁明注五前老派可讀 so。Edkins 第57頁、McIntosh 第5頁均見十五，松江十 so44 注「～五」。
+十五	so ng
+# 第343頁明注五前老派可讀 so。Edkins 第57頁、McIntosh 第5頁均見十五，松江十 so44 注「～五」。
+三十五	sae so ng
+# 第32、52頁「以」分見 yi、i，第165、346頁明列「可以」「所以」。松江、奉賢兼有 ɦi、i，早期教材 i 未必能分辨兩讀。
+所以	su yi
+# 第386頁作下圈，鬧彆扭義明注 tsoq，與作天作地、作骨頭相連。第281頁尋死作活及第386頁作死作活同讀。周浦作有兩韻。
+作死作活	tsoq si tsoq veq
+# 第 241 頁，變壓器。兩字下圈，原書注英語 transformer，末字或讀 pan，限此詞。
+方棚	faon pan
+# 第 285 頁，據括注補全詞另讀。
+寧波灘簧	gnin pu thae vaon
+# 第 333 頁，據括注補全詞另讀。
+約約乎	ia ia vu
+# 第 54 頁，據括注補全詞另讀。
+烏理蠻理	u li mae li
+# 第 365 頁，據括注補全詞另讀。
+雪裏蕻	siq li hon
+# 第 365 頁，據括注補全詞另讀。
+棘子牆	ciq tsy zian
+# 第 105 頁，據括注補全詞另讀。
+會說會話	ue soeq ue gho
+# 第 205 頁，據括注補全詞另讀。
+差勿多	tsha ueq tu
+# 第46、123頁兩式互見，均列舒入兩讀。《上海話大詞典》第51頁兩式末音亦爲 su。
+蘆粟	lu su
+# 第46、123頁兩式互見，均列舒入兩讀。《上海話大詞典》第51頁兩式末音亦爲 su。
+甜蘆粟	die lu su
+# 第90頁雌蟋蟀，尾或讀 me。《上海話大詞典》第45頁同義 mɛ，分韻依原書。
+三尾子	sae me tsy
+# 第106頁引詞、第205頁詞頭均有 tsha，與「差勿多」同例。
+差一眼	tsha iq ngae
+# 第231頁米象義。《川沙縣志》第912頁、《上海話大詞典》第46頁「蛘子」同讀，字形從原書。
+蟓子	yan tsy
+# 第2頁，姊或讀 tsi。姊妹兩音均見，限本詞括注。
+姊妹兩家頭	tsi me lian ka deu
+# 第2頁，姊或讀 tsi。姊妹兩音均見，限本詞括注。
+姊妹兩個	tsi me lian geq
+# 第22頁，左或讀 tsu。《集字》第22頁兼見兩讀，依本詞括注。
+左叠牙	tsu deq nga
+# 第22頁，左或讀 tsu。《集字》第22頁兼見兩讀，依本詞括注。
+左袋牙	tsu de nga
+# 第22頁，姊或讀 tsy。姊妹兩音均見，限本詞括注。
+姊妹淘裏	tsy me dau li
+# 第30、88頁，爛或讀 na。泥土義，原書明列 na，本字待考。
+爛泥塊	na gni khue
+# 第37頁，月或讀 yoeq。第395頁明言老派兩音都說。
+芙月	vu yoeq
+# 第38頁，蘿或讀 lu。《集字》第70頁兼收 lau、loo，依本詞另讀。
+胡蘿蔔	vu lu boq
+# 第44頁，月或讀 yoeq。第395頁明言老派兩音都說。
+大月生	du yoeq san
+# 第51、374頁，鑊或讀 ghaoq。同書「鐵鑊子、鑊子」兩讀互證。
+鑊蓋	ghaoq ke
+# 第52、368頁，歇或讀 shi。奉賢另收舒聲，依本詞或讀。
+過歇	ku shi
+# 第54頁，個或讀 gheq。真如量詞白讀可比，僅取本詞後字。
+我個	ngu gheq
+# 第58頁，椅或讀 i。《集字》第38頁另有文讀。
+椅子	i tsy
+# 第66頁，係或讀 shi。川沙「關係」亦讀 shi。
+拉關係	la kuae shi
+# 第68頁，月或讀 yoeq。第395頁明言老派兩音都說。
+齋月宮	tsa yoeq kon
+# 第70頁，癡或讀 tsy。不送氣，另見同義異寫「假知假呆」。
+假癡假呆	ka tsy ka nge
+# 第78、122頁，月或讀 yoeq。第395頁明言老派兩音都說。
+天狗喫月亮	thie keu chieq yoeq lian
+# 第78頁，月或讀 yoeq。第395頁明言老派兩音都說。
+霞月	ia yoeq
+# 第82、217頁，竪或讀 zy。同書第82、217頁互證。
+橫竪	van zy
+# 第84頁，鑊或讀 ghaoq。同書「鐵鑊子、鑊子」兩讀互證。
+飯鑊子	vae ghaoq tsy
+# 第84頁，還或讀 ghae。同書括注，川沙「還有」可比。
+還好	ghae hau
+# 第88頁，爛或讀 na。泥土義，原書明列 na，本字待考。
+爛泥	na gni
+# 第88頁，爛或讀 na。泥土義，原書明列 na，本字待考。
+爛糊泥	na vu gni
+# 第89、374頁，鑊或讀 ghaoq。同書「鐵鑊子、鑊子」兩讀互證。
+鑊鏟	ghaoq tshae
+# 第94頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+眼泡鼻腫	ngae phau beq tson
+# 第105頁，仔或讀 tsy。從本詞括注，不推及其他用法。
+爲仔	ve tsy
+# 第105頁，仔或讀 tsy。從本詞括注，不推及其他用法。
+對牢仔	te lau tsy
+# 第116、182頁，浮或讀 vu。惠南兼收舒聲兩韻。
+浮腫	vu tson
+# 第117頁，個或讀 gheq。真如量詞白讀可比，僅取本詞後字。
+哀個	e gheq
+# 第124頁，仔或讀 tsy。從本詞括注，不推及其他用法。
+連仔	lie tsy
+# 第124頁，仔或讀 tsy。從本詞括注，不推及其他用法。
+連牢仔	lie lau tsy
+# 第127、329頁，月或讀 yoeq。第395頁明言老派兩音都說。
+前個月	zie geq yoeq
+# 第127、329頁，月或讀 yoeq。第395頁明言老派兩音都說。
+着前個月	zaq zie geq yoeq
+# 第129頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+牽牛鼻頭	chie gnieu beq deu
+# 第129頁，月或讀 yoeq。第395頁明言老派兩音都說。
+年紀月生	gnie ci yoeq san
+# 第130、269頁，仔或讀 tsy。從本詞括注，不推及其他用法。
+沿仔	ye tsy
+# 第130、269頁，仔或讀 tsy。從本詞括注，不推及其他用法。
+順仔	zen tsy
+# 第138頁，爛或讀 na。泥土義，原書明列 na，本字待考。
+乾爛泥	koe na gni
+# 第143、263頁，月或讀 yoeq。第395頁明言老派兩音都說。
+正月半	tsen yoeq pe
+# 第157頁，蘿或讀 lu。《集字》第70頁兼收 lau、loo，依本詞另讀。
+蘿蔔	lu boq
+# 第157、354頁，人或讀 gnin。《集字》第2頁有白讀。
+勿求人	ueq jieu gnin
+# 第158頁，仔或讀 tsy。從本詞括注，不推及其他用法。
+照仔	tsau tsy
+# 第164頁，左或讀 tsi。《集字》第22頁兼見兩讀，依本詞括注。
+靠左手	khau tsi seu
+# 第166頁，弄或讀 non。松江同字兼列兩音。
+好弄	hau non
+# 第173頁，姊或讀 tsy。姊妹兩音均見，限本詞括注。
+小姊妹淘裏	siau tsy me dau li
+# 第176頁，月或讀 yoeq。第395頁明言老派兩音都說。
+小月生	siau yoeq san
+# 第178頁，巧或讀 khau。真如「巧果」白讀可證。
+巧果	khau ku
+# 第178頁，月或讀 yoeq。第395頁明言老派兩音都說。
+巧月	chiau yoeq
+# 第182頁，浮或讀 vu。惠南兼收舒聲兩韻。
+浮萍	vu bin
+# 第187頁，月或讀 yoeq。第395頁明言老派兩音都說。
+走月亮	tseu yoeq lian
+# 第187頁，皺或讀 tsieu。《集字》第52頁口語讀音可證。
+皺邊	tsieu pie
+# 第194、326頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+酒糟鼻頭	tsieu tsau beq deu
+# 第194、326頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+赤鼻頭	tshaq beq deu
+# 第197頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+牛鼻銷	gnieu beq siau
+# 第203頁，荔或讀 li。惠南兼見舒入兩讀。
+麻荔子	mo li tsy
+# 第205、395頁，月或讀 yoeq。第395頁明言老派兩音都說。
+月裏向	yoeq li shian
+# 第206頁，大或讀 du。松江、青浦有白讀。
+跨大步	kho du bu
+# 第209、393頁，說或讀 seq。《集字》第74頁文白兩讀。
+說勿定	seq ueq din
+# 第225頁，剩或讀 zen。松江、真如有文白兩讀。
+剩貨	zen fu
+# 第225頁，橙或讀 zen。松江有文讀。
+橙黃	zen vaon
+# 第230頁，鼻或讀 biq。老派單字兼收 biq、beq，按本詞括注。
+象鼻頭	zian biq deu
+# 第233頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+香鼻頭	shian beq deu
+# 第234頁，洋或讀 ghan。《上海話大詞典》第29頁「洋鈿」亦列兩讀。
+洋鈿	ghan die
+# 第239頁，防或讀 vaon。本詞印 βɑ̃，與單字標新派的 vɑ̃ 有別。
+防風鏡	vaon fon cin
+# 第241、342頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+放鼻紅	faon beq ghon
+# 第241、342頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+出鼻血	tsheq beq shioeq
+# 第243頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+黃濃鼻涕	vaon non beq thi
+# 第244頁，仔或讀 zy。從本詞括注，不推及其他用法。
+當仔	taon zy
+# 第265頁，辣或讀 la。進行或處所義，末字依括注讀舒聲。
+正辣	tsen la
+# 第265頁，辣或讀 la。進行或處所義，末字依括注讀舒聲。
+正辣辣	tsen laeq la
+# 第265頁，月或讀 yoeq。第395頁明言老派兩音都說。
+春二三月	tshen gni sae yoeq
+# 第273頁，明或讀 men。松江、惠南「明朝」有此讀。
+明朝子	men tsau tsy
+# 第273頁，明或讀 men。松江、惠南「明朝」有此讀。
+明朝會	men tsau ve
+# 第283頁，鯽或讀 tsin。同書「眼睛」的「睛」同音，《上海話大詞典》第43頁作「金睛魚」。
+金鯽魚	cin tsin ng
+# 第287頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+鷹爪鼻	in tsau beq
+# 第290、324頁，耳或讀 er。《集字》第63頁文白兩讀。
+雲耳	yun er
+# 第293、308、337、338頁，仔或讀 tsy。從本詞括注，不推及其他用法。
+脫仔	theq tsy
+# 第296、305頁，月或讀 yoeq。第395頁明言老派兩音都說。
+八月半	paeq yoeq pe
+# 第299頁，寓或讀 yu。原書明列或讀，周浦有同韻讀法。
+公寓	kon yu
+# 第302頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+𪖵鼻頭	on beq deu
+# 第308、338頁，仔或讀 tsy。從本詞括注，不推及其他用法。
+搭仔	taeq tsy
+# 第311頁，辣或讀 la。進行或處所義，末字依括注讀舒聲。
+辣辣	laeq la
+# 第311頁，海或讀 ke。記音用字，據第112、311頁。
+辣辣海	laeq laeq ke
+# 第324頁，耳或讀 er。《集字》第63頁文白兩讀。
+白雲耳	baq yun er
+# 第335頁，別或讀 biq。同書明列兩讀，依本詞括注。
+別轉頭	biq tse deu
+# 第337、340頁，叠或讀 diq。松江、周浦有相應讀法。
+摺叠桌	tseq diq tsaoq
+# 第337、338頁，仔或讀 tsy。從本詞括注，不推及其他用法。
+得仔	teq tsy
+# 第344頁，月或讀 yoeq。第395頁明言老派兩音都說。
+十月朝	zeq yoeq tsau
+# 第345頁，叠或讀 deq。松江、周浦有相應讀法。
+實叠牆	zeq deq zian
+# 第347頁，個或讀 gheq。真如量詞白讀可比，僅取本詞後字。
+搿個	geq gheq
+# 第347頁，月或讀 yoeq。第395頁明言老派兩音都說。
+搿個月	geq geq yoeq
+# 第357頁，別或讀 beq。同書明列兩讀，依本詞括注。
+別搭裏	beq taeq li
+# 第357頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+鼻涕水	beq thi sy
+# 第357頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+鼻屙	beq u
+# 第357頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+鼻屙乾	beq u koe
+# 第357頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+鼻泡	beq phau
+# 第358頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+鼻頭洞	beq deu don
+# 第358頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+鼻頭勿靈	beq deu ueq lin
+# 第358頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+鼻蕈	beq zin
+# 第358頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+鼻冲	beq tshon
+# 第358頁，鼻或讀 beq。老派單字兼收 biq、beq，按本詞括注。
+鼻結	beq ciq
+# 第360頁，鑊或讀 vaoq。同書「鐵鑊子、鑊子」兩讀互證。
+鐵鑊子	thiq vaoq tsy
+# 第360頁，迭或讀 deq。近指用字，單列及三詞均有兩讀。
+迭橫頭	deq van deu
+# 第360頁，迭或讀 deq。近指用字，單列及三詞均有兩讀。
+迭搭場化	deq taeq zan hau
+# 第360頁，迭或讀 deq。近指用字，單列及三詞均有兩讀。
+迭搭戶蕩	deq taeq vu daon
+# 第364頁，月或讀 gnioeq。第395頁明言老派兩音都說。
+七月七	tshiq gnioeq tshiq
+# 第367、395頁，月或讀 yoeq。第395頁明言老派兩音都說。
+月枷	yoeq ka
+# 第370頁，洋或讀 ghan。《上海話大詞典》第29頁「洋鈿」亦列兩讀。
+一塊洋鈿	iq khue ghan die
+# 第373頁，洋或讀 ghan。《上海話大詞典》第29頁「洋鈿」亦列兩讀。
+一角洋鈿	iq kaoq ghan die
+# 第374頁，鑊或讀 ghaoq。同書「鐵鑊子、鑊子」兩讀互證。
+鑊子	ghaoq tsy
+# 第374頁，鑊或讀 ghaoq。同書「鐵鑊子、鑊子」兩讀互證。
+鑊肚臍	ghaoq du zi
+# 第374頁，鑊或讀 ghaoq。同書「鐵鑊子、鑊子」兩讀互證。
+鑊煤	ghaoq me
+# 第374頁，鑊或讀 ghaoq。同書「鐵鑊子、鑊子」兩讀互證。
+鑊竈	ghaoq tsau
+# 第374頁，鑊或讀 ghaoq。同書「鐵鑊子、鑊子」兩讀互證。
+鑊竈水	ghaoq tsau sy
+# 第392頁，脫或讀 theq。《集字》第65頁兩讀，依本詞括注。
+脫衣裳	theq i zaon
+# 第395頁，月或讀 yoeq。第395頁明言老派兩音都說。
+月亮帶枷	yoeq lian ta ka
+# 第395頁，月或讀 yoeq。第395頁明言老派兩音都說。
+月牙牙	yoeq nga nga
+# 第395頁，月或讀 yoeq。第395頁明言老派兩音都說。
+月半頭	yoeq pe deu
+# 第395頁，月或讀 yoeq。第395頁明言老派兩音都說。
+月亮底下	yoeq lian ti ghau
+# 第395頁，月或讀 yoeq。第395頁明言老派兩音都說。
+月亮頭裏	yoeq lian deu li
+# 第395頁，月或讀 yoeq。第395頁明言老派兩音都說。
+月亮地裏	yoeq lian di li
+# 第396頁，月或讀 gnioeq。第395頁明言老派兩音都說。
+月大	gnioeq du
+# 第396頁，月或讀 gnioeq。第395頁明言老派兩音都說。
+月小	gnioeq siau
+# 第78、122頁，月或讀 yoeq。兩處月均有或讀，按同字同讀補全。
+野月喫家月	ya yoeq chieq ka yoeq
+# 第395頁，月或讀 yoeq。兩處月均有或讀，按同字同讀補全。
+月頭月底	yoeq deu yoeq ti
+
+# 原方案自動生成的兼容碼，僅保留原有輸入方式，非《詞典》詞注。
+一塌糊塗	iq thaeq vu du
+一畫	iq gho
+三五個	sae ng geq
+三五個	sae ng ku
+三五個	sae u geq
+三五個	sae u ku
+三十五	sae seq ng
+三十五	sae seq u
+三十五	sae zeq ng
+三十五	sae zeq u
+三四歲	sae sy soe
+乖乖	kua kua
+公寓	kon gniu
+十五	seq ng
+十五	seq u
+十五	zeq ng
+十五	zeq u
+千叮萬囑	tshie tin vae tsoq
+千思萬想	tshie sy vae sian
+卸任	sia gnin
+卸任	sia zen
+叫化子	ciau ho tsy
+可以	khu i
+奶奶	n n
+奶奶	n na
+奶奶	na n
+奶奶	na na
+好啦	hau la
+好弄	hau lon
+如果	zyu ku
+對蝦	te hoe
+尾巴	mi bo
+尾巴	mi pa
+尾巴	mi po
+尾巴	vi bo
+尾巴	vi pa
+尾巴	vi po
+左手	tsu seu
+左面	tsu mie
+巧果	chiau ku
+幾化	ci ho
+引線	yin sie
+懷孕	vae yin
+懷孕	vae yun
+懷錶	vae piau
+所以	su i
+折本	tseq pen
+拉關係	la kuae yi
+拉關係	laeq kuae yi
+拉關係	laq kuae yi
+拿摩溫	nau mu uen
+明蝦	men hoe
+明蝦	min hoe
+有限	yeu ghae
+梧桐樹	vu don zyu
+椅子	iu tsy
+橙黃	zan faon
+橙黃	zan vaon
+水汀	soe thin
+水汀	sy thin
+法國梧桐	faeq koq vu don
+浮腫	veu tson
+浮萍	veu bin
+海外奇談	he nga ji dae
+爛泥	lae gni
+畫押	gho aeq
+畫眉	gho mi
+絞腸痧	ciau zan so
+絞腸痧	kau zan so
+背脊	be tsiq
+背脊	pe tsiq
+背脊骨	be tsiq kueq
+背脊骨	pe tsiq kueq
+腳掌	ciaq tsaon
+蒲包	bu pau
+蒼蠅拍	tshaon yin phaq
+蒼蠅拍子	tshaon yin phaq tsy
+蘆粟	lu soq
+蝦乾	hoe jie
+蝦乾	hoe koe
+蝦仁	hoe gnin
+蝦仁	hoe zen
+蝦子	hoe tsy
+蝦皮	hoe bi
+蝦米	hoe mi
+蝦米	hoe miq
+豬圈	tsy chioe
+輩分	pe fen
+辣辣	laeq laeq
+過分	ku fen
+還好	vae hau
+銀元	gnin gnioe
+馬上	ma zaon
+馬上	mo zaon
+鬍鬚	vu siu
+黃鑽	faon tsoe
+黃鑽	vaon tsoe
+龍蝦	lon hoe
+
+# 括號詞依原注展開，短式已見附表。只增整詞，不增單字。
+水潭潭	sy de de
+# 第6頁凼 daon，原庫缺字，短式水凼同音。
+水凼凼	sy daon daon
+# 第8頁布未標變調，不影響無調碼。
+士林藍布	zy lin lae pu
+主東家	tsyu ton ka
+樹丫枝	zyu au tsy
+被面子	bi mie tsy
+汽油船	chi yeu ze
+其實骨子	ji zeq kueq tsy
+儀牆門	gni zian men
+# 第34頁孵讀 bu，原庫缺字，與同頁孵雞獸頭相合。
+孵雞筍	bu ci sen
+無常鬼	vu zan ciu
+大清老早	du tshin lau tsau
+圖畫釘	du gho tin
+路浪向	lu laon shian
+# 第46頁蕟 fi，原庫缺字，短式蘆蕟同音。
+蘆蕟席	lu fi ziq
+# 第50頁兩個鬚均讀 su，與短式鬚頭同。《集字》第90頁口語 soo。
+鬚鬚頭	su su deu
+褲子腳管	khu tsy ciaq kue
+# 第55、232頁苣均讀 ciu，原庫未收此字音。疑誤014涉及筍本調，不影響無調碼。
+萵苣筍	u ciu sen
+# 第58頁涎讀 zae，第167頁下巴涎亦同，不套用涎水的 ye。
+圍涎頭	yu zae deu
+圍身頭	yu sen deu
+汏衣裳擦板	da i zaon tshaeq pae
+奶奶頭	na na deu
+奶花香	na ho shian
+牙牀骨	nga zaon kueq
+夜快頭	ya khua deu
+夜到頭	ya tau deu
+夜裏頭	ya li deu
+扳俏價	pae tshiau ka
+頑皮小囡	mae bi siau noe
+痰盂罐	dae yu kue
+眼淚水	ngae li sy
+半日天	pe gniq thie
+伴姑娘	be ku gnian
+盤纏銅鈿	be ze don die
+# 第101頁瑰 kue，原庫缺字，與玫瑰紫、玫瑰醋同音。
+玫瑰花	me kue ho
+煤爐灰	me lu fe
+回形別針	ve yin biq tsen
+# 第107頁「臺（子）浪（向）」兩處分別括注，此式省向。
+臺子浪	de tsy laon
+# 第107頁「臺（子）浪（向）」兩處分別括注，此式省子。
+臺浪向	de laon shian
+# 第107頁「臺（子）浪（向）」保留兩處括注。
+臺子浪向	de tsy laon shian
+財神菩薩	ze zen bu saeq
+裁縫師父	ze von sy vu
+呆板殺數	nge pae saeq su
+哀面眼	e mie ngae
+哀面點	e mie tie
+哀能樣子	e nen yan tsy
+邊邊浪	pie pie laon
+前年子	zie gnie tsy
+前天子	zie thie tsy
+年中心	gnie tson sin
+鹽湯水	ye thaon sy
+煙袋袋	ie de de
+團臍蟹	doe zi ha
+原脫原樣	gnioe theq gnioe yan
+圓臺子	yoe de tsy
+討大娘子	thau du gnian tsy
+道士先生	dau zy sie san
+# 第159頁蟣 ci，原庫缺字，短式竈蟣同音。
+竈壁蟣	tsau piq ci
+吵相罵	tshau sian mo
+懊門肉痛	au men gnioq thon
+表阿哥	piau aeq ku
+挑手邊旁	thiau seu pie baon
+搖搖椅	yau yau iu
+豆腐漿	deu vu tsian
+頭一名	deu iq min
+樓下頭	leu ghau deu
+手底心	seu ti sin
+齁馱病	heu du bin
+牛貫繩	gnieu kue zen
+麻叉袋	mo tsho de
+車子浪	tsho tsy laon
+車子浪向	tsho tsy laon shian
+沙泥地	so gni di
+話把頭	gho po deu
+嘸趣相	m tshiu sian
+打相打	tan sian tan
+兩樣生	lian yan san
+槍籬笆	tshian li po
+牆角落頭	zian kaoq laoq deu
+香肥皂	shian bi zau
+洋油燈	yan yeu ten
+旁邊頭	baon pie deu
+房子裏向	vaon tsy li shian
+堂阿弟	daon aeq di
+窗臺盤	tshaon de be
+上代頭	zaon de deu
+牀沿沿	zaon ye ye
+光郎頭	kuaon laon deu
+本則來	pen tseq le
+門口外頭	men kheu nga deu
+門口頭	men kheu deu
+門神菩薩	men zen bu saeq
+蚊煙香	men ie shian
+魂靈頭	ven lin deu
+墳墩頭	ven ten deu
+城河浜	zen vu pan
+# 第268頁隍 vaon，原庫缺字，同頁城隍廟亦同。
+城隍菩薩	zen vaon bu saeq
+平時辰光	bin zy zen kuaon
+明年子	min gnie tsy
+# 第273頁按首字主讀 min 展開，明另讀 men，另讀不在本批展開。
+明朝子	min tsau tsy
+頂頭風	tin deu fon
+零用銅鈿	lin yon don die
+新娘娘	sin gnian gnian
+金絲瓜	cin sy ko
+因此緣故	in tshy yoe ku
+陰勢天	in sy thie
+睏夢頭裏	khuen maon deu li
+風雪帽	fon siq mau
+洞洞眼	don don ngae
+阿屈死	aeq chioeq si
+# 第318、329頁着讀 zaq，原庫著同音，保留原字形。
+着末腳	zaq meq ciaq
+嚇殺人	haq saeq gnin
+削刀磨剪刀個	siaq tau mu tsie tau geq
+腳底心	ciaq ti sin
+實個能	zeq geq nen
+勿僅僅	ueq jin jin
+勿光光	ueq kuaon kuaon
+勿單單	ueq tae tae
+別搭地方	biq taeq di faon
+結蛛羅網	ciq tsyu lu maon
+斫柴刀	tsaoq za tau
+捉白蝨	tsaoq baq seq
+木太太	moq tha tha
+木頭尺	moq deu tshaq
+# END NOTES — 《上海方言詞典》注釋復核

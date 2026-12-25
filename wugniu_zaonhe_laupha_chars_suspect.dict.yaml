@@ -1,0 +1,13 @@
+# Rime dictionary
+# encoding: utf-8
+# 《上海方言詞典》單字補表，疑誤及指定備查項。各條註明照錄或校訂，編號見疑誤筆記。
+---
+name: wugniu_zaonhe_laupha_chars_suspect
+version: "1"
+sort: by_weight
+...
+
+# 「勿」列入疑誤備查。疑點是 veq 能否用作老派否定詞。
+# 引論第 8 頁⑲及第 352 頁均取陰入 ueq。單字庫另收文讀 veq，不改。
+# 主詞庫已有此碼，停用本表仍可輸入。
+勿	ueq

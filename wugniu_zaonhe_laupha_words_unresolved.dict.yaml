@@ -1,0 +1,418 @@
+# Rime dictionary
+# encoding: utf-8
+# 《上海方言詞典》尚難判定。首行依原注，緊接的註釋行爲擬改碼，不載入。
+---
+name: wugniu_zaonhe_laupha_words_unresolved
+version: "11"
+sort: by_weight
+...
+
+# 001 第 1、22 頁。面印 mi，第 46 頁「路個西面」作 mie，待考是否異讀。
+知花野面	tsy ho ya mi
+# 知花野面	tsy ho ya mie
+西面	si mi
+# 西面	si mie
+
+# 022 第 73、394 頁。菊兩韻或屬不同層次，擬改碼取同書另一韻，只改「菊」。
+蟹爪菊	ha tsau cioq
+# 蟹爪菊	ha tsau cioeq
+菊花	cioeq ho
+# 菊花	cioq ho
+菊月	cioeq gnioeq
+# 菊月	cioq gnioeq
+
+# 第 24 頁相 13，另見 53、35，無同詞旁證。只涉及本調，無調碼相同。
+細磨細相	si mu si sian
+# 044 第 136 頁脬 13。尿脬 35 與本詞不同義，《集字》第 65 頁 p‘au。調類待考。
+卵脬	loe phau
+# 099 第 297 頁邪 ziã 35。第 75 頁邪氣作 ziɑ 13，尚缺同義同詞旁證。
+中邪	tson zian
+# 中邪	tson zia
+# 101 第 305 頁姆 ɦm̩ 53。同頁八姆兩家頭爲 13，川沙伯姆淘裡爲 m̩ 53，無調碼同。
+八姆淘裏	paeq m dau li
+# 111 第 317 頁上 zã 35。一般讀 zɑ̃ 13，詈語是否另有讀法待核。
+瞎亂上	haeq loe zan
+# 瞎亂上	haeq loe zaon
+瞎上	haeq zan
+# 瞎上	haeq zaon
+
+# 第 388 頁。「昨日」整詞有兩路入聲。Edkins 第 95、148 頁 zoh nyih，第 152、194 頁 zóh nyih。
+# 真如「昨日」首字讀 zaoq（文字材料，原件未核）。
+# 擬碼 zaoq gniq 另有早期文獻依據。Pott 第 88、101、147 頁及 McIntosh 第 34、97、101 頁均作 Zauh-nyih（大小寫略）。
+# Pott 第 32 頁另有舒聲 zau-nyih。上海老派、真如單字均爲 zaoq8。
+# 嘉定昨兼收 zoq8、zaoq8（老派），不足以判斷真如受嘉定影響。此處只處理入聲。
+昨日	zoq gniq
+# 昨日	zaoq gniq
+# 以下三詞的擬碼由「昨日」類推，以上文獻例證只及「昨日」。
+昨日子	zoq gniq tsy
+# 昨日子	zaoq gniq tsy
+昨天	zoq thie
+# 昨天	zaoq thie
+昨天子	zoq thie tsy
+# 昨天子	zaoq thie tsy
+
+# 第 250、289、383 頁均印 foq。《集字》第 25 頁復 vok，現庫 voq。缺同詞同義的早期整詞對照。
+復得起	foq teq chi
+# 復得起	voq teq chi
+復習	foq ziq
+# 復習	voq ziq
+上復	zaon foq
+# 上復	zaon voq
+
+# 第 388 頁四詞均另印舒聲 zo。Pott 第 32 頁昨日 zau-nyih，《集字》第 35 頁昨 zau，韻腹對應待考。
+昨日	zo gniq
+# 昨日	zau gniq
+昨日子	zo gniq tsy
+# 昨日子	zau gniq tsy
+昨天	zo thie
+# 昨天	zau thie
+昨天子	zo thie tsy
+# 昨天子	zau thie tsy
+
+# 第 113、200、282 頁玩爲陽舒，現庫陰上。《集字》第 49 頁 ’wan° 屬陰去。
+開玩笑	khe vae siau
+# 開玩笑	khe uae siau
+游山玩水	yeu sae vae sy
+# 游山玩水	yeu sae uae sy
+
+# 第 373、386 頁築下圈，指擁擠或堆聚。《集字》第 58 頁 tsauh 未標此義，暫不套用。
+一築堆	iq tsoq te
+築堆	tsoq te
+
+# 第 50、354 頁均印 su。《集字》第 26 頁文讀 su° 與書 su 同韻，蘇作 soo，不能按字面等同吳拼 su。
+恕送	su son
+# 恕送	syu son
+
+# 第 137 頁滂下圈。《集字》第 44 頁口語 p‘ang、文讀 baung，分別可比聲母和韻母，均未直接證實 phaon。
+酸滂氣	soe phaon chi
+# 酸滂氣	soe phan chi
+酸滂臭	soe phaon tsheu
+# 酸滂臭	soe phan tsheu
+
+# 第 256 頁湯汁盛滿義。Edkins 第 72 頁亮晃晃有 kwong，義別。《集字》第 35 頁 °hwaung。
+晃湯晃水	kuaon thaon kuaon sy
+
+# 第 28、345 頁均印 ci。《集字》第 85 頁 tsi°，現庫 tsi，尖團有別。
+實際浪	zeq ci laon
+# 實際浪	zeq tsi laon
+
+# 第 129 頁印 zʮ。《集字》第 36 頁 °ts‘u、°su 均未見濁聲母，缺同詞旁證。
+研焦杵	gnie tsiau zyu
+# 研焦杵	gnie tsiau tshy
+
+# 第 152 頁膜印舒聲 mo。《集字》第 65 頁 mok 及現庫 moq 均爲入聲，詞中舒入待考。
+腦膜炎	nau mo yae
+# 腦膜炎	nau moq yae
+
+# 第 157 頁指蘿蔔纓。學堂老派 ciq 例爲豆莢，《集字》第 67 頁 kyih，未見同義詞讀。
+蘿蔔莢	lau boq kaeq
+
+# 第 241 頁焰印 ɦiɛ。《集字》第 46 頁 yan°，同書炎、艷均作 yan 韻，今庫分 yae、ye。
+放焰口	faon yae kheu
+# 放焰口	faon ye kheu
+
+# 第 307 頁印 pã。《集字》第 39 頁 °paung，現庫 paon。
+發榜	faeq pan
+# 發榜	faeq paon
+
+# 第 320 頁印 mã。學堂老派同詞同義作 maon，分韻待考。
+捏罔	gniaeq man
+# 捏罔	gniaeq maon
+
+# 第 369 頁指一連串。學堂老派 yi 所舉「联系、关系」與系列用法有別，舊碼僅供對照。
+一系列	iq shi liq
+# 一系列	iq yi liq
+
+# 第 163 頁施農家肥義，壅印 ɦyoŋ。《集字》第 16 頁 iong°，現庫 ion。
+窖壅	kau yon
+# 窖壅	kau ion
+
+# 第 335 頁孛萄 beq dau，另記現在也叫葡萄 bu dau。《集字》第 68 頁口語 beh、文讀 boo。McIntosh 第 29 頁葡萄作 beh-dau。
+葡萄	bu dau
+# 葡萄	beq dau
+
+# 第 148 頁「牡丹」或讀。mu 未限派別，老派使用範圍待考。
+牡丹	mu tae
+# 同頁稱 meu 爲「新派說法」，此派別判斷存疑。Edkins（1868）第 74 頁「牝牡」已記牡 meu‘，
+# 松江、川沙、惠南也有 meu 單字音。第 67 頁「牡丹花」則作 mau，尚不足證老派花名讀 meu。
+牡丹	meu tae
+
+# BEGIN NOTES — 《上海方言詞典》注釋復核
+# 依原書逐詞區分派別和地域。僅聲調有疑時，無調碼照錄。
+# 第14頁。早期教材多用尖音，《上海話大詞典》第304頁尖團已合，難定此處是否混讀。
+而且	er chi
+# 而且	er tshi
+# 疑誤 180。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+提磅	di paon
+# 第 21 頁。注中市區已不說指「裏勢」，整詞使用範圍待考。
+裏勢紅	li sy ghon
+# 疑誤 034。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+雞毛撣帚	ci mau toe tseu
+# 第30頁。注下圈。第30頁疑惑疑注用 tsyu，義有別，不能據此改難以承受義。
+疑注	gni tsy
+# 第 37 頁。原書註市區已不用，舊時使用範圍待考。
+戶蕩	vu daon
+# 疑誤 034。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+蘆花掃帚	lu ho sau tseu
+# 第52頁。念下圈。《上海話大詞典》第323頁過癮義讀 ȵi，不能據此定老派韻母。
+過念頭	ku gnie deu
+# 疑誤 013。正文作拾，索引作抬，音同第 107 頁抬 de。保留正文用字。
+烏龜拾轎	u ciu de jiau
+# 疑誤 171。責備義原印 shioe。拘票讀 ciu，義別。
+排拘	ba shioe
+# 第 61 頁。原注來自蘇北話，麻讀 ma，借音在老派的使用範圍待考。
+麻油饊子	ma yeu sae tsy
+# 疑誤 132。原書互見處連調有別，無調碼照錄。
+太陽頭裏	tha yan deu li
+# 疑誤 018。啥事體的省略式。事體、做事體均送氣，省略後是否另讀待考。
+啥體	sa ti
+# 啥體	sa thi
+# 疑誤 020。柴間印 ke，倉間及裏間印 kae。
+柴間	za ke
+# 柴間	za kae
+# 疑誤 021。同書揩面水、揩面毛巾均送氣，本條未印送氣號。
+揩面	ka mie
+# 揩面	kha mie
+# 疑誤 023。第 120 頁點讀 tie，與何裏點用法不同。
+何裏點	gha li ti
+# 何裏點	gha li tie
+# 第77頁。詞頭讀 shia，原注老派一般讀 sia，未明限新派。《集字》及八點多見 sia，周浦 ɕiɑ 符合當地新派尖團合流，不能旁證市區老派。保留原有 sia 兩碼。
+卸任	shia zen
+# 疑誤 024。兩個篤均印 taoq，另見後綴篤篤讀 toq。
+慢篤篤	mae taoq taoq
+# 慢篤篤	mae toq toq
+# 第89頁。懦弱怕事義，同條又稱屏頭東西。屏風的字音不足以校改。
+屏頭	tshae deu
+# 第97頁。疑誤027。第26頁起來等用 le，松江、惠南有 lɛ，待考異讀。
+關起來	kuae chi lae
+# 關起來	kuae chi le
+# 疑誤 076。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+鰻鯗	me sian
+# 疑誤 029。煞印 saq，與稀奇勿煞、關煞用法不同，暫存分韻。
+來煞勿其	le saq ueq ji
+# 來煞勿其	le saeq ueq ji
+# 疑誤 031。原書互見處連調有別，無調碼照錄。
+面前頭	mie zie deu
+# 疑誤 034。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+天津掃帚	thie tsin sau tseu
+# 疑誤 033。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+連襠碼子	lie taon mo tsy
+# 第127頁。疑誤036。第99頁半夜及第90頁三更半夜均用 pe，未排除本詞異讀。
+前半夜	zie pae ya
+# 前半夜	zie pe ya
+# 疑誤 043。皮膚燥癢的皮讀 bi，本詞讀 bie。
+沿皮膚	ye bie fu
+# 沿皮膚	ye bi fu
+# 第134頁。疑誤039。《集字》舒同書，《上海話大詞典》第255頁 sɿ 不足以區分老派兩韻。
+寬舒	khue sy
+# 寬舒	khue syu
+# 疑誤 034。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+撣帚	toe tseu
+# 疑誤 160。同書臂巴讀 po，義別。
+到巴	tau pau
+# 第151頁。作的常用碼為 tsaoq，第386頁鬧彆扭義不能直接推及作樂。
+陶情作樂	dau zin tsoq laoq
+# 陶情作樂	dau zin tsaoq laoq
+# 疑誤 050。與顧客的客分韻，原書未明所由。
+吵客	tshau khaeq
+# 吵客	tshau khaq
+# 第 161 頁。成下圈，松江另作尋。輒的詞讀缺同義對例。
+少成輒見	sau zen tsheq cie
+# 疑誤 034。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+高粱掃帚	kau lian sau tseu
+# 疑誤 052。叫化子亦讀 kau ho，化本調不同。甲下圈，照原音。
+叫化甲頭	kau ho kaeq deu
+# 第168頁。兩字下圈，指髒。槽的溝形義和爛糟糟的破舊義均不能確定此處清濁。
+凹槽	au tsau
+# 第168頁。疑誤056。第168頁只說明懊的同化，未說明喪韻母。第115頁開喪作 saon。
+懊喪	au san
+# 懊喪	au saon
+# 同條首字或讀。
+懊喪	aon san
+# 懊喪	aon saon
+# 疑誤 174。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+跳黃浦	thiau vaon phu
+# 疑誤 057、134。原書互見處連調有別，無調碼照錄。
+焦飯餈	tsiau vae zy
+# 疑誤 059。冤枉與冤枉孽賬均作 uaon，本詞印 vaon 陽舒。
+叫冤枉	ciau ioe vaon
+# 叫冤枉	ciau ioe uaon
+# 疑誤 060。原書互見處連調有別，無調碼照錄。
+繞軋	gniau gaeq
+# 疑誤 064。第 44 頁肚皮作 du bi。本詞食量義末字印 bu。
+縐紗肚皮	tseu so du bu
+# 縐紗肚皮	tseu so du bi
+# 疑誤 129。原書互見處連調有別，無調碼照錄。
+手節掐	seu tsiq khaeq
+# 疑誤 182。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+油盞頭	yeu tsae deu
+# 第 212 頁。原書說市區已不說，松江仍用，舊時使用範圍待考。
+嘸得	m teq
+# 疑誤 178。竪讀 sy，與橫竪本調不同，未把後者的又讀推入本詞。
+橫竪橫	van sy van
+# 第 231 頁。《集字》第 69 頁薇 vi，原詞印 bi，是否詞中異讀待考。
+薔薇花	zian bi ho
+# 薔薇花	zian vi ho
+# 疑誤 077。同書牽筋、髈牽筋均作 chie，病名是否異讀待考。
+羊牽風	yan chi fon
+# 羊牽風	yan chie fon
+# 疑誤 097。原書互見處連調有別，無調碼照錄。
+黃金瓜	vaon cin ko
+# 第 245 頁。原書記今郊區尚保留，市區舊用情況待考。
+倘盲	thaon maon
+# 疑誤 157。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+上枷	zaon ka
+# 第 257 頁。年輕人對老派上海話的稱呼，老派自身是否常用待考。
+本地閑話	pen di ghae gho
+# 第260頁。《集字》案 oen°，郊區多 ø，舊時文書、秘書義是否另讀未定。
+文案	ven e
+# 文案	ven oe
+# 第260頁。原注新詞，青年學生多用，借自英語 class。《上海話大詞典》第351頁克讀 kʰəʔ，借音及老派使用範圍未定。
+混克拉水	ven khaoq la sy
+# 疑誤 059。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+伸冤理枉	sen ioe li uaon
+# 疑誤 091。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+釘碗補鑊子	tin ue pu vaoq tsy
+# 疑誤 142。象棋挺卒兩見 tseq，單字條同義作 tsoeq。
+挺卒	thin tseq
+# 挺卒	thin tsoeq
+# 疑誤 096。原書互見處連調有別，無調碼照錄。
+尋死路	zin si lu
+# 疑誤 159。棚印 veq，與雞棚等義別，缺同義對例。
+臖陽棚	shin yan veq
+# 疑誤 179。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+隱瀉	in sia
+# 疑誤 162。本詞末字印 sen，畜牲、衆牲均印 san。
+瘟牲	uen sen
+# 瘟牲	uen san
+# 疑誤 131。原書互見處連調有別，無調碼照錄。
+風報頭	fon pau deu
+# 疑誤 098。精赤仔、赤卵均印 tshaq，本詞印 tshaeq。
+風赤離離	fon tshaeq li li
+# 風赤離離	fon tshaq li li
+# 疑誤 168。相持不下義印 pin，迸拆的迸作 pan，詞義有別。
+窮迸爆	jion pin pau
+# 第305頁。綽下圈，指八人抬的大轎，寬綽的字音不足以校改。
+八抬八綽	paeq de paeq tshaeq
+# 第309頁。疑誤103。第201頁把脈用 maq，《上海話大詞典》第134頁兩詞同韻，不能區分老派兩韻。
+搭脈	taeq maeq
+# 搭脈	taeq maq
+# 疑誤 034。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+插掃帚	tshaeq sau tseu
+# 疑誤 105。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+夾千家	kaeq tshie ka
+# 疑誤 106。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+夾篙撐	kaeq kau tshan
+# 疑誤 107。傷寒症、發瘢傷寒均讀 saon，本詞讀 san。
+夾陰傷寒	kaeq in san ghoe
+# 夾陰傷寒	kaeq in saon ghoe
+# 疑誤 109。原書互見處連調有別，無調碼照錄。
+軋牙牀	gaeq nga zaon
+# 疑誤 110。第 244 頁擋讀 taon，本詞韻母、本調均異。
+瞎子擋秤	haeq tsy tan tshen
+# 瞎子擋秤	haeq tsy taon tshen
+# 第318頁。疑誤112。《集字》妹 me°，《上海話大詞典》第170頁 mᴇ 不能區分老派兩韻。
+阿妹	aeq mae
+# 阿妹	aeq me
+# 疑誤 114。鴨翅膀義，幫下圈，與另一處下圈幫分韻。
+鴨幫	aeq pan
+# 鴨幫	aeq paon
+# 疑誤 190。白米蝦兩讀連調有別，照本條原注。
+白米蝦	baq mi hoe
+# 疑誤 123。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+孛瞪孛瞪	beq ten beq ten
+# 疑誤 161。正文和索引均作桐，原印送氣陰上，與桐子、筒的 don 有別。
+直桐褲	zeq thon khu
+# 第348頁。同條黑勃隆冬亦用 boq，《集字》勃 beh，未定描寫黑色的語素是否另讀。
+黑勃六禿	heq boq loq thoq
+# 黑勃六禿	heq beq loq thoq
+# 疑誤 131。原書互見處連調有別，無調碼照錄。
+雪報頭	siq pau deu
+# 疑誤 133。同書臺和作臺板均讀 de，鑊臺末字印 dae。
+鑊臺	vaoq dae
+# 鑊臺	vaoq de
+# 疑誤 057、134。原書互見處連調有別，無調碼照錄。
+鑊焦	vaoq tsiau
+# 第 374 頁。原書記郊區說法，市區少用，保留原注待考。
+踱頭	daoq deu
+# 疑誤 140。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+肉漿	gnioq tsian
+# 第395頁。疑誤144。第381頁撲克牌及《上海話大詞典》第116頁月份牌用 b，未排除本詞 β 讀。
+月份牌	gnioeq ven va
+# 月份牌	gnioeq ven ba
+# 同條首字或讀。
+月份牌	yoeq ven va
+# 月份牌	yoeq ven ba
+# 第89頁。同條屏頭亦用 tshae，懦弱怕事義與屏風不同。
+屏頭東西	tshae deu ton si
+# 第 108 頁。男小人印 noe，男囡頭與男小囡均印 ne。寧波話注指男小孩。
+男小人	noe siau gnin
+# 男小人	ne siau gnin
+# 第 116 頁。市區已少用或郊區仍用，老派市區的使用範圍待考。
+海海會	he he ve
+# 第 116 頁。市區已少用或郊區仍用，老派市區的使用範圍待考。
+海海會會	he he ve ve
+# 疑誤 045。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+原經	gnioe cin
+# 第165頁。疑誤053。第143頁軟片用 phie，《上海話大詞典》第94頁 pʰi 不能區分老派兩韻。
+瓦片	ngau phi
+# 瓦片	ngau phie
+# 疑誤 177。同書另有不同本調，未定是否隨詞異讀，無調碼照錄。
+後首來	gheu seu le
+# 疑誤 173。統下圈印 35，長統襪、短統襪均印 55，照本詞原碼。
+長統褲	zan thon khu
+# 第348頁。同條黑勃六禿亦用 boq，《集字》勃 beh，未定描寫黑色的語素是否另讀。
+黑勃隆冬	heq boq lon ton
+# 黑勃隆冬	heq beq lon ton
+# 第34頁首字或讀。八點及《上海話大詞典》第19頁見 bu，未證本詞 vu。
+蒲包	vu pau
+# 第182頁蟠下圈。松江詞庫「偷影孛影」作 beq，可比入聲，韻母仍異。
+偷影蟠影	theu in biq in
+# 第286頁三詞均列無鼻尾或讀。早期教材、郊區及《上海話大詞典》第112頁仍有鼻尾。
+引線	yi sie
+# 第286頁三詞均列無鼻尾或讀。早期教材、郊區及《上海話大詞典》第112頁仍有鼻尾。
+引線屁股	yi sie phi ku
+# 第286頁三詞均列無鼻尾或讀。早期教材、郊區及《上海話大詞典》第112頁仍有鼻尾。
+引線頭	yi sie deu
+# 勃 boq 未定。第348頁兩式均列 tshoq，松江詞庫同類詞及《上海話大詞典》第278頁「黑鐵墨托」作 thoq。
+黑勃六禿	heq boq loq tshoq
+# 第348頁兩式均列 tshoq，松江詞庫同類詞及《上海話大詞典》第278頁「黑鐵墨托」作 thoq。
+黑鐵墨禿	heq thiq meq tshoq
+# 第353頁末字或讀 laʔ，與第66頁「啦」的 lɑʔ 不同。疑誤126，依本條。
+勿啦	ueq laeq
+# 第1頁，圈或讀 cioe。不送氣清音，本調與來源待考。
+豬圈	tsy cioe
+# 第105、273頁，蝦或讀 ho。多詞均有 ho，老派使用範圍未明。
+對蝦	te ho
+# 第105、273頁，蝦或讀 ho。多詞均有 ho，老派使用範圍未明。
+明蝦	min ho
+# 第114、140頁，蝦或讀 ho。多詞均有 ho，老派使用範圍未明。
+蝦米	ho mi
+# 第140頁，蝦或讀 ho。多詞均有 ho，老派使用範圍未明。
+蝦子	ho tsy
+# 第140頁，蝦或讀 ho。多詞均有 ho，老派使用範圍未明。
+蝦皮	ho bi
+# 第140頁，蝦或讀 ho。多詞均有 ho，老派使用範圍未明。
+蝦乾	ho koe
+# 第140頁，蝦或讀 ho。多詞均有 ho，老派使用範圍未明。
+蝦仁	ho gnin
+# 第187頁，縐或讀 tsieu。疑誤064，皮讀 bu 待考。
+縐紗肚皮	tsieu so du bu
+# 縐紗肚皮	tsieu so du bi
+# 第275頁，鑊或讀 ghaoq。疑誤091，本調待考，沿用原詞分類。
+釘碗補鑊子	tin ue pu ghaoq tsy
+# 第295頁，蝦或讀 ho。多詞均有 ho，老派使用範圍未明。
+龍蝦	lon ho
+# 第323頁，蝦或讀 ho。疑誤190，兩讀連調不同，老派 ho 的使用範圍未明。
+白米蝦	baq mi ho
+# 第325頁，蝦或讀 ho。多詞均有 ho，老派使用範圍未明。
+白殼蝦	baq khaoq ho
+# 第372頁，塌或讀 tha。本條明列舒聲，《上海話大詞典》第295頁僅見入聲。
+一塌糊塗	iq tha vu du
+# 第374頁，鑊或讀 ghaoq。疑誤133，臺讀 dae 待考。
+鑊臺	ghaoq dae
+# 鑊臺	ghaoq de
+# 第394頁，月或讀 yoeq。月兩讀可信，菊的韻類待考。
+菊月	cioeq yoeq
+# 菊月	cioq yoeq
+# END NOTES — 《上海方言詞典》注釋復核

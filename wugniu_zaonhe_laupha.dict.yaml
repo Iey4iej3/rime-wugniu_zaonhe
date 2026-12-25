@@ -9,9 +9,17 @@
 
 ---
 name: wugniu_zaonhe_laupha
-version: "2019.09.08"
+version: "2019.09.08.words19"
 sort: by_weight
 use_preset_vocabulary: true
+import_tables:
+  - wugniu_zaonhe_laupha_words_supported
+  - wugniu_zaonhe_laupha_words_suspect
+  - wugniu_zaonhe_laupha_words_unresolved
+  # 《上海方言詞典》單字補表。只收多字詞時可一併註釋以下三行。
+  - wugniu_zaonhe_laupha_chars_supported
+  - wugniu_zaonhe_laupha_chars_suspect
+  - wugniu_zaonhe_laupha_chars_unresolved
 ...
 
 豬	tsy

@@ -1,0 +1,20 @@
+# Rime dictionary
+# encoding: utf-8
+# 《上海方言詞典》單字補表，尚難判定。首行依原注，緊接的註釋行爲擬改碼，不載入。
+---
+name: wugniu_zaonhe_laupha_chars_unresolved
+version: "1"
+sort: by_weight
+...
+
+# 權重爲 1 的讀音只供單字輸入，避免預設詞表自動套用到其他詞。
+
+# 第 373、386 頁築下圈，指擁擠或堆聚。《集字》第 58 頁 tsauh 未標此義，暫不套用。
+築	tsoq	1
+
+# 第 68 頁指散開、叉開。《集字》第 84 頁 °sen 未指明此義。
+閃	sa	1
+# 閃	se
+
+# 第 107 頁給下圈，指失去彈性而下陷。《集字》第 60 頁 kyih 未指明此義。
+給	de	1
