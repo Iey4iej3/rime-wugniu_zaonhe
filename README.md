@@ -30,24 +30,43 @@
 
 ### 安裝上海老派及《上海方言詞典》補表
 
-從本倉庫的 `zytie` 分支取得下列檔案。已安裝老派方案的用戶請先備份自行修改的檔案，更新主詞庫並加入補表。只複製補表，舊主詞庫不會載入它們。
+**上海老派方案可獨立安裝，無需安裝上海中派、分韻版或松江方案。** 六份補表由老派主詞庫載入，沿用「吳語（上海老派）」方案。反查功能需要朙月拼音（`luna_pinyin`）和五筆畫（`stroke`）。
+
+#### 複製檔案
+
+從本倉庫的 `zytie` 分支取得下列檔案，放入同一個 Rime 用戶目錄。點開檔名後可用 GitHub 的「Download raw file」下載原檔。
+
+- **首次安裝**時，預設複製下列八個檔案。如只需部分補表，請依照[選用補表](#選用補表)修改主詞庫的載入清單。
+- **已安裝上海老派**時，先備份自行修改的檔案。可沿用原方案檔，更新老派主詞庫並加入所選補表。舊主詞庫沒有載入清單，單獨複製補表不會生效。
 
 | 檔案 | 用途 |
 |---|---|
-| [wugniu_zaonhe_laupha.schema.yaml](wugniu_zaonhe_laupha.schema.yaml) | 原有「吳語（上海老派）」方案 |
-| [wugniu_zaonhe_laupha.dict.yaml](wugniu_zaonhe_laupha.dict.yaml) | 原有單字表及補表載入清單 `import_tables` |
-| `wugniu_zaonhe_laupha_words_*.dict.yaml` | 三份多字詞表 |
-| `wugniu_zaonhe_laupha_chars_*.dict.yaml` | 三份單字補表 |
+| [wugniu_zaonhe_laupha.schema.yaml](wugniu_zaonhe_laupha.schema.yaml) | 方案、拼寫規則及反查設定 |
+| [wugniu_zaonhe_laupha.dict.yaml](wugniu_zaonhe_laupha.dict.yaml) | 老派主詞庫，含原有單字表及補表載入清單 `import_tables` |
+| [wugniu_zaonhe_laupha_words_supported.dict.yaml](wugniu_zaonhe_laupha_words_supported.dict.yaml) | 多字詞表（原注可信） |
+| [wugniu_zaonhe_laupha_words_suspect.dict.yaml](wugniu_zaonhe_laupha_words_suspect.dict.yaml) | 多字詞表（原注疑誤） |
+| [wugniu_zaonhe_laupha_words_unresolved.dict.yaml](wugniu_zaonhe_laupha_words_unresolved.dict.yaml) | 多字詞表（尚難判定） |
+| [wugniu_zaonhe_laupha_chars_supported.dict.yaml](wugniu_zaonhe_laupha_chars_supported.dict.yaml) | 單字補表（原注可信） |
+| [wugniu_zaonhe_laupha_chars_suspect.dict.yaml](wugniu_zaonhe_laupha_chars_suspect.dict.yaml) | 單字補表（原注疑誤） |
+| [wugniu_zaonhe_laupha_chars_unresolved.dict.yaml](wugniu_zaonhe_laupha_chars_unresolved.dict.yaml) | 單字補表（尚難判定） |
 
-預設安裝共八個 YAML 檔案，均放在同一個 Rime 用戶目錄。下方[上海（老派）參考資料](#上海老派)列出六表的下載連結和分類依據。方框詞檔案無需安裝。
+分類依據見[上海（老派）參考資料](#上海老派)。方框詞檔案僅供查考，無需安裝。
 
-反查需安裝朙月拼音（`luna_pinyin`）和五筆畫（`stroke`）。尚未啓用老派方案時，在用戶目錄的 `default.custom.yaml` 中追加方案。已有 `patch` 時合併到原節點，已有方案清單時只追加最後一行。
+#### 啓用方案
+
+已啓用「吳語（上海老派）」時，無需重複新增方案。首次啓用時，打開 Rime 用戶目錄中的 `default.custom.yaml`。若檔案不存在，請新建並寫入以下內容。
 
 ```yaml
 patch:
   "schema_list/+":
     - schema: wugniu_zaonhe_laupha
 ```
+
+若 `default.custom.yaml` 已存在，請保留原有設定，按以下情況追加。
+
+- `patch` 下已有 `schema_list` 或 `"schema_list/+"` 時，只在清單末尾加上 `- schema: wugniu_zaonhe_laupha`，與其他方案對齊。
+- 已有 `patch` 但沒有方案清單時，將範例的後兩行加到 `patch` 下。
+- 沒有 `patch` 時，加入完整範例。
 
 #### 選用補表
 
@@ -65,7 +84,11 @@ import_tables:
 
 `_suspect` 爲「原注疑誤」，`_unresolved` 爲「尚難判定」，均可逐表加回。停用所有補表時，將 `import_tables:` 及其下六個表名一併註釋，保留原有單字及預設詞彙。更新主詞庫後請重新核對清單。
 
-安裝或更改清單後重新部署，選擇「吳語（上海老派）」。啓用可信多字詞表後可用 `saeq khoeq` 試打「殺渴」。停用補表不會清除已學習的詞，預設詞彙也可能產生同形候選。
+方案的個人設定可寫入 Rime 用戶目錄的 `wugniu_zaonhe_laupha.custom.yaml`。補表清單仍在主詞庫 `wugniu_zaonhe_laupha.dict.yaml` 中修改。
+
+#### 重新部署與試打
+
+安裝或更改清單後重新部署 Rime，選擇「吳語（上海老派）」。啓用可信多字詞表後可用 `saeq khoeq` 試打「殺渴」。停用補表不會清除已學習的詞，預設詞彙也可能產生同形候選。
 
 ## [使用](https://ngli.github.io/使用/使用.html)
 
