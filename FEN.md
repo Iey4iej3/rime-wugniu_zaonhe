@@ -4,13 +4,39 @@
 
 ## 使用
 
-将以下三个文件放在同一个 Rime 用户目录中。保留原方案使用的朙月拼音和五笔画反查依赖。
+**分韵版可以独立安装，无需安装上海中派输入方案。** 只有重新生成分韵版时才需要中派底本。已安装中派方案的用户可以保留原有文件，两套方案可同时使用。反查功能需要朙月拼音（`luna_pinyin`）和五笔画（`stroke`）。
 
-- [方案](wugniu_zaonhe_fen.schema.yaml)
-- [单字主表](wugniu_zaonhe_fen.dict.yaml)，通过 `import_tables` 加载词组
-- [词组](wugniu_zaonhe_fen_words.dict.yaml)，含明确注音和由单字自动注音的词
+### 复制文件
 
-将 `- schema: wugniu_zaonhe_fen` 追加到已有方案列表并重新部署。方案有独立的词典和拼写索引。保留声母简拼，去掉上游的模糊音和兼容拼写派生。原方案专属的用户配置不会自动套用。沿用上游预设词汇开关，因此实际候选还会受本机预设词表、用户学习和简繁转换影响。
+将以下三个文件放入同一个 Rime 用户目录。
+
+- 方案：[wugniu_zaonhe_fen.schema.yaml](wugniu_zaonhe_fen.schema.yaml)，定义拼写规则和反查设置。
+- 单字主表：[wugniu_zaonhe_fen.dict.yaml](wugniu_zaonhe_fen.dict.yaml)，通过 `import_tables` 加载词组表。
+- 词组表：[wugniu_zaonhe_fen_words.dict.yaml](wugniu_zaonhe_fen_words.dict.yaml)，含明确注音和由单字自动注音的词。
+
+### 启用方案
+
+打开 Rime 用户目录中的 `default.custom.yaml`。如果文件不存在，新建该文件并写入以下内容。
+
+```yaml
+patch:
+  "schema_list/+":
+    - schema: wugniu_zaonhe_fen
+```
+
+如果文件已存在，保留原有配置，按以下情况追加。
+
+- `patch` 下已有 `schema_list` 或 `"schema_list/+"` 时，只在该列表末尾添加 `- schema: wugniu_zaonhe_fen`，与其他方案对齐。
+- 已有 `patch` 但没有方案列表时，将示例的后两行加到 `patch` 下。
+- 没有 `patch` 时，添加完整示例。
+
+重新部署 Rime，在方案菜单中选择「吳語（上海·分韻）」。可用 `paeq` 试打「八」、`paq` 试打「百」。
+
+### 个人设置
+
+分韵版有独立的词典和拼写索引。中派方案的个人设置不会自动套用。要定制分韵版，请编辑 Rime 用户目录中的 `wugniu_zaonhe_fen.custom.yaml`。
+
+分韵版保留声母简拼，去掉上游的模糊音和兼容拼写派生。沿用上游预设词汇开关，因此实际候选还会受本机预设词表、用户学习和简繁转换影响。
 
 ## 分韵取舍
 
