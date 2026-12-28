@@ -28,6 +28,9 @@ def check_spellings(path, syllables):
             full.add((spelling, code))
     pairs = {'mh':'m', 'nh':'n', 'lh':'l', 'kn':'gn', 'nk':'ng'}
     aliases = {(pairs[s[:2]] + s[2:], s) for s in syllables if s[:2] in pairs}
+    extra = {(key, code) for key, code in full if key != code} - aliases
+    if extra:
+        raise ValueError(f'unexpected alternate spellings: {sorted(extra)}')
     for alias, code in aliases:
         if (alias, code) not in full or (code, code) not in full or (code, alias) in full:
             raise ValueError(f'expected one-way spelling {alias} for {code}')
