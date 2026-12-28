@@ -15,6 +15,25 @@ def entries(source):
             yield (line.split('\t')+[''])[:2]
 
 
+def check_spellings(path, syllables):
+    # A blank first column continues the preceding input spelling.
+    if not path.exists():
+        return  # Some librime builds only emit the binary prism.
+    full = set()
+    for line in path.read_text(encoding='utf8').splitlines():
+        key, code, kind, *_ = line.split('\t')
+        if key:
+            spelling = key
+        if kind == '-':
+            full.add((spelling, code))
+    pairs = {'mh':'m', 'nh':'n', 'lh':'l', 'kn':'gn', 'nk':'ng'}
+    aliases = {(pairs[s[:2]] + s[2:], s) for s in syllables if s[:2] in pairs}
+    for alias, code in aliases:
+        if (alias, code) not in full or (code, code) not in full or (code, alias) in full:
+            raise ValueError(f'expected one-way spelling {alias} for {code}')
+    print(f'Rime verified {len(aliases)} nasal and lateral spellings.')
+
+
 def check(shared):
     outputs = build()
     with TemporaryDirectory(prefix='zaonhe-') as tmp:
@@ -38,6 +57,8 @@ def check(shared):
         for word, code in entries((base/'decoded').read_text(encoding='utf8')):
             if word in expected or len(word)==1:
                 actual[word].add(code)
+        check_spellings(stage/(NAME+'.prism.txt'),
+                        {s for w in expected if len(w)==1 for s in expected[w]})
         for word, codes in expected.items():
             if not actual[word] or (codes-{''}) - actual[word]:
                 raise ValueError(f'missing {word} {codes-actual[word]}')
