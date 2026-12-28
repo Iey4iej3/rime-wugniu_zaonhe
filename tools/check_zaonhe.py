@@ -52,6 +52,7 @@ def check(shared):
                     raise ValueError(f'obsolete reading: {word} {code}')
         for word, codes in {**{c:{'gniu'} for c in '娛寓虞愚遇'},
                             '日元':{'zeq yoe'}, '日圓':{'zeq yoe'}, '美元':{'mhe yoe'},
+                            '擴':{'khoq'}, '擴大':{'khoq du'}, '擴闊':{'khoq khueq'},
                             '元':{'gnioe','yoe'}, '寓於':{'gniu yu'}, '窟':{'khueq'}, '拙':{'tseq'}, '帕':{'phaq'},
                             '濕':{'saq','seq'}, '溼':{'saq','seq'}}.items():
             if actual[word] != codes:
