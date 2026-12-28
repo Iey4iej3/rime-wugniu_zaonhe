@@ -6,7 +6,7 @@ from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
 
-from build_zaonhe import NAME, ROOT, build
+from build_zaonhe import NAME, ROOT, WORD_ONLY, build
 
 
 def entries(source):
@@ -72,10 +72,19 @@ def check(shared):
         removed -= {('阿','aq'),('拉','laq')}
         for word,codes in actual.items():
             for code in codes:
-                if removed.intersection(zip(word,code.split())):
+                stale = removed.intersection(zip(word,code.split()))
+                stale.difference_update(WORD_ONLY.get(word, ()))
+                if stale:
                     raise ValueError(f'obsolete reading: {word} {code}')
         for word, codes in {**{c:{'gniu'} for c in '娛寓虞愚遇'},
                             '日元':{'zeq yoe'}, '日圓':{'zeq yoe'}, '美元':{'mhe yoe'},
+                            '刮':{'kuaeq'}, '辣':{'laeq'}, '刮破':{'kuaeq phu'},
+                            '赤刮辣新':{'tshaq kuaq laq sin'},
+                            '甲':{'ciaeq'}, '腳':{'ciaq'}, '甲子':{'ciaeq tsy'},
+                            '甲魚':{'ciaq ng'}, '花甲':{'ho ciaq'},
+                            '一個花甲':{'iq ku ho ciaq','iq gheq ho ciaq'},
+                            '摑':{'kuaeq'}, '虢':{'kuaq'}, '挖':{'uaeq'},
+                            '捏':{'gniaeq'}, '箬':{'gniaq'}, '滑':{'waeq'}, '劃':{'waq'},
                             '擴':{'khoq'}, '擴大':{'khoq du'}, '擴闊':{'khoq khueq'},
                             '元':{'gnioe','yoe'}, '寓於':{'gniu yu'}, '窟':{'khueq'}, '拙':{'tseq'}, '帕':{'phaq'},
                             '濕':{'saq','seq'}, '溼':{'saq','seq'}}.items():
